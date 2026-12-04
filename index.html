@@ -994,6 +994,12 @@ header,.site-header,.main-header{
   gap:24px;
 }
 
+.header-logo{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+}
+
 .header-logo img{
   width:165px;
   height:auto;
@@ -1114,6 +1120,11 @@ header,.site-header,.main-header{
   padding:90px 0;
 }
 
+.hero-logo-wrap{
+  position:relative;
+  display:inline-block;
+}
+
 .hero-logo{
   width:190px;
   margin-bottom:29px;
@@ -1200,13 +1211,17 @@ header,.site-header,.main-header{
 
 /* STATEMENT BAND */
 .statement-band{
+  position:relative;
   background:linear-gradient(110deg,#292823,#353127 55%,#292823);
   color:var(--ivory);
   padding:52px 0;
   text-align:center;
+  overflow:hidden;
 }
 
 .statement-band p{
+  position:relative;
+  z-index:2;
   color:var(--gold);
   font-size:12px;
   font-weight:850;
@@ -1215,11 +1230,163 @@ header,.site-header,.main-header{
 }
 
 .statement-band h2{
+  position:relative;
+  z-index:2;
   font-family:var(--heading-font);
   font-weight:800;
   font-size:clamp(27px,3.8vw,48px);
   letter-spacing:-1px;
   line-height:1.2;
+}
+
+/* CHRISTMAS CAP, TREE & SHINE STYLES */
+.xmas-cap-svg{
+  position:absolute;
+  top:-17px;
+  right:-12px;
+  width:52px;
+  height:42px;
+  z-index:6;
+  pointer-events:none;
+  transform:rotate(14deg);
+  filter:drop-shadow(0 3px 6px rgba(0,0,0,.45));
+}
+
+.hero-logo-wrap .xmas-cap-svg{
+  top:-21px;
+  right:-15px;
+  width:64px;
+  height:52px;
+  transform:rotate(15deg);
+}
+
+.xmas-tree-cluster{
+  position:absolute;
+  right:28px;
+  bottom:-6px;
+  display:flex;
+  align-items:flex-end;
+  gap:10px;
+  z-index:3;
+  pointer-events:none;
+}
+
+.xmas-tree-svg{
+  width:92px;
+  height:126px;
+  filter:drop-shadow(0 6px 14px rgba(0,0,0,.5));
+  animation:xmasTreeSway 4.8s ease-in-out infinite;
+  transform-origin:bottom center;
+}
+
+.xmas-tree-svg.xmas-tree-mini{
+  width:64px;
+  height:90px;
+  opacity:.92;
+  animation-delay:-1.6s;
+}
+
+@keyframes xmasTreeSway{
+  0%,100%{transform:rotate(0deg)}
+  50%{transform:rotate(1.6deg)}
+}
+
+@keyframes xmasStarPulse{
+  0%,100%{transform:scale(1);filter:drop-shadow(0 0 4px rgba(255,216,107,.75))}
+  50%{transform:scale(1.16);filter:drop-shadow(0 0 11px rgba(255,224,130,1))}
+}
+
+.xmas-star-glow{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:xmasStarPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes xmasOrnamentTwinkle{
+  0%,100%{opacity:1;transform:scale(1)}
+  50%{opacity:.55;transform:scale(.88)}
+}
+
+.xmas-ornament-blink{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:xmasOrnamentTwinkle 2.2s ease-in-out infinite;
+}
+
+.xmas-shine-layer{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:950;
+  overflow:hidden;
+}
+
+.xmas-shimmer-beam{
+  position:absolute;
+  top:-30%;
+  left:-60%;
+  width:42%;
+  height:160%;
+  background:linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(255,226,150,.03) 35%,
+    rgba(255,232,175,.14) 50%,
+    rgba(255,226,150,.03) 65%,
+    transparent 100%
+  );
+  transform:rotate(18deg);
+  animation:xmasShimmerSweep 9s ease-in-out infinite;
+}
+
+@keyframes xmasShimmerSweep{
+  0%{left:-65%;opacity:0}
+  15%{opacity:.85}
+  50%{left:125%;opacity:.9}
+  51%,100%{left:125%;opacity:0}
+}
+
+.xmas-sparkle-dot{
+  position:absolute;
+  border-radius:999px;
+  background:radial-gradient(circle,#fff9e6 0%,var(--gold) 55%,transparent 75%);
+  box-shadow:0 0 8px rgba(197,163,107,.85);
+  animation:xmasSparkleFloat var(--dur,4.5s) ease-in-out infinite;
+  animation-delay:var(--delay,0s);
+}
+
+@keyframes xmasSparkleFloat{
+  0%,100%{opacity:0;transform:translateY(0) scale(.5)}
+  45%{opacity:.95;transform:translateY(-10px) scale(1.15)}
+  85%{opacity:.2;transform:translateY(-18px) scale(.7)}
+}
+
+.xmas-shine-badge{
+  position:relative;
+  overflow:hidden;
+}
+
+.xmas-shine-badge::after{
+  content:"";
+  position:absolute;
+  top:0;
+  left:-120%;
+  width:75%;
+  height:100%;
+  background:linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,244,204,.38),
+    transparent
+  );
+  transform:skewX(-22deg);
+  animation:xmasBtnShine 5.5s ease-in-out infinite;
+  pointer-events:none;
+}
+
+@keyframes xmasBtnShine{
+  0%,72%,100%{left:-120%}
+  88%{left:145%}
 }
 
 /* AUTOMATIC IMAGE PRESENTATIONS */
@@ -1955,6 +2122,36 @@ header,.site-header,.main-header{
   .hero-content{padding:60px 0}
   .hero-logo{width:155px}
 
+  .xmas-cap-svg{
+    top:-15px;
+    right:-10px;
+    width:44px;
+    height:36px;
+  }
+
+  .hero-logo-wrap .xmas-cap-svg{
+    top:-18px;
+    right:-12px;
+    width:54px;
+    height:44px;
+  }
+
+  .xmas-tree-cluster{
+    right:14px;
+    bottom:-4px;
+    gap:6px;
+  }
+
+  .xmas-tree-svg{
+    width:68px;
+    height:94px;
+  }
+
+  .xmas-tree-svg.xmas-tree-mini{
+    width:46px;
+    height:66px;
+  }
+
   .hero h1{
     font-size:clamp(42px,11vw,58px);
     letter-spacing:-1.7px;
@@ -2106,6 +2303,12 @@ header,.site-header,.main-header{
   .dual-panel img,
   .dual-slide-track{
     transition:none!important;
+  }
+
+  .xmas-shine-layer,
+  .xmas-shimmer-beam,
+  .xmas-sparkle-dot{
+    display:none!important;
   }
 }
 </style>
@@ -3043,6 +3246,211 @@ if(yearElement){
 
 /* REDUCED MOTION PREFERENCE */
 const reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* CHRISTMAS CAP, TREE & SHINE ENHANCEMENT */
+(function initChristmasDecorations(){
+  const SVG_NS="http://www.w3.org/2000/svg";
+
+  function createSvgEl(tag,attrs){
+    const el=document.createElementNS(SVG_NS,tag);
+    Object.keys(attrs||{}).forEach(function(key){
+      el.setAttribute(key,String(attrs[key]));
+    });
+    return el;
+  }
+
+  function createChristmasCapSvg(isHero){
+    const svg=createSvgEl("svg",{
+      viewBox:"0 0 64 52",
+      class:"xmas-cap-svg",
+      "aria-hidden":"true"
+    });
+
+    svg.appendChild(createSvgEl("path",{
+      d:"M10 38 C14 17, 30 7, 50 11 C45 19, 44 29, 46 38 Z",
+      fill:"#a81c24",
+      stroke:"#6e0f15",
+      "stroke-width":"1.5"
+    }));
+
+    svg.appendChild(createSvgEl("path",{
+      d:"M20 26 C27 17, 37 13, 46 14",
+      fill:"none",
+      stroke:"#c5a36b",
+      "stroke-width":"2",
+      "stroke-linecap":"round",
+      opacity:"0.85"
+    }));
+
+    svg.appendChild(createSvgEl("rect",{
+      x:"7",
+      y:"35",
+      width:"42",
+      height:"8",
+      rx:"4",
+      fill:"#f8f5ee",
+      stroke:"#d8cebd",
+      "stroke-width":"1.2"
+    }));
+
+    svg.appendChild(createSvgEl("circle",{
+      cx:"51",
+      cy:"12",
+      r:isHero?"6.5":"5.8",
+      fill:"#f8f5ee",
+      stroke:"#c5a36b",
+      "stroke-width":"1.4"
+    }));
+
+    return svg;
+  }
+
+  function createChristmasTreeSvg(isMini){
+    const svg=createSvgEl("svg",{
+      viewBox:"0 0 100 136",
+      class:isMini?"xmas-tree-svg xmas-tree-mini":"xmas-tree-svg",
+      "aria-hidden":"true"
+    });
+
+    svg.appendChild(createSvgEl("rect",{
+      x:"44",
+      y:"108",
+      width:"12",
+      height:"18",
+      rx:"2",
+      fill:"#5c3a21"
+    }));
+
+    svg.appendChild(createSvgEl("polygon",{
+      points:"50,18 22,56 78,56",
+      fill:"#1b5e38"
+    }));
+
+    svg.appendChild(createSvgEl("polygon",{
+      points:"50,38 16,82 84,82",
+      fill:"#154d2d"
+    }));
+
+    svg.appendChild(createSvgEl("polygon",{
+      points:"50,62 11,110 89,110",
+      fill:"#103d23"
+    }));
+
+    svg.appendChild(createSvgEl("path",{
+      d:"M30 48 Q50 56 68 46",
+      fill:"none",
+      stroke:"#c5a36b",
+      "stroke-width":"2.2",
+      "stroke-linecap":"round"
+    }));
+
+    svg.appendChild(createSvgEl("path",{
+      d:"M23 74 Q50 84 76 72",
+      fill:"none",
+      stroke:"#c5a36b",
+      "stroke-width":"2.2",
+      "stroke-linecap":"round"
+    }));
+
+    svg.appendChild(createSvgEl("path",{
+      d:"M18 100 Q50 112 81 98",
+      fill:"none",
+      stroke:"#c5a36b",
+      "stroke-width":"2.2",
+      "stroke-linecap":"round"
+    }));
+
+    const ornaments=[
+      {cx:36,cy:51,r:3.5,fill:"#d92b3a",blink:true},
+      {cx:63,cy:50,r:3.5,fill:"#e6be6a",blink:false},
+      {cx:30,cy:76,r:4,fill:"#e6be6a",blink:true},
+      {cx:52,cy:71,r:3.6,fill:"#d92b3a",blink:false},
+      {cx:69,cy:77,r:4,fill:"#357ded",blink:true},
+      {cx:25,cy:102,r:4.2,fill:"#d92b3a",blink:false},
+      {cx:48,cy:97,r:4,fill:"#e6be6a",blink:true},
+      {cx:73,cy:102,r:4.2,fill:"#d92b3a",blink:true}
+    ];
+
+    ornaments.forEach(function(o,idx){
+      const dot=createSvgEl("circle",{
+        cx:o.cx,
+        cy:o.cy,
+        r:o.r,
+        fill:o.fill,
+        class:o.blink?"xmas-ornament-blink":""
+      });
+      if(o.blink){
+        dot.style.animationDelay=(idx*0.35)+"s";
+      }
+      svg.appendChild(dot);
+    });
+
+    const star=createSvgEl("polygon",{
+      points:"50,4 53.5,12 62,12.8 55.5,18.4 57.5,26.8 50,22.3 42.5,26.8 44.5,18.4 38,12.8 46.5,12",
+      fill:"#ffd86b",
+      stroke:"#a9824d",
+      "stroke-width":"1",
+      class:"xmas-star-glow"
+    });
+    svg.appendChild(star);
+
+    return svg;
+  }
+
+  const headerLogoLink=document.querySelector(".header-logo");
+  if(headerLogoLink&&!headerLogoLink.querySelector(".xmas-cap-svg")){
+    headerLogoLink.appendChild(createChristmasCapSvg(false));
+  }
+
+  const heroLogoImg=document.querySelector(".hero-logo");
+  if(heroLogoImg&&!heroLogoImg.parentElement.classList.contains("hero-logo-wrap")){
+    const wrap=document.createElement("div");
+    wrap.className="hero-logo-wrap";
+    heroLogoImg.parentNode.insertBefore(wrap,heroLogoImg);
+    wrap.appendChild(heroLogoImg);
+    wrap.appendChild(createChristmasCapSvg(true));
+  }
+
+  const statementBand=document.querySelector(".statement-band");
+  if(statementBand&&!statementBand.querySelector(".xmas-tree-cluster")){
+    const cluster=document.createElement("div");
+    cluster.className="xmas-tree-cluster";
+    cluster.setAttribute("aria-hidden","true");
+    cluster.appendChild(createChristmasTreeSvg(true));
+    cluster.appendChild(createChristmasTreeSvg(false));
+    statementBand.appendChild(cluster);
+  }
+
+  document.querySelectorAll(".btn").forEach(function(btn){
+    btn.classList.add("xmas-shine-badge");
+  });
+
+  if(!reducedMotion&&!document.querySelector(".xmas-shine-layer")){
+    const shineLayer=document.createElement("div");
+    shineLayer.className="xmas-shine-layer";
+    shineLayer.setAttribute("aria-hidden","true");
+
+    const beam=document.createElement("div");
+    beam.className="xmas-shimmer-beam";
+    shineLayer.appendChild(beam);
+
+    const sparkleCount=14;
+    for(let i=0;i<sparkleCount;i++){
+      const dot=document.createElement("span");
+      const size=(3+(i%4)*1.5)+"px";
+      dot.className="xmas-sparkle-dot";
+      dot.style.width=size;
+      dot.style.height=size;
+      dot.style.left=((i*7.3)%94+3)+"%";
+      dot.style.top=((i*13.7)%82+8)+"%";
+      dot.style.setProperty("--dur",(3.6+(i%5)*0.9)+"s");
+      dot.style.setProperty("--delay",(i*0.42)+"s");
+      shineLayer.appendChild(dot);
+    }
+
+    document.body.appendChild(shineLayer);
+  }
+})();
 
 /* VISIBILITY CONTROL */
 const visibilityObserver=("IntersectionObserver" in window)
