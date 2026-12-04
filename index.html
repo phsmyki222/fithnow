@@ -1247,7 +1247,7 @@ header,.site-header,.main-header{
   line-height:1.2;
 }
 
-/* FAST CHRISTMAS CAP, WRAPPED LIGHTS, MULTI-SIZE TREES & SUBTLE SNOWDROPS */
+/* CHRISTMAS CAP, WRAPPED LIGHTS, MULTI-SIZE TREES & REAL SNOWDROPS */
 .xmas-cap-svg{
   position:absolute;
   top:-28px;
@@ -1411,32 +1411,33 @@ header,.site-header,.main-header{
   position:fixed;
   inset:0;
   pointer-events:none;
-  z-index:960;
+  z-index:1200;
   overflow:hidden;
 }
 
 .xmas-snowflake{
   position:absolute;
-  top:-16px;
+  top:-24px;
   left:var(--x,50%);
-  width:var(--size,4.5px);
-  height:var(--size,4.5px);
+  width:var(--size,8px);
+  height:var(--size,8px);
   border-radius:999px;
-  background:radial-gradient(circle at 35% 35%,rgba(255,255,255,.9) 0%,rgba(235,246,255,.65) 65%,rgba(220,238,255,.25) 100%);
-  opacity:var(--op,.45);
+  background:radial-gradient(circle at 32% 32%,#ffffff 0%,#f0f8ff 60%,rgba(225,242,255,.85) 100%);
+  box-shadow:0 0 6px rgba(255,255,255,.85),0 1px 3px rgba(0,0,0,.45);
+  opacity:var(--op,.85);
   will-change:transform;
-  animation:xmasSnowFall var(--fall-dur,10s) linear infinite,xmasSnowDrift var(--drift-dur,3.6s) ease-in-out infinite alternate;
+  animation:xmasSnowFall var(--fall-dur,7.5s) linear infinite,xmasSnowDrift var(--drift-dur,2.8s) ease-in-out infinite alternate;
   animation-delay:var(--delay,0s);
 }
 
 @keyframes xmasSnowFall{
-  0%{transform:translate3d(0,-16px,0)}
-  100%{transform:translate3d(0,104vh,0)}
+  0%{transform:translate3d(0,-24px,0)}
+  100%{transform:translate3d(0,105vh,0)}
 }
 
 @keyframes xmasSnowDrift{
-  0%{margin-left:calc(var(--drift,12px) * -1)}
-  100%{margin-left:var(--drift,12px)}
+  0%{margin-left:calc(var(--drift,18px) * -1)}
+  100%{margin-left:var(--drift,18px)}
 }
 
 .xmas-shine-layer{
@@ -3380,7 +3381,7 @@ if(yearElement){
 /* REDUCED MOTION PREFERENCE */
 const reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/* FAST MULTI-SIZE CHRISTMAS TREES, WRAPPED LIGHTS, CAPS & SUBTLE SNOWDROPS */
+/* CHRISTMAS TREES, WRAPPED LIGHTS, CAPS & REAL SNOWDROPS */
 (function initChristmasDecorations(){
   const SVG_NS="http://www.w3.org/2000/svg";
 
@@ -3644,18 +3645,18 @@ const reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matche
       snowLayer.className="xmas-snow-layer";
       snowLayer.setAttribute("aria-hidden","true");
 
-      const flakeCount=52;
+      const flakeCount=110;
       for(let s=0;s<flakeCount;s++){
         const flake=document.createElement("span");
-        const size=(2.5+(s%4)*1.15).toFixed(2)+"px";
+        const size=(5+(s%5)*2).toFixed(1)+"px";
         flake.className="xmas-snowflake";
-        flake.style.setProperty("--x",((s*17.3)%98+1).toFixed(1)+"%");
+        flake.style.setProperty("--x",((s*19.7)%99+0.5).toFixed(1)+"%");
         flake.style.setProperty("--size",size);
-        flake.style.setProperty("--fall-dur",(8.5+(s%6)*1.6).toFixed(1)+"s");
-        flake.style.setProperty("--drift-dur",(2.8+(s%4)*0.85).toFixed(2)+"s");
-        flake.style.setProperty("--drift",(7+(s%4)*3.5).toFixed(1)+"px");
-        flake.style.setProperty("--delay",((s*0.38)%9.5).toFixed(2)+"s");
-        flake.style.setProperty("--op",(0.28+(s%4)*0.11).toFixed(2));
+        flake.style.setProperty("--fall-dur",(6.5+(s%6)*1.2).toFixed(1)+"s");
+        flake.style.setProperty("--drift-dur",(2.2+(s%4)*0.65).toFixed(2)+"s");
+        flake.style.setProperty("--drift",(10+(s%4)*5.5).toFixed(1)+"px");
+        flake.style.setProperty("--delay",((s*0.24)%8.5).toFixed(2)+"s");
+        flake.style.setProperty("--op",(0.58+(s%4)*0.12).toFixed(2));
         snowLayer.appendChild(flake);
       }
 
