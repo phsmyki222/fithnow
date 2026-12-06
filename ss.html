@@ -914,6 +914,8 @@ img {
 .bottom-tab-btn {
   position: relative;
   min-width: 0;
+  width: 100%;
+  height: 54px;
   min-height: 54px;
   display: flex;
   flex-direction: column;
@@ -943,6 +945,7 @@ img {
 .bottom-tab-icon {
   width: 21px;
   height: 21px;
+  flex: 0 0 21px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2130,6 +2133,15 @@ html[dir="rtl"] .more-drawer-item {
 <nav class="bottom-tab-bar" aria-label="Mobile app navigation">
   <div class="bottom-tab-inner">
 
+    <button type="button" class="bottom-tab-btn" id="backTabBtn" data-tab-back="true" aria-label="Back">
+      <span class="bottom-tab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+      </span>
+      <span class="bottom-tab-label">Back</span>
+    </button>
+
     <button type="button" class="bottom-tab-btn is-active" data-tab-target="home" aria-label="Home">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
@@ -2177,15 +2189,6 @@ html[dir="rtl"] .more-drawer-item {
         </svg>
       </span>
       <span class="bottom-tab-label" id="moreTabLabel">More</span>
-    </button>
-
-    <button type="button" class="bottom-tab-btn" id="backTabBtn" data-tab-back="true" aria-label="Back">
-      <span class="bottom-tab-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24">
-          <path d="M15 18l-6-6 6-6"/>
-        </svg>
-      </span>
-      <span class="bottom-tab-label">Back</span>
     </button>
 
   </div>
@@ -2311,13 +2314,16 @@ html[dir="rtl"] .more-drawer-item {
     if (backBtn) {
       backBtn.addEventListener("click", function () {
         closeMoreDrawer();
-        sendToAppHost({ type: "NAVIGATE_BACK" });
-        if (window.history.length > 1) {
-          window.history.back();
-        } else {
+        sendToAppHost({ type: "EXIT_WEBSITE" });
+        try {
+          window.open("", "_self");
           window.close();
-          window.location.href = "https://www.google.com";
+        } catch (e) {}
+        if (document.referrer && document.referrer.indexOf("google.") === -1 && window.history.length > 1) {
+          window.history.back();
+          return;
         }
+        window.location.replace("about:blank");
       });
     }
 
