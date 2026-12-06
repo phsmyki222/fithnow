@@ -22,6 +22,7 @@
   --surface-soft: #302e28;
   --ivory: #f2eee5;
   --gold: #c5a36b;
+  --gold-bright: #e6c27a;
   --bronze: #a9824d;
   --muted: #bcb5a9;
   --line: rgba(197,163,107,.24);
@@ -911,6 +912,10 @@ img {
   padding: 6px 8px;
 }
 
+.bottom-tab-inner.is-back-hidden {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
 .bottom-tab-btn {
   position: relative;
   min-width: 0;
@@ -942,18 +947,34 @@ img {
   color: var(--gold);
 }
 
+/* Integrated Back tab: identical geometry to all other tabs, zero extra box/circle */
 .bottom-tab-btn[data-tab-back="true"] {
   background: transparent;
   border-color: transparent;
   box-shadow: none;
-  color: var(--gold);
+  color: var(--gold-bright);
+}
+
+.bottom-tab-btn[data-tab-back="true"]:active {
+  background: rgba(197, 163, 107, 0.16);
 }
 
 .bottom-tab-btn[data-tab-back="true"] .bottom-tab-label {
-  color: var(--gold);
+  color: var(--gold-bright);
   font-weight: 850;
-  letter-spacing: 0.3px;
-  text-shadow: 0 0 8px rgba(197, 163, 107, 0.45);
+  letter-spacing: 0.35px;
+  text-shadow: 0 0 10px rgba(230, 194, 122, 0.55);
+}
+
+.bottom-tab-btn[data-tab-back="true"].is-disabled,
+.bottom-tab-btn[data-tab-back="true"]:disabled {
+  opacity: 0.38;
+  cursor: default;
+  pointer-events: none;
+}
+
+.bottom-tab-btn[data-tab-back="true"].is-hidden {
+  display: none;
 }
 
 .bottom-tab-icon {
@@ -2145,7 +2166,7 @@ html[dir="rtl"] .more-drawer-item {
 
 <!-- MOBILE BOTTOM TAP NAVIGATION BAR -->
 <nav class="bottom-tab-bar" aria-label="Mobile app navigation">
-  <div class="bottom-tab-inner">
+  <div class="bottom-tab-inner" id="bottomTabInner">
 
     <button type="button" class="bottom-tab-btn is-active" data-tab-target="home" aria-label="Home">
       <span class="bottom-tab-icon" aria-hidden="true">
@@ -2248,10 +2269,32 @@ html[dir="rtl"] .more-drawer-item {
     }
   }
 
+  function setBackButtonDisabled(disabled) {
+    const backBtn = document.getElementById("backTabBtn");
+    if (!backBtn) return;
+    const isDisabled = Boolean(disabled);
+    backBtn.disabled = isDisabled;
+    backBtn.classList.toggle("is-disabled", isDisabled);
+    backBtn.setAttribute("aria-disabled", isDisabled ? "true" : "false");
+  }
+
+  function setBackButtonVisible(visible) {
+    const backBtn = document.getElementById("backTabBtn");
+    const inner = document.getElementById("bottomTabInner");
+    if (!backBtn) return;
+    const isVisible = Boolean(visible);
+    backBtn.classList.toggle("is-hidden", !isVisible);
+    if (inner) {
+      inner.classList.toggle("is-back-hidden", !isVisible);
+    }
+  }
+
   window.PhrinusomyisApp = {
-    version: "1.0.1-xmas",
+    version: "1.0.2-xmas",
     brand: "PHRINUSOMYIS™",
     notifyHost: sendToAppHost,
+    setBackButtonDisabled: setBackButtonDisabled,
+    setBackButtonVisible: setBackButtonVisible,
     scrollTo: function (id) {
       const el = document.getElementById(id);
       if (el) {
@@ -2326,8 +2369,13 @@ html[dir="rtl"] .more-drawer-item {
     const gridEl = document.getElementById("languageMenuGrid");
 
     if (backBtn) {
-      backBtn.addEventListener("click", function () {
+      backBtn.addEventListener("click", function (event) {
+        if (backBtn.disabled || backBtn.classList.contains("is-disabled")) {
+          event.preventDefault();
+          return;
+        }
         closeMoreDrawer();
+        sendToAppHost({ type: "BACK_TAB_CLICKED" });
         sendToAppHost({ type: "EXIT_WEBSITE" });
         try {
           window.open("", "_self");
