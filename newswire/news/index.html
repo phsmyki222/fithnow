@@ -2,1557 +2,1984 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PHRINUSOMYIS™ Android App</title>
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+
+<meta
+  name="viewport"
+  content="width=device-width, initial-scale=1, viewport-fit=cover"
+>
+
+<title>Copyright &amp; Intellectual Property | PHRINUSOMYIS™</title>
+
+<meta
+  name="robots"
+  content="noindex, nofollow, noarchive, nosnippet, noimageindex"
+>
+
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="bingbot" content="noindex, nofollow">
 <meta name="theme-color" content="#171715">
 <meta name="color-scheme" content="dark">
 <meta name="application-name" content="PHRINUSOMYIS™">
+<meta name="format-detection" content="telephone=no">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="icon" type="image/png" href="https://www.phrinusomyis.com/phrinusomyis_logo.png">
+
+<meta
+  name="apple-mobile-web-app-status-bar-style"
+  content="black-translucent"
+>
+
+<link
+  rel="icon"
+  type="image/png"
+  href="https://www.phrinusomyis.com/phrinusomyis_logo.png"
+>
 
 <style>
 :root {
-  --background: #171715;
-  --surface: #25241f;
-  --surface-soft: #302e28;
-  --ivory: #f2eee5;
-  --gold: #c5a36b;
-  --gold-bright: #ffd782;
-  --bronze: #a9824d;
-  --muted: #bcb5a9;
-  --line: rgba(197,163,107,.24);
-  --radius: 22px;
-  --small-radius: 17px;
-  --shadow: 0 14px 34px rgba(0,0,0,.28);
-  --heading-font: "Aptos Display","Segoe UI",Arial,sans-serif;
-  --body-font: "Aptos","Segoe UI",Arial,sans-serif;
-  --content-width: 560px;
-  --page-gap: 14px;
+  --background:#171715;
+  --surface:#25241f;
+  --surface-soft:#302e28;
+  --surface-deep:#10100f;
+
+  --ivory:#f2eee5;
+
+  --gold:#c5a36b;
+  --gold-light:#e4c58c;
+  --bronze:#a9824d;
+
+  --muted:#bcb5a9;
+  --text-soft:#c9c2b6;
+
+  --line:rgba(197,163,107,.24);
+  --line-strong:rgba(197,163,107,.48);
+
+  --radius:22px;
+  --small-radius:17px;
+
+  --shadow:0 14px 34px rgba(0,0,0,.28);
+
+  --heading-font:
+    "Aptos Display",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  --body-font:
+    "Aptos",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  --editorial-font:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  --page-gap:14px;
 }
 
 * {
-  box-sizing: border-box;
+  box-sizing:border-box;
 }
 
 html {
-  min-height: 100%;
-  margin: 0;
-  background: var(--background);
-  color-scheme: dark;
-  scroll-behavior: smooth;
-  scroll-padding-top: 14px;
-  overscroll-behavior-y: contain;
+  width:100%;
+  min-height:100%;
+  margin:0;
+
+  background:
+    var(--background);
+
+  color-scheme:dark;
+
+  scroll-behavior:smooth;
+  scroll-padding-top:12px;
+
+  overflow-y:auto;
+  overflow-x:clip;
+  touch-action:pan-y pinch-zoom;
+  -webkit-overflow-scrolling:touch;
+
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
 }
 
 body {
-  position: relative;
-  width: 100%;
-  min-width: 0;
-  min-height: 100vh;
-  margin: 0;
+  position:relative;
+
+  width:100%;
+  min-width:0;
+  min-height:100vh;
+
+  margin:0;
+
   padding:
     env(safe-area-inset-top)
     0
-    calc(76px + env(safe-area-inset-bottom));
-  overflow-x: hidden;
-  background: var(--background);
-  color: var(--ivory);
-  font-family: var(--body-font);
-  font-size: 16px;
-  line-height: 1.55;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-}
+    calc(84px + env(safe-area-inset-bottom));
 
-body.translated-ltr,
-body.translated-rtl {
-  top: 0 !important;
-  position: static !important;
-}
+  overflow-x:clip;
+  overflow-y:visible;
+  touch-action:pan-y pinch-zoom;
+  -webkit-overflow-scrolling:touch;
 
-/* FULL GOOGLE TRANSLATE CSS FROM FIRST HTML */
-html, body {
-  top: 0 !important;
-  left: 0 !important;
-  right: 0 !important;
-  margin-top: 0 !important;
-  transform: none !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  overflow-x: hidden !important;
-}
+  background:
+    var(--background);
 
-#google_translate_element {
-  display: block !important;
-  position: fixed !important;
-  left: -10000px !important;
-  top: 0 !important;
-  width: 1px !important;
-  height: 1px !important;
-  max-width: 1px !important;
-  max-height: 1px !important;
-  overflow: hidden !important;
-  opacity: 0 !important;
-  visibility: hidden !important;
-  pointer-events: none !important;
-  z-index: -1 !important;
-}
+  color:
+    var(--ivory);
 
-.goog-te-banner-frame,
-.goog-te-banner-frame.skiptranslate,
-iframe.goog-te-banner-frame,
-.goog-te-gadget,
-.goog-te-gadget-icon,
-.goog-te-gadget-simple,
-.goog-te-menu-value,
-.goog-logo-link,
-.goog-te-balloon-frame,
-#goog-gt-tt,
-.goog-tooltip,
-.goog-tooltip:hover,
-.goog-te-spinner-pos,
-.goog-te-menu-frame,
-.goog-te-menu2,
-.goog-te-menu2-item,
-iframe[src*="translate.google"],
-iframe[src*="translate.googleapis"] {
-  display: none !important;
-  visibility: hidden !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-  height: 0 !important;
-  max-height: 0 !important;
-  border: 0 !important;
-}
+  font-family:
+    var(--body-font);
 
-.goog-te-banner-frame,
-iframe.goog-te-banner-frame,
-.goog-te-menu-frame,
-.goog-te-balloon-frame,
-#goog-gt-tt {
-  position: fixed !important;
-  top: -10000px !important;
-  left: -10000px !important;
-  width: 1px !important;
-  overflow: hidden !important;
-}
+  font-size:16px;
+  line-height:1.55;
 
-.goog-text-highlight {
-  background: transparent !important;
-  background-color: transparent !important;
-  box-shadow: none !important;
-  border: none !important;
-  color: inherit !important;
-}
+  -webkit-font-smoothing:
+    antialiased;
 
-body > .skiptranslate {
-  display: none !important;
-  position: fixed !important;
-  top: -10000px !important;
-  left: -10000px !important;
-  width: 1px !important;
-  height: 1px !important;
-  overflow: hidden !important;
-  visibility: hidden !important;
-  pointer-events: none !important;
-}
-
-html.translated-ltr,
-html.translated-rtl,
-html body,
-body.translated-ltr,
-body.translated-rtl {
-  top: 0 !important;
-  margin-top: 0 !important;
-  padding-top: 0 !important;
-}
-
-#google_translate_element .goog-te-gadget {
-  display: block !important;
-  color: transparent !important;
-  font-size: 0 !important;
-  line-height: 0 !important;
-}
-
-#google_translate_element .goog-te-gadget .goog-te-combo {
-  display: block !important;
-  font-size: 14px !important;
-  line-height: normal !important;
-}
-
-.goog-te-menu-frame,
-iframe.goog-te-menu-frame,
-.goog-te-balloon-frame,
-iframe.goog-te-balloon-frame,
-.VIpgJd-ZVi9od-ORHb-OEVmcd,
-.VIpgJd-ZVi9od-ORHb,
-.VIpgJd-ZVi9od-ORHb-KE6vqe,
-.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
-.VIpgJd-ZVi9od-l4eHX,
-.VIpgJd-yAWNEb-L7lbkb,
-.VIpgJd-ZVi9od-vH1Gmf,
-.VIpgJd-ZVi9od-xl07Ob,
-.VIpgJd-ZVi9od-SmfZ {
-  display: none !important;
-  visibility: hidden !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-  position: fixed !important;
-  left: -10000px !important;
-  top: -10000px !important;
-  width: 0 !important;
-  height: 0 !important;
-  max-width: 0 !important;
-  max-height: 0 !important;
-  z-index: -9999 !important;
-}
-
-.goog-logo-link,
-.goog-te-gadget-icon,
-.goog-te-spinner-pos,
-.goog-te-ftab,
-.goog-te-ftab-link,
-.goog-te-menu2,
-.goog-te-menu2-item {
-  display: none !important;
-  visibility: hidden !important;
-}
-
-.goog-te-gadget {
-  color: transparent !important;
-  font-size: 0 !important;
-  line-height: 0 !important;
-}
-
-html,
-body,
-body.translated-ltr,
-body.translated-rtl {
-  top: 0 !important;
-  margin-top: 0 !important;
-  padding-top: 0 !important;
-}
-
-body {
-  position: relative !important;
+  text-rendering:
+    optimizeLegibility;
 }
 
 a {
-  color: inherit;
-  text-decoration: none;
-  -webkit-tap-highlight-color: transparent;
+  color:inherit;
+  text-decoration:none;
+
+  -webkit-tap-highlight-color:
+    transparent;
 }
 
-button, select {
-  font: inherit;
-  -webkit-tap-highlight-color: transparent;
+button {
+  font:inherit;
+
+  -webkit-tap-highlight-color:
+    transparent;
 }
 
 button:focus-visible,
-a:focus-visible,
-select:focus-visible,
-[tabindex="0"]:focus-visible,
-summary:focus-visible {
-  outline: 2px solid var(--gold);
-  outline-offset: 4px;
+a:focus-visible {
+  outline:
+    2px solid var(--gold);
+
+  outline-offset:
+    4px;
 }
 
-/* BREATHING SPECTRUM TEXT EFFECT FOR PHRINUSOMYIS™ */
-.phrinusomyis-spectrum {
-  display: inline-block;
-  font-weight: 850;
-  background-image: linear-gradient(
-    90deg,
-    #ff1e1e 0%,
-    #ff7a00 10%,
-    #ffd700 20%,
-    #1be845 30%,
-    #00e5ff 40%,
-    #1e5eff 50%,
-    #8b2eff 60%,
-    #ff5ec4 70%,
-    #ff1476 78%,
-    #00d4c8 86%,
-    #b678ff 93%,
-    #ffd700 100%,
-    #ff1e1e 110%
-  );
-  background-size: 240% 100%;
-  background-position: 0% 50%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-  animation: phrinusomyisBreathing 7s ease-in-out infinite;
-  will-change: background-position, filter;
-}
-
-@keyframes phrinusomyisBreathing {
-  0% {
-    background-position: 0% 50%;
-    filter: brightness(0.95) drop-shadow(0 0 0px rgba(255, 215, 0, 0));
-  }
-  50% {
-    background-position: 100% 50%;
-    filter: brightness(1.18) drop-shadow(0 0 6px rgba(197, 163, 107, 0.32));
-  }
-  100% {
-    background-position: 0% 50%;
-    filter: brightness(0.95) drop-shadow(0 0 0px rgba(255, 215, 0, 0));
-  }
-}
-
-/* ALL IMAGES: DISPLAY THE COMPLETE IMAGE */
 img {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  object-fit: contain;
-  object-position: center;
+  display:block;
+
+  width:100%;
+  max-width:100%;
+
+  height:auto;
 }
 
-/* ANDROID APPLICATION SHELL */
+/* =========================================
+   PHRINUSOMYIS™ SPECTRUM
+========================================= */
+
+.phrinusomyis-spectrum {
+  display:inline-block;
+
+  font-weight:850;
+
+  background-image:
+    linear-gradient(
+      90deg,
+
+      #ff1e1e 0%,
+      #ff7a00 10%,
+      #ffd700 20%,
+      #1be845 30%,
+      #00e5ff 40%,
+      #1e5eff 50%,
+      #8b2eff 60%,
+      #ff5ec4 70%,
+      #ff1476 78%,
+      #00d4c8 86%,
+      #b678ff 93%,
+      #ffd700 100%,
+      #ff1e1e 110%
+    );
+
+  background-size:
+    240% 100%;
+
+  background-position:
+    0 50%;
+
+  -webkit-background-clip:
+    text;
+
+  background-clip:
+    text;
+
+  color:
+    transparent;
+
+  -webkit-text-fill-color:
+    transparent;
+
+  animation:
+    phrinusomyisSpectrum
+    7s
+    ease-in-out
+    infinite;
+}
+
+@keyframes phrinusomyisSpectrum {
+
+  0%,
+  100% {
+    background-position:
+      0 50%;
+
+    filter:
+      brightness(.95);
+  }
+
+  50% {
+    background-position:
+      100% 50%;
+
+    filter:
+      brightness(1.18)
+      drop-shadow(
+        0 0 6px
+        rgba(197,163,107,.32)
+      );
+  }
+}
+
+/* =========================================
+   APP LAYOUT
+========================================= */
+
 .app-view {
-  position: relative;
-  z-index: 2;
-  width: 100%;
-  max-width: var(--content-width);
-  margin: 0 auto;
-  padding-top: 10px;
-  padding-right: max(12px,env(safe-area-inset-right));
-  padding-bottom: max(30px,env(safe-area-inset-bottom));
-  padding-left: max(12px,env(safe-area-inset-left));
-  display: grid;
-  gap: var(--page-gap);
+  width:100%;
+
+  margin:0;
+
+  padding:
+    10px
+    max(
+      12px,
+      env(safe-area-inset-right)
+    )
+    max(
+      30px,
+      env(safe-area-inset-bottom)
+    )
+    max(
+      12px,
+      env(safe-area-inset-left)
+    );
+
+  display:grid;
+
+  grid-template-columns:
+    minmax(0,1fr);
+
+  gap:
+    var(--page-gap);
+
+  touch-action:pan-y pinch-zoom;
 }
 
-/* CARDS */
-.app-card,
-.app-statement {
-  position: relative;
-  width: 100%;
-  min-width: 0;
-  margin: 0;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--surface);
-  box-shadow: var(--shadow);
-}
+/* =========================================
+   APP CARDS
+========================================= */
 
 .app-card {
-  padding: 18px;
+  position:relative;
+
+  width:100%;
+  min-width:0;
+
+  margin:0;
+
+  padding:18px;
+
+  overflow:hidden;
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    var(--radius);
+
+  background:
+    var(--surface);
+
+  box-shadow:
+    var(--shadow);
 }
 
 .app-card-dark {
   background:
-    radial-gradient(circle at 90% 0,rgba(197,163,107,.10),transparent 42%),
+    radial-gradient(
+      circle at 90% 0,
+      rgba(197,163,107,.10),
+      transparent 42%
+    ),
     var(--surface);
 }
 
-/* TYPOGRAPHY */
-.section-label,
-.eyebrow {
-  margin: 0 0 9px;
-  color: var(--gold);
-  font-size: 10px;
-  font-weight: 850;
-  line-height: 1.35;
-  letter-spacing: 2.2px;
-  text-transform: uppercase;
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+
+.section-label {
+  display:block;
+
+  margin:
+    0 0 9px;
+
+  color:
+    var(--gold);
+
+  font-size:
+    10px;
+
+  font-weight:
+    850;
+
+  line-height:
+    1.35;
+
+  letter-spacing:
+    2.1px;
+
+  text-transform:
+    uppercase;
 }
 
 .section-heading {
-  max-width: none;
-  margin: 0;
-  color: var(--ivory);
-  font-family: var(--heading-font);
-  font-size: clamp(28px,8.5vw,42px);
-  font-weight: 800;
-  line-height: 1.08;
-  letter-spacing: -1px;
+  margin:0;
+
+  color:
+    var(--ivory);
+
+  font-family:
+    var(--heading-font);
+
+  font-size:
+    clamp(
+      28px,
+      8.5vw,
+      39px
+    );
+
+  font-weight:
+    800;
+
+  line-height:
+    1.08;
+
+  letter-spacing:
+    -1px;
+
+  overflow-wrap:
+    anywhere;
 }
 
-.section-intro,
-.app-copy {
-  max-width: none;
-  margin: 14px 0 0;
-  color: var(--muted);
-  font-size: 15px;
-  line-height: 1.65;
+.section-intro {
+  margin:
+    14px 0 0;
+
+  color:
+    var(--muted);
+
+  font-size:
+    15px;
+
+  line-height:
+    1.7;
 }
 
-.gold-line {
-  width: 52px;
-  height: 3px;
-  margin: 18px 0;
-  border-radius: 999px;
-  background: var(--bronze);
-}
+/* =========================================
+   BUTTON
+========================================= */
 
-/* BUTTONS */
 .app-button {
-  position: relative;
-  overflow: hidden;
-  min-height: 48px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-top: 18px;
-  padding: 12px 19px;
-  border: 1px solid var(--gold);
-  border-radius: 999px;
-  background: var(--gold);
-  color: var(--background);
-  font-size: 11px;
-  font-weight: 850;
-  line-height: 1;
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-  cursor: pointer;
-  touch-action: manipulation;
+  min-height:50px;
+
+  display:inline-flex;
+
+  align-items:center;
+  justify-content:center;
+
+  gap:8px;
+
+  margin-top:18px;
+
+  padding:
+    13px 19px;
+
+  border:
+    1px solid var(--gold);
+
+  border-radius:
+    999px;
+
+  background:
+    var(--gold);
+
+  color:
+    var(--background);
+
+  font-size:
+    11px;
+
+  font-weight:
+    850;
+
+  line-height:
+    1.15;
+
+  letter-spacing:
+    1px;
+
+  text-align:center;
+
+  text-transform:
+    uppercase;
+
+  cursor:pointer;
+
+  touch-action:
+    manipulation;
 }
 
 .app-button:active {
-  transform: scale(.97);
-  background: var(--bronze);
+  transform:
+    scale(.97);
 }
 
-.app-button::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -120%;
-  width: 75%;
-  height: 100%;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 248, 220, .42),
-    transparent
-  );
-  transform: skewX(-22deg);
-  animation: xmasBtnShine 5.5s ease-in-out infinite;
-  pointer-events: none;
+/* =========================================
+   HERO
+========================================= */
+
+.legal-hero {
+  position:relative;
+
+  min-height:
+    min(625px,84svh);
+
+  padding:0;
+
+  isolation:isolate;
+
+  background:
+    radial-gradient(
+      circle at 88% 10%,
+      rgba(197,163,107,.20),
+      transparent 35%
+    ),
+    linear-gradient(
+      145deg,
+      #302e28,
+      #171715 68%
+    );
 }
 
-@keyframes xmasBtnShine {
-  0%, 72%, 100% { left: -120%; }
-  88% { left: 145%; }
+.legal-hero::before,
+.legal-hero::after {
+  content:"";
+
+  position:absolute;
+
+  z-index:-1;
+
+  border:
+    1px solid
+    rgba(197,163,107,.20);
+
+  border-radius:
+    50%;
+
+  pointer-events:none;
 }
 
-/* HERO */
-.app-hero {
-  position: relative;
-  min-height: 0;
-  padding: 0;
-  overflow: visible;
-  isolation: isolate;
+.legal-hero::before {
+  width:390px;
+  height:390px;
+
+  top:-100px;
+  right:-175px;
 }
 
-.hero-background {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  width: 100%;
-  height: 100%;
-  border-radius: var(--radius);
-  object-fit: contain;
-  object-position: center top;
-  background: var(--background);
-}
+.legal-hero::after {
+  width:255px;
+  height:255px;
 
-.app-hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: var(--radius);
-  background: linear-gradient(
-    to top,
-    rgba(23,23,21,.99) 3%,
-    rgba(23,23,21,.83) 34%,
-    rgba(23,23,21,.50) 68%,
-    rgba(23,23,21,.18)
-  );
-  pointer-events: none;
+  top:-20px;
+  right:-105px;
 }
 
 .hero-content {
-  min-height: 620px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding: 28px 20px 24px;
+  min-height:
+    min(625px,84svh);
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:
+    flex-end;
+
+  padding:
+    28px 20px 25px;
 }
 
 .hero-logo-wrap {
-  position: relative;
-  display: inline-block;
-  width: fit-content;
-  overflow: visible;
+  position:relative;
+  display:inline-block;
+  width:fit-content;
+  overflow:visible;
 }
 
 .hero-logo {
-  width: 145px;
-  height: auto;
-  margin: 0 0 17px;
-  padding: 7px;
-  border-radius: 10px;
-  background: var(--ivory);
-  object-fit: contain;
+  width:140px;
+
+  margin:
+    0 0 18px;
+
+  padding:7px;
+
+  border-radius:
+    10px;
+
+  background:
+    var(--ivory);
 }
 
 .hero-kicker {
-  margin: 0 0 10px;
-  color: var(--gold);
-  font-size: 10px;
-  font-weight: 850;
-  letter-spacing: 2.3px;
-  text-transform: uppercase;
+  margin:
+    0 0 11px;
+
+  color:
+    var(--gold);
+
+  font-size:
+    10px;
+
+  font-weight:
+    850;
+
+  letter-spacing:
+    2.2px;
+
+  text-transform:
+    uppercase;
 }
 
-.app-hero h1 {
-  margin: 0;
-  font-family: var(--heading-font);
-  font-size: clamp(38px,11vw,55px);
-  font-weight: 850;
-  line-height: .98;
-  letter-spacing: -1.8px;
+.legal-hero h1 {
+  margin:0;
+
+  color:
+    var(--ivory);
+
+  font-family:
+    var(--heading-font);
+
+  font-size:
+    clamp(
+      38px,
+      10.8vw,
+      60px
+    );
+
+  font-weight:
+    850;
+
+  line-height:
+    .97;
+
+  letter-spacing:
+    -1.7px;
+
+  overflow-wrap:
+    anywhere;
 }
 
-.app-hero h1 span {
-  display: block;
-  color: var(--gold);
+.legal-hero h1 span {
+  display:block;
+
+  color:
+    var(--gold-light);
+}
+
+.hero-tagline {
+  margin:
+    16px 0 0;
+
+  color:
+    var(--gold-light);
+
+  font-family:
+    var(--editorial-font);
+
+  font-size:
+    20px;
+
+  font-style:
+    italic;
+
+  line-height:
+    1.4;
 }
 
 .hero-description {
-  margin: 17px 0 0;
-  color: #ddd6ca;
-  font-size: 14px;
-  line-height: 1.55;
+  margin:
+    13px 0 0;
+
+  color:
+    #ddd6ca;
+
+  font-size:
+    14px;
+
+  line-height:
+    1.65;
 }
 
-/* QUICK ACTIONS */
-.quick-actions {
-  display: grid;
-  grid-template-columns: repeat(4,minmax(0,1fr));
-  gap: 8px;
+.hero-index {
+  position:absolute;
+
+  right:18px;
+  bottom:18px;
+
+  color:
+    rgba(197,163,107,.15);
+
+  font-family:
+    var(--editorial-font);
+
+  font-size:
+    70px;
+
+  line-height:
+    1;
+
+  pointer-events:
+    none;
 }
 
-.quick-action {
-  min-width: 0;
-  min-height: 88px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 7px;
-  padding: 10px 5px;
-  border: 1px solid var(--line);
-  border-radius: var(--small-radius);
-  background: linear-gradient(145deg,#2c2b26,#1d1d1a);
-  color: var(--gold);
-  cursor: pointer;
-  touch-action: manipulation;
-  box-shadow: 0 9px 22px rgba(0,0,0,.19);
+/* =========================================
+   DOCUMENT STATUS
+========================================= */
+
+.legal-meta {
+  display:grid;
+
+  grid-template-columns:
+    1fr;
+
+  gap:9px;
+
+  margin-top:
+    17px;
 }
 
-.quick-action:active {
-  transform: scale(.96);
-  background: #353229;
-}
+.meta-item {
+  padding:
+    13px 14px;
 
-.quick-action-icon {
-  width: 27px;
-  height: 27px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
+  border:
+    1px solid var(--line);
 
-.quick-action-icon svg {
-  width: 25px;
-  height: 25px;
-  fill: currentColor;
-}
+  border-radius:
+    12px;
 
-.quick-action-name {
-  overflow: hidden;
-  color: var(--ivory);
-  font-size: 10px;
-  font-weight: 750;
-  line-height: 1.15;
-  text-align: center;
-  text-overflow: ellipsis;
-}
-
-/* ORGANISATION */
-.identity-panel {
-  margin-top: 16px;
-  padding: 18px;
-  border: 1px solid var(--line);
-  border-left: 3px solid var(--gold);
-  border-radius: var(--small-radius);
-  background: var(--background);
-}
-
-.identity-statement {
-  margin: 0;
-  font-family: var(--heading-font);
-  font-size: 25px;
-  font-weight: 700;
-  line-height: 1.22;
-}
-
-.identity-tagline {
-  margin: 18px 0 0;
-  color: var(--gold);
-  font-size: 10px;
-  font-weight: 850;
-  letter-spacing: 1.8px;
-}
-
-/* STATEMENT */
-.app-statement {
-  padding: 27px 20px;
-  text-align: center;
-  background: linear-gradient(135deg,#25241f,#302e28);
-}
-
-.app-statement p {
-  position: relative;
-  z-index: 3;
-  margin: 0 0 8px;
-  color: var(--gold);
-  font-size: 10px;
-  font-weight: 850;
-  letter-spacing: 2.4px;
-}
-
-.app-statement h2 {
-  position: relative;
-  z-index: 3;
-  margin: 0;
-  font-family: var(--heading-font);
-  font-size: 27px;
-  font-weight: 800;
-  line-height: 1.12;
-}
-
-/* HORIZONTAL SPORTS AND NEWS RAILS */
-.app-rail {
-  display: flex;
-  gap: 11px;
-  margin-top: 20px;
-  padding: 2px 2px 9px;
-  overflow-x: auto;
-  overflow-y: hidden;
-  scroll-snap-type: x mandatory;
-  scroll-padding-inline: 2px;
-  overscroll-behavior-x: contain;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
-  touch-action: pan-x pan-y;
-}
-
-.app-rail::-webkit-scrollbar {
-  display: none;
-}
-
-.app-slide {
-  flex: 0 0 88%;
-  min-width: 0;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--background);
-  scroll-snap-align: center;
-  scroll-snap-stop: always;
-  touch-action: pan-x pan-y;
-}
-
-/* RAIL IMAGES: NATURAL HEIGHT, NO CROPPING */
-.app-slide img {
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-  object-position: center;
-  background: var(--background);
-}
-
-.app-caption {
-  min-height: 56px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 9px 13px;
-  background: var(--background);
-  color: var(--gold);
-  font-size: 13px;
-  font-weight: 850;
-  line-height: 1.25;
-  letter-spacing: 1.3px;
-  text-align: center;
-  text-transform: uppercase;
-}
-
-/* FORMATS */
-.formats-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 10px;
-  margin-top: 18px;
-}
-
-.format-card {
-  padding: 18px;
-  border: 1px solid var(--line);
-  border-radius: var(--small-radius);
-  background: var(--background);
-}
-
-.format-number {
-  margin-bottom: 8px;
-  color: var(--bronze);
-  font-size: 27px;
-  font-weight: 800;
-}
-
-.format-card h3 {
-  margin: 0 0 7px;
-  font-family: var(--heading-font);
-  font-size: 21px;
-  font-weight: 750;
-}
-
-.format-card p {
-  margin: 0;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-/* VIKQUATHEL */
-.vikquathel-card {
   background:
-    linear-gradient(90deg,rgba(23,23,21,.96),rgba(23,23,21,.68)),
-    url("https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS001.jpg")
-    center/contain no-repeat;
+    var(--background);
 }
 
-.vikquathel-card .section-heading {
-  font-size: clamp(39px,12vw,55px);
+.meta-item span {
+  display:block;
+
+  color:
+    var(--gold);
+
+  font-size:
+    8px;
+
+  font-weight:
+    850;
+
+  letter-spacing:
+    1.5px;
+
+  text-transform:
+    uppercase;
 }
 
-/* TWO-PANEL SLIDESHOWS */
-.dual-presentation {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 12px;
-  margin-top: 20px;
+.meta-item strong {
+  display:block;
+
+  margin-top:
+    5px;
+
+  color:
+    var(--text-soft);
+
+  font-size:
+    12px;
+
+  line-height:
+    1.45;
 }
 
-.media-card {
-  min-width: 0;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--background);
+/* =========================================
+   LEGAL INTRO
+========================================= */
+
+.legal-intro {
+  padding:
+    18px;
+
+  border:
+    1px solid var(--line);
+
+  border-inline-start:
+    3px solid var(--gold);
+
+  border-radius:
+    var(--small-radius);
+
+  background:
+    var(--background);
 }
 
-/* SLIDESHOW: COMPLETE IMAGE, NATURAL ASPECT RATIO */
-.slideshow-panel {
-  position: relative;
-  width: 100%;
-  height: auto;
-  min-height: 0;
-  overflow: hidden;
-  background: var(--background);
-  touch-action: pan-y;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-  aspect-ratio: auto;
+.legal-intro h2 {
+  margin:
+    10px 0 0;
+
+  color:
+    var(--ivory);
+
+  font-family:
+    var(--heading-font);
+
+  font-size:
+    29px;
+
+  font-weight:
+    800;
+
+  line-height:
+    1.12;
 }
 
-.slideshow-panel img {
-  position: relative;
-  inset: auto;
-  width: 100%;
-  height: auto;
-  max-height: none;
-  object-fit: contain;
-  object-position: center;
-  background: var(--background);
-  opacity: 0;
-  transform: none;
-  transition: opacity .65s ease;
-  pointer-events: none;
+.legal-intro p {
+  margin:
+    15px 0 0;
+
+  color:
+    var(--text-soft);
+
+  font-family:
+    var(--editorial-font);
+
+  font-size:
+    16px;
+
+  line-height:
+    1.72;
 }
 
-.slideshow-panel img:not(.is-active) {
-  display: none;
+.highlight-panel {
+  margin-top:
+    18px;
+
+  padding:
+    18px;
+
+  border:
+    1px solid var(--line-strong);
+
+  border-inline-start:
+    4px solid var(--gold);
+
+  border-radius:
+    13px;
+
+  background:
+    rgba(197,163,107,.09);
 }
 
-.slideshow-panel img.is-active {
-  display: block;
-  opacity: 1;
-  transform: none;
+.highlight-panel p {
+  margin:0;
+
+  color:
+    var(--gold-light);
+
+  font-size:
+    13px;
+
+  line-height:
+    1.78;
 }
 
-/* PERFUME BOX: SHORTENED MOBILE HEIGHT, FULL UNCROPPED IMAGE, ZERO SIDE BLACK SPACE */
-#perfume .media-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding-top: 12px;
-  background: var(--background);
+/* =========================================
+   PAGE NAVIGATION
+========================================= */
+
+.page-navigation {
+  padding:18px;
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    var(--small-radius);
+
+  background:
+    var(--background);
 }
 
-#perfume .slideshow-panel {
-  width: auto;
-  max-width: 100%;
-  margin: 0 auto;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: transparent;
-  overflow: hidden;
+.page-navigation h3 {
+  margin:
+    0 0 9px;
+
+  color:
+    var(--gold);
+
+  font-size:
+    10px;
+
+  font-weight:
+    850;
+
+  letter-spacing:
+    1.8px;
+
+  text-transform:
+    uppercase;
 }
 
-#perfume .slideshow-panel img.is-active {
-  display: block;
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  max-height: none;
-  object-fit: contain;
-  object-position: center;
-  background: transparent;
+.page-navigation a {
+  min-height:44px;
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  padding:
+    10px 0;
+
+  border-bottom:
+    1px solid
+    rgba(197,163,107,.15);
+
+  color:
+    var(--muted);
+
+  font-size:
+    13px;
+
+  line-height:
+    1.4;
 }
 
-#perfume .app-caption {
-  width: 100%;
+.page-navigation a:last-child {
+  border-bottom:0;
 }
 
-/* MAGAZINE CAPTIONS */
-.magazine-caption {
-  min-height: 104px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 4px;
-  padding: 15px 17px;
+.page-navigation a::after {
+  content:"›";
+
+  margin-inline-start:
+    auto;
+
+  color:
+    var(--gold);
+
+  font-size:
+    20px;
 }
 
-.magazine-number {
-  color: var(--bronze);
-  font-size: 9px;
-  font-weight: 850;
-  letter-spacing: 2px;
+/* =========================================
+   LEGAL SECTIONS
+========================================= */
+
+.legal-section {
+  scroll-margin-top:
+    12px;
 }
 
-.magazine-title {
-  color: var(--gold);
-  font-size: 18px;
-  font-weight: 850;
+.legal-section +
+.legal-section {
+  margin-top:
+    38px;
 }
 
-.magazine-statement {
-  color: var(--muted);
-  font-size: 13px;
-  font-style: italic;
+.legal-number {
+  display:block;
+
+  margin-bottom:
+    10px;
+
+  color:
+    var(--gold);
+
+  font-size:
+    9px;
+
+  font-weight:
+    850;
+
+  letter-spacing:
+    1.7px;
+
+  text-transform:
+    uppercase;
 }
 
-/* FAQ */
-.faq-list {
-  margin-top: 18px;
+.legal-section h2 {
+  margin:
+    0 0 15px;
+
+  color:
+    var(--gold-light);
+
+  font-family:
+    var(--heading-font);
+
+  font-size:
+    25px;
+
+  font-weight:
+    800;
+
+  line-height:
+    1.18;
 }
 
-.faq-item {
-  margin-bottom: 9px;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 15px;
-  background: var(--background);
+.legal-section p {
+  margin:
+    0 0 17px;
+
+  color:
+    var(--text-soft);
+
+  font-size:
+    14px;
+
+  line-height:
+    1.82;
 }
 
-.faq-item summary {
-  min-height: 56px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  padding: 14px 15px;
-  cursor: pointer;
-  list-style: none;
-  font-size: 16px;
-  font-weight: 750;
-  touch-action: manipulation;
+.legal-section p:last-child {
+  margin-bottom:0;
 }
 
-.faq-item summary::-webkit-details-marker {
-  display: none;
+.legal-section ul {
+  margin:
+    17px 0;
+
+  padding-left:
+    21px;
+
+  color:
+    var(--text-soft);
 }
 
-.faq-item summary::after {
-  content: "+";
-  flex: 0 0 auto;
-  color: var(--gold);
-  font-size: 22px;
+.legal-section li {
+  margin-bottom:
+    11px;
+
+  padding-left:
+    3px;
+
+  font-size:
+    14px;
+
+  line-height:
+    1.72;
 }
 
-.faq-item[open] summary::after {
-  content: "−";
+.legal-section li::marker {
+  color:
+    var(--gold);
 }
 
-.faq-item p {
-  margin: 0;
-  padding: 0 15px 16px;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.6;
+.legal-section-dark,
+.legal-section-gold {
+  margin-right:-18px;
+  margin-left:-18px;
+
+  padding:
+    25px 18px;
+
+  border-top:
+    1px solid var(--line);
+
+  border-bottom:
+    1px solid var(--line);
 }
 
-/* BOTTOM MOBILE TAP MENU */
+.legal-section-dark {
+  background:
+    radial-gradient(
+      circle at 88% 7%,
+      rgba(197,163,107,.11),
+      transparent 37%
+    ),
+    linear-gradient(
+      145deg,
+      #302e28,
+      #1a1a18
+    );
+}
+
+.legal-section-gold {
+  background:
+    linear-gradient(
+      145deg,
+      rgba(197,163,107,.12),
+      rgba(197,163,107,.03)
+    );
+
+  border-color:
+    var(--line-strong);
+}
+
+/* =========================================
+   RIGHTS SUMMARY
+========================================= */
+
+.rights-summary {
+  text-align:center;
+
+  padding:
+    28px 20px;
+
+  background:
+    radial-gradient(
+      circle at 50% 115%,
+      rgba(197,163,107,.18),
+      transparent 53%
+    ),
+    var(--surface-deep);
+}
+
+.rights-summary h2 {
+  margin:
+    8px 0 0;
+
+  color:
+    var(--ivory);
+
+  font-family:
+    var(--heading-font);
+
+  font-size:
+    27px;
+
+  font-weight:
+    800;
+
+  line-height:
+    1.12;
+}
+
+.rights-summary p {
+  margin:
+    16px auto 0;
+
+  color:
+    var(--text-soft);
+
+  font-family:
+    var(--editorial-font);
+
+  font-size:
+    16px;
+
+  line-height:
+    1.7;
+}
+
+.rights-summary strong {
+  display:block;
+
+  margin-top:
+    18px;
+
+  color:
+    var(--gold-light);
+
+  font-family:
+    var(--editorial-font);
+
+  font-size:
+    22px;
+
+  line-height:
+    1.4;
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact-card {
+  padding:
+    30px 20px;
+
+  text-align:center;
+
+  background:
+    radial-gradient(
+      circle at 50% 110%,
+      rgba(197,163,107,.20),
+      transparent 58%
+    ),
+    linear-gradient(
+      145deg,
+      var(--surface-deep),
+      var(--surface-soft)
+    );
+}
+
+.contact-card h2 {
+  margin:
+    10px 0 0;
+
+  color:
+    var(--ivory);
+
+  font-family:
+    var(--heading-font);
+
+  font-size:
+    29px;
+
+  font-weight:
+    800;
+
+  line-height:
+    1.12;
+}
+
+.contact-card p {
+  margin:
+    16px auto 0;
+
+  color:
+    var(--text-soft);
+
+  font-size:
+    14px;
+
+  line-height:
+    1.75;
+}
+
+.contact-card .app-button {
+  width:100%;
+}
+
+/* =========================================
+   FINAL ORGANISATION CARD
+========================================= */
+
+.app-information {
+  text-align:center;
+}
+
+.app-information p {
+  margin:
+    14px 0 0;
+
+  color:
+    var(--muted);
+
+  font-size:
+    13px;
+
+  line-height:
+    1.75;
+}
+
+.app-motto {
+  display:block;
+
+  margin-top:
+    18px;
+
+  color:
+    var(--gold);
+
+  font-size:
+    9px;
+
+  font-weight:
+    850;
+
+  letter-spacing:
+    2px;
+
+  text-transform:
+    uppercase;
+}
+
+/* =========================================
+   BOTTOM MOBILE TAP MENU (WITH BACK)
+========================================= */
+
 .bottom-tab-bar {
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 950;
-  width: 100%;
-  background: rgba(18, 18, 16, 0.97);
-  border-top: 1px solid rgba(197, 163, 107, 0.22);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  padding-bottom: env(safe-area-inset-bottom);
-  box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.55);
+  position:fixed;
+  left:0;
+  right:0;
+  bottom:0;
+  z-index:950;
+  width:100%;
+  background:rgba(18, 18, 16, 0.97);
+  border-top:1px solid rgba(197, 163, 107, 0.22);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  padding-bottom:env(safe-area-inset-bottom);
+  box-shadow:0 -8px 28px rgba(0, 0, 0, 0.55);
 }
 
 .bottom-tab-inner {
-  width: 100%;
-  max-width: var(--content-width);
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  align-items: stretch;
-  gap: 4px;
-  padding: 6px 8px;
-}
-
-.bottom-tab-inner.is-back-hidden {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  width:100%;
+  max-width:860px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(6, minmax(0, 1fr));
+  align-items:center;
+  gap:2px;
+  padding:5px 6px;
 }
 
 .bottom-tab-btn {
-  position: relative;
-  min-width: 0;
-  width: 100%;
-  height: 54px;
-  min-height: 54px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 3px;
-  padding: 6px 3px;
-  border: 1px solid transparent;
-  border-radius: 13px;
-  background: transparent;
-  color: var(--ivory);
-  cursor: pointer;
-  touch-action: manipulation;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+  position:relative;
+  min-width:0;
+  min-height:54px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:4px;
+  padding:6px 2px;
+  border:1px solid transparent;
+  border-radius:13px;
+  background:transparent;
+  color:var(--ivory);
+  cursor:pointer;
+  touch-action:manipulation;
+  transition:background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
 }
 
 .bottom-tab-btn:active {
-  transform: scale(0.95);
+  transform:scale(0.95);
 }
 
 .bottom-tab-btn.is-active {
-  background: rgba(197, 163, 107, 0.20);
-  border-color: rgba(197, 163, 107, 0.34);
-  color: var(--gold);
-}
-
-/* Integrated Back tab: identical geometry to all other tabs, zero extra box/circle */
-.bottom-tab-btn[data-tab-back="true"] {
-  background: transparent;
-  border-color: transparent;
-  box-shadow: none;
-  color: var(--gold-bright);
-}
-
-.bottom-tab-btn[data-tab-back="true"]:active {
-  background: rgba(197, 163, 107, 0.16);
-}
-
-.bottom-tab-btn[data-tab-back="true"] .bottom-tab-label {
-  color: var(--gold-bright);
-  font-size: 11.5px;
-  font-weight: 900;
-  letter-spacing: 0.4px;
-  text-shadow: 0 0 8px rgba(0, 0, 0, 0.95), 0 0 10px rgba(255, 215, 130, 0.55);
-}
-
-.bottom-tab-btn[data-tab-back="true"].is-disabled,
-.bottom-tab-btn[data-tab-back="true"]:disabled {
-  opacity: 0.38;
-  cursor: default;
-  pointer-events: none;
-}
-
-.bottom-tab-btn[data-tab-back="true"].is-hidden {
-  display: none;
+  background:rgba(197, 163, 107, 0.18);
+  border-color:rgba(197, 163, 107, 0.32);
+  color:var(--gold);
 }
 
 .bottom-tab-icon {
-  width: 21px;
-  height: 21px;
-  flex: 0 0 21px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  width:21px;
+  height:21px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
 }
 
 .bottom-tab-icon svg {
-  width: 20px;
-  height: 20px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.9;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  width:20px;
+  height:20px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.9;
+  stroke-linecap:round;
+  stroke-linejoin:round;
 }
 
 .bottom-tab-label {
-  max-width: 100%;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.15;
-  color: inherit;
+  max-width:100%;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+  font-size:10.5px;
+  font-weight:700;
+  line-height:1.15;
+  color:inherit;
 }
 
-/* 21-LANGUAGE SELECTION DRAWER SHEET */
+.bottom-back-btn {
+  position:relative;
+  min-width:0;
+  width:52px;
+  height:52px;
+  margin:0 auto;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:2px;
+  padding:4px;
+  border-radius:999px;
+  border:1.5px solid rgba(197, 163, 107, 0.72);
+  background:radial-gradient(circle at 50% 35%, rgba(44, 42, 34, 0.96), rgba(17, 17, 15, 0.99));
+  color:var(--gold);
+  box-shadow:0 0 0 2px rgba(197, 163, 107, 0.14), 0 4px 14px rgba(0, 0, 0, 0.55);
+  cursor:pointer;
+  touch-action:manipulation;
+  transition:transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.bottom-back-btn::before {
+  content:"‹";
+  position:absolute;
+  top:-6px;
+  left:50%;
+  transform:translateX(-50%) rotate(90deg);
+  font-size:11px;
+  line-height:1;
+  color:var(--gold);
+  opacity:0.85;
+  pointer-events:none;
+}
+
+.bottom-back-btn:active {
+  transform:scale(0.93);
+  border-color:var(--gold-light);
+}
+
+.bottom-back-arrow {
+  width:18px;
+  height:18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.bottom-back-arrow svg {
+  width:17px;
+  height:17px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2.1;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.bottom-back-label {
+  font-size:9.5px;
+  font-weight:800;
+  line-height:1;
+  letter-spacing:0.2px;
+  color:var(--gold-light);
+}
+
+/* =========================================
+   DRAWER SHEET (SECTIONS + 21 LANGUAGES)
+========================================= */
+
 .more-drawer-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 940;
-  background: rgba(0, 0, 0, 0.68);
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transition: opacity 0.22s ease, visibility 0.22s ease;
+  position:fixed;
+  inset:0;
+  z-index:940;
+  background:rgba(0, 0, 0, 0.68);
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  transition:opacity 0.22s ease, visibility 0.22s ease;
 }
 
 .more-drawer-backdrop.is-open {
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
 }
 
 .more-drawer-sheet {
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: calc(66px + env(safe-area-inset-bottom));
-  z-index: 945;
-  width: 100%;
-  max-width: var(--content-width);
-  margin: 0 auto;
-  padding: 0 12px 10px;
-  transform: translateY(24px);
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transition: transform 0.24s ease, opacity 0.24s ease, visibility 0.24s ease;
+  position:fixed;
+  left:0;
+  right:0;
+  bottom:calc(68px + env(safe-area-inset-bottom));
+  z-index:945;
+  width:100%;
+  max-width:860px;
+  margin:0 auto;
+  padding:0 12px 10px;
+  transform:translateY(24px);
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  transition:transform 0.24s ease, opacity 0.24s ease, visibility 0.24s ease;
 }
 
 .more-drawer-sheet.is-open {
-  transform: translateY(0);
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
+  transform:translateY(0);
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
 }
 
 .more-drawer-panel {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 16px;
-  box-shadow: 0 -10px 36px rgba(0, 0, 0, 0.65);
-  max-height: 62vh;
-  display: flex;
-  flex-direction: column;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:16px;
+  box-shadow:0 -10px 36px rgba(0, 0, 0, 0.65);
+  max-height:66vh;
+  display:flex;
+  flex-direction:column;
+  overflow-y:auto;
+  touch-action:pan-y;
+  -webkit-overflow-scrolling:touch;
 }
 
 .more-drawer-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 12px;
-  flex: 0 0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:12px;
+  flex:0 0 auto;
 }
 
 .more-drawer-title {
-  margin: 0;
-  color: var(--gold);
-  font-size: 11px;
-  font-weight: 850;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+  margin:0;
+  color:var(--gold);
+  font-size:11px;
+  font-weight:850;
+  letter-spacing:2px;
+  text-transform:uppercase;
 }
 
 .more-drawer-close {
-  min-width: 34px;
-  min-height: 34px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--background);
-  color: var(--ivory);
-  font-size: 16px;
-  line-height: 1;
-  cursor: pointer;
+  min-width:34px;
+  min-height:34px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:var(--background);
+  color:var(--ivory);
+  font-size:16px;
+  line-height:1;
+  cursor:pointer;
+}
+
+.more-drawer-sections-grid {
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  gap:8px;
+  margin-bottom:14px;
+}
+
+.more-section-btn {
+  min-height:46px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding:10px 12px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:var(--background);
+  color:var(--ivory);
+  font-size:12px;
+  font-weight:750;
+  text-align:left;
+  cursor:pointer;
+  touch-action:manipulation;
+  transition:background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.more-section-btn:active {
+  background:rgba(197, 163, 107, 0.18);
+  border-color:var(--gold);
+  color:var(--gold);
+}
+
+.more-section-chevron {
+  color:var(--gold);
+  font-size:15px;
+  font-weight:700;
+}
+
+.more-drawer-subtitle {
+  margin:4px 0 10px;
+  color:var(--gold);
+  font-size:10px;
+  font-weight:850;
+  letter-spacing:1.8px;
+  text-transform:uppercase;
 }
 
 .more-drawer-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
-  overflow-y: auto;
-  padding-right: 2px;
-  -webkit-overflow-scrolling: touch;
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  gap:8px;
 }
 
 .more-drawer-item {
-  min-height: 46px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 10px 12px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--background);
-  color: var(--ivory);
-  font-size: 13px;
-  font-weight: 700;
-  text-align: left;
-  cursor: pointer;
-  touch-action: manipulation;
-  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+  min-height:46px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding:10px 12px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:var(--background);
+  color:var(--ivory);
+  font-size:13px;
+  font-weight:700;
+  text-align:left;
+  cursor:pointer;
+  touch-action:manipulation;
+  transition:background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
 
 .more-drawer-item:active,
 .more-drawer-item.is-selected {
-  background: rgba(197, 163, 107, 0.18);
-  border-color: var(--gold);
-  color: var(--gold);
+  background:rgba(197, 163, 107, 0.18);
+  border-color:var(--gold);
+  color:var(--gold);
 }
 
 .more-drawer-item-sub {
-  color: var(--muted);
-  font-size: 11px;
-  font-weight: 600;
+  color:var(--muted);
+  font-size:11px;
+  font-weight:600;
 }
 
 .more-drawer-item.is-selected .more-drawer-item-sub {
-  color: var(--gold);
+  color:var(--gold);
 }
 
-/* CHRISTMAS CAP, WRAPPED LIGHTS, MULTI-SIZE TREES & REAL SNOWDROPS */
+/* =========================================
+   CHRISTMAS CAP, WRAPPED LIGHTS, MULTI-SIZE TREES & 2PX SNOWDROPS
+========================================= */
+
 .xmas-cap-svg {
-  position: absolute;
-  top: -24px;
-  right: -18px;
-  width: 78px;
-  height: 62px;
-  z-index: 8;
-  pointer-events: none;
-  transform: rotate(15deg);
-  filter: drop-shadow(0 5px 10px rgba(0,0,0,.55));
+  position:absolute;
+  top:-24px;
+  right:-18px;
+  width:78px;
+  height:62px;
+  z-index:8;
+  pointer-events:none;
+  transform:rotate(15deg);
+  filter:drop-shadow(0 5px 10px rgba(0,0,0,.55));
 }
 
 .xmas-tree-cap {
-  position: absolute;
-  top: -13px;
-  right: -10px;
-  width: 34px;
-  height: 27px;
-  z-index: 5;
-  pointer-events: none;
-  transform: rotate(18deg);
-  filter: drop-shadow(0 3px 6px rgba(0,0,0,.45));
+  position:absolute;
+  top:-13px;
+  right:-10px;
+  width:34px;
+  height:27px;
+  z-index:5;
+  pointer-events:none;
+  transform:rotate(18deg);
+  filter:drop-shadow(0 3px 6px rgba(0,0,0,.45));
 }
 
 .xmas-tree-item {
-  position: relative;
-  display: inline-flex;
-  align-items: flex-end;
-  justify-content: center;
-  pointer-events: none;
-  will-change: transform;
+  position:relative;
+  display:inline-flex;
+  align-items:flex-end;
+  justify-content:center;
+  pointer-events:none;
+  will-change:transform;
 }
 
 .xmas-tree-item.phase-a {
-  animation: xmasSwayA 4.6s ease-in-out infinite;
-  transform-origin: bottom center;
+  animation:xmasSwayA 4.6s ease-in-out infinite;
+  transform-origin:bottom center;
 }
 
 .xmas-tree-item.phase-b {
-  animation: xmasSwayB 5.2s ease-in-out infinite;
-  animation-delay: -2.1s;
-  transform-origin: bottom center;
+  animation:xmasSwayB 5.2s ease-in-out infinite;
+  animation-delay:-2.1s;
+  transform-origin:bottom center;
 }
 
 .xmas-tree-item.phase-c {
-  animation: xmasSwayA 4.1s ease-in-out infinite reverse;
-  animation-delay: -1.1s;
-  transform-origin: bottom center;
+  animation:xmasSwayA 4.1s ease-in-out infinite reverse;
+  animation-delay:-1.1s;
+  transform-origin:bottom center;
 }
 
 @keyframes xmasSwayA {
-  0%, 100% { transform: rotate(0deg); }
-  50% { transform: rotate(2deg); }
+  0%, 100% { transform:rotate(0deg); }
+  50% { transform:rotate(2deg); }
 }
 
 @keyframes xmasSwayB {
-  0%, 100% { transform: rotate(0deg); }
-  50% { transform: rotate(-2deg); }
+  0%, 100% { transform:rotate(0deg); }
+  50% { transform:rotate(-2deg); }
 }
 
 .xmas-tree-svg {
-  display: block;
-  filter: drop-shadow(0 6px 14px rgba(0,0,0,.45));
+  display:block;
+  filter:drop-shadow(0 6px 14px rgba(0,0,0,.45));
 }
 
 .xmas-size-big .xmas-tree-svg {
-  width: 78px;
-  height: 104px;
+  width:78px;
+  height:104px;
 }
 
 .xmas-size-medium .xmas-tree-svg {
-  width: 58px;
-  height: 78px;
+  width:58px;
+  height:78px;
 }
 
 .xmas-size-small .xmas-tree-svg {
-  width: 42px;
-  height: 58px;
+  width:42px;
+  height:58px;
 }
 
 .xmas-size-big .xmas-tree-cap {
-  top: -13px;
-  right: -10px;
-  width: 34px;
-  height: 27px;
+  top:-13px;
+  right:-10px;
+  width:34px;
+  height:27px;
 }
 
 .xmas-size-medium .xmas-tree-cap {
-  top: -10px;
-  right: -8px;
-  width: 26px;
-  height: 21px;
+  top:-10px;
+  right:-8px;
+  width:26px;
+  height:21px;
 }
 
 .xmas-size-small .xmas-tree-cap {
-  top: -8px;
-  right: -6px;
-  width: 20px;
-  height: 16px;
+  top:-8px;
+  right:-6px;
+  width:20px;
+  height:16px;
 }
 
 .xmas-card-trees {
-  position: relative;
-  display: flex;
-  align-items: flex-end;
-  justify-content: flex-end;
-  gap: 8px;
-  margin-top: 14px;
-  padding-top: 8px;
-  pointer-events: none;
-  z-index: 2;
+  position:relative;
+  display:flex;
+  align-items:flex-end;
+  justify-content:flex-end;
+  gap:8px;
+  margin-top:14px;
+  padding-top:8px;
+  pointer-events:none;
+  z-index:2;
 }
 
 .xmas-card-trees.left-align {
-  justify-content: flex-start;
+  justify-content:flex-start;
 }
 
 @keyframes xmasStarPulse {
-  0%, 100% { transform: scale(1); opacity: .92; }
-  50% { transform: scale(1.15); opacity: 1; }
+  0%, 100% { transform:scale(1); opacity:.92; }
+  50% { transform:scale(1.15); opacity:1; }
 }
 
 .xmas-star-glow {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: xmasStarPulse 2.4s ease-in-out infinite;
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:xmasStarPulse 2.4s ease-in-out infinite;
 }
 
 @keyframes xmasLightChase {
-  0%, 100% { opacity: 1; transform: scale(1.12); }
-  50% { opacity: .22; transform: scale(.75); }
+  0%, 100% { opacity:1; transform:scale(1.12); }
+  50% { opacity:.22; transform:scale(.75); }
 }
 
 .xmas-bulb {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: xmasLightChase 1.5s ease-in-out infinite;
-  will-change: opacity, transform;
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:xmasLightChase 1.5s ease-in-out infinite;
+  will-change:opacity, transform;
 }
 
 .xmas-snow-layer {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 1200;
-  overflow: hidden;
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:1200;
+  overflow:hidden;
 }
 
 .xmas-snowflake {
-  position: absolute;
-  top: -24px;
-  left: var(--x, 50%);
-  width: var(--size, 3.5px);
-  height: var(--size, 3.5px);
-  border-radius: 999px;
-  background: radial-gradient(circle at 32% 32%, #ffffff 0%, #f0f8ff 60%, rgba(225,242,255,.85) 100%);
-  box-shadow: 0 0 6px rgba(255,255,255,.85), 0 1px 3px rgba(0,0,0,.45);
-  opacity: var(--op, .85);
-  will-change: transform;
+  position:absolute;
+  top:-24px;
+  left:var(--x, 50%);
+  width:2px;
+  height:2px;
+  border-radius:999px;
+  background:radial-gradient(circle at 32% 32%, #ffffff 0%, #f0f8ff 60%, rgba(225,242,255,.85) 100%);
+  box-shadow:0 0 6px rgba(255,255,255,.85), 0 1px 3px rgba(0,0,0,.45);
+  opacity:var(--op, .85);
+  will-change:transform;
   animation:
     xmasSnowFall var(--fall-dur, 7.5s) linear infinite,
     xmasSnowDrift var(--drift-dur, 2.8s) ease-in-out infinite alternate;
-  animation-delay: var(--delay, 0s);
+  animation-delay:var(--delay, 0s);
 }
 
 @keyframes xmasSnowFall {
-  0% { transform: translate3d(0, -24px, 0); }
-  100% { transform: translate3d(0, 105vh, 0); }
+  0% { transform:translate3d(0, -24px, 0); }
+  100% { transform:translate3d(0, 105vh, 0); }
 }
 
 @keyframes xmasSnowDrift {
-  0% { margin-left: calc(var(--drift, 18px) * -1); }
-  100% { margin-left: var(--drift, 18px); }
+  0% { margin-left:calc(var(--drift, 18px) * -1); }
+  100% { margin-left:var(--drift, 18px); }
 }
 
-/* RTL */
+/* =========================================
+   GOOGLE TRANSLATE (OFF-SCREEN & CLEAN)
+========================================= */
+
+#google_translate_element {
+  display:block !important;
+  position:fixed !important;
+  top:0 !important;
+  left:-10000px !important;
+  width:1px !important;
+  height:1px !important;
+  max-width:1px !important;
+  max-height:1px !important;
+  overflow:hidden !important;
+  opacity:0.001 !important;
+  pointer-events:none !important;
+  z-index:-1 !important;
+}
+
+.goog-te-banner-frame,
+iframe.goog-te-banner-frame,
+.goog-te-menu-frame,
+iframe.goog-te-menu-frame,
+.goog-te-balloon-frame,
+iframe.goog-te-balloon-frame,
+#goog-gt-tt,
+.goog-te-tooltip-container,
+.goog-tooltip,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-ORHb,
+.VIpgJd-ZVi9od-ORHb-KE6vqe,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
+body > .skiptranslate {
+  display:none !important;
+
+  visibility:hidden !important;
+
+  opacity:0 !important;
+
+  pointer-events:none !important;
+}
+
+.goog-text-highlight {
+  background:transparent !important;
+
+  border:0 !important;
+
+  box-shadow:none !important;
+
+  color:inherit !important;
+}
+
+html,
+html.translated-ltr,
+html.translated-rtl,
+body,
+body.translated-ltr,
+body.translated-rtl {
+  top:0 !important;
+
+  margin-top:0 !important;
+
+  padding-top:0 !important;
+}
+
+/* =========================================
+   RTL
+========================================= */
+
 html[dir="rtl"] body {
-  direction: rtl;
-  text-align: right;
+  direction:rtl;
+
+  text-align:right;
+
+  line-height:1.68;
 }
 
-html[dir="rtl"] .section-label,
-html[dir="rtl"] .eyebrow {
-  text-align: right;
+html[dir="rtl"] .hero-content {
+  align-items:flex-start;
 }
 
+html[dir="rtl"] .hero-logo {
+  margin-right:0;
+
+  margin-left:auto;
+}
+
+html[dir="rtl"] .page-navigation a::after {
+  transform:scaleX(-1);
+}
+
+html[dir="rtl"] .legal-section ul {
+  padding-right:21px;
+  padding-left:0;
+}
+
+html[dir="rtl"] .more-section-btn,
 html[dir="rtl"] .more-drawer-item {
-  text-align: right;
+  text-align:right;
 }
 
-/* SMALL ANDROID PHONES */
-@media (max-width: 350px) {
-  .quick-actions {
-    grid-template-columns: repeat(2,minmax(0,1fr));
+html[dir="rtl"] .hero-kicker,
+html[dir="rtl"] .section-label,
+html[dir="rtl"] .legal-number {
+  letter-spacing:.8px;
+}
+
+html[dir="rtl"] .legal-hero h1,
+html[dir="rtl"] .section-heading,
+html[dir="rtl"] .legal-section h2 {
+  letter-spacing:0;
+  line-height:1.18;
+}
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media(max-width:380px) {
+  .bottom-tab-label {
+    font-size:9px;
   }
 
-  .quick-action {
-    min-height: 74px;
+  .bottom-back-btn {
+    width:44px;
+    height:44px;
   }
 
-  .hero-content {
-    min-height: 580px;
+  .bottom-back-label {
+    font-size:8.5px;
+  }
+}
+
+@media(max-width:350px) {
+  :root {
+    --page-gap:11px;
+  }
+
+  .app-view {
+    padding-right:max(9px,env(safe-area-inset-right));
+    padding-left:max(9px,env(safe-area-inset-left));
   }
 
   .app-card {
-    padding: 15px;
+    padding:15px;
   }
 
-  .app-slide {
-    flex-basis: 94%;
+  .legal-hero,
+  .hero-content {
+    min-height:min(560px,84svh);
   }
 
-  .bottom-tab-label {
-    font-size: 10px;
+  .hero-content {
+    padding:22px 16px 20px;
   }
 
+  .hero-logo {
+    width:118px;
+    margin-bottom:13px;
+  }
+
+  .legal-hero h1 {
+    font-size:34px;
+  }
+
+  .hero-tagline {
+    font-size:18px;
+  }
+
+  .legal-section h2 {
+    font-size:22px;
+  }
+
+  .legal-section p,
+  .legal-section li {
+    font-size:13px;
+  }
+
+  .more-drawer-sections-grid,
   .more-drawer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns:1fr;
   }
 
   .xmas-cap-svg {
-    top: -18px;
-    right: -14px;
-    width: 60px;
-    height: 48px;
+    top:-18px;
+    right:-14px;
+    width:60px;
+    height:48px;
   }
 }
 
-/* ANDROID PHONES */
-@media (min-width: 351px) and (max-width: 560px) {
+/* =========================================
+   LANDSCAPE
+========================================= */
+
+@media(orientation:landscape) and (max-height:600px) {
+  .legal-hero,
   .hero-content {
-    min-height: 620px;
-  }
-
-  .app-slide {
-    flex-basis: 88%;
-  }
-}
-
-/* ANDROID TABLETS */
-@media (min-width: 561px) {
-  :root {
-    --content-width: 760px;
-    --page-gap: 17px;
-  }
-
-  .app-view {
-    padding-right: 20px;
-    padding-left: 20px;
-  }
-
-  .app-card {
-    padding: 23px;
+    min-height:470px;
   }
 
   .hero-content {
-    min-height: 650px;
-    padding: 36px;
-  }
-
-  .app-slide {
-    flex-basis: 65%;
-  }
-
-  .formats-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
-  }
-
-  .dual-presentation {
-    grid-template-columns: repeat(2,minmax(0,1fr));
-    gap: 14px;
-  }
-
-  .magazine-caption {
-    min-height: 120px;
-  }
-}
-
-/* LARGER ANDROID TABLETS */
-@media (min-width: 768px) {
-  :root {
-    --content-width: 960px;
-  }
-
-  .app-view {
-    padding: 18px 26px 40px;
-    gap: 18px;
-  }
-
-  .app-card {
-    padding: 28px;
-  }
-
-  .hero-content {
-    min-height: 690px;
-    padding: 44px;
+    padding:21px 19px;
   }
 
   .hero-logo {
-    width: 160px;
+    width:104px;
+    margin-bottom:11px;
   }
 
-  .app-hero h1 {
-    max-width: 750px;
-    font-size: clamp(52px,7vw,76px);
+  .legal-hero h1 {
+    font-size:clamp(38px,7vw,56px);
   }
 
   .hero-description {
-    max-width: 620px;
-    font-size: 16px;
-  }
-
-  .section-heading {
-    font-size: 42px;
-  }
-
-  .dual-presentation {
-    gap: 18px;
-  }
-
-  .app-slide {
-    flex-basis: 48%;
-  }
-
-  .sports-rail .app-slide {
-    flex-basis: 54%;
-  }
-
-  .formats-grid {
-    grid-template-columns: repeat(3,minmax(0,1fr));
-  }
-
-  .identity-statement {
-    font-size: 31px;
+    max-width:590px;
   }
 }
 
-/* WIDE TABLET LAYOUT: STILL THE SAME APP VIEW */
-@media (min-width: 1000px) {
-  :root {
-    --content-width: 1080px;
-  }
+/* =========================================
+   REDUCED MOTION
+========================================= */
 
-  .hero-content {
-    min-height: 720px;
-    padding: 52px;
-  }
-
-  .app-slide {
-    flex-basis: 42%;
-  }
-}
-
-/* LANDSCAPE ANDROID SCREENS */
-@media (orientation: landscape) and (max-height: 500px) {
-  .hero-content {
-    min-height: 480px;
-    padding: 20px;
-  }
-
-  .hero-logo {
-    width: 105px;
-  }
-}
-
-/* REDUCED MOTION */
-@media (prefers-reduced-motion: reduce) {
+@media(prefers-reduced-motion:reduce) {
   *,
   *::before,
   *::after {
-    scroll-behavior: auto !important;
-    animation-duration: .01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: .01ms !important;
+    scroll-behavior:auto !important;
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;
   }
 
   .xmas-snow-layer,
   .xmas-snowflake {
-    display: none !important;
+    display:none !important;
   }
 }
 </style>
@@ -1560,20 +1987,20 @@ html[dir="rtl"] .more-drawer-item {
 
 <body>
 
-<div id="google_translate_element" aria-hidden="true"></div>
+<div
+  id="google_translate_element"
+  class="notranslate"
+  translate="no"
+  aria-hidden="true"
+></div>
 
 <main class="app-view">
 
-<!-- HERO -->
-<section class="app-card app-hero" id="home">
+<!-- ========================================
+     HERO
+========================================= -->
 
-  <img
-    class="hero-background"
-    src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0010.jpg"
-    alt=""
-    loading="eager"
-    fetchpriority="high"
-  >
+<header class="app-card legal-hero" id="home">
 
   <div class="hero-content">
 
@@ -1582,626 +2009,1302 @@ html[dir="rtl"] .more-drawer-item {
         class="hero-logo"
         src="https://www.phrinusomyis.com/phrinusomyis_logo.png"
         alt="PHRINUSOMYIS"
-        width="145"
+        width="140"
         loading="eager"
       >
     </div>
 
     <p class="hero-kicker">
-      COMMANDING THE WORLD STAGE™
+      <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+      Official Organisational Notice
     </p>
 
     <h1>
-      INTERNATIONAL SPORT
-      <span>ORIGINAL COMPETITION</span>
+      Copyright &amp;
+      <span>Intellectual Property</span>
     </h1>
 
-    <p class="hero-description">
-      Original sporting formats, distinct competitions
-      and a different stage for sport. <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>
-      brings sporting ambition and original competition
-      to the international stage.
+    <p class="hero-tagline">
+      Ownership. Protection. Authorised Use.
     </p>
 
-    <button class="app-button" type="button" data-scroll-target="sports">
-      Explore Sports
+    <p class="hero-description">
+      PHRINUSOMYIS™ establishes, develops, administers and
+      protects sporting, commercial, creative, production,
+      technological and institutional properties under its
+      organisational identity.
+    </p>
+
+    <button
+      class="app-button"
+      type="button"
+      data-scroll-target="copyright-content"
+    >
+      Read Official Notice
     </button>
 
   </div>
-</section>
 
-<!-- QUICK ACTIONS -->
-<section class="quick-actions" aria-label="Content shortcuts">
+  <div
+    class="hero-index notranslate"
+    translate="no"
+    aria-hidden="true"
+  >
+    IP/01
+  </div>
 
-  <button class="quick-action" type="button" data-scroll-target="sports">
-    <span class="quick-action-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24">
-        <path d="M7 4h10v3h3v3c0 3-2.1 5.4-5 5.9V18h3v2H6v-2h3v-2.1C6.1 15.4 4 13 4 10V7h3V4Zm2 2v4a3 3 0 0 0 6 0V6H9ZM6 9v1c0 1.6.9 3 2.3 3.6A5 5 0 0 1 7 10V9H6Zm11 0v1a5 5 0 0 1-1.3 3.6A3.9 3.9 0 0 0 18 10V9h-1Z"/>
-      </svg>
-    </span>
-    <span class="quick-action-name">Sports</span>
-  </button>
+</header>
 
-  <button class="quick-action" type="button" data-scroll-target="competitions">
-    <span class="quick-action-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24">
-        <path d="M12 2 3 6v6c0 5.2 3.8 9.7 9 10 5.2-.3 9-4.8 9-10V6l-9-4Zm0 3.1L18 7.8V12c0 3.6-2.4 6.7-6 7.7-3.6-1-6-4.1-6-7.7V7.8l6-2.7Z"/>
-      </svg>
-    </span>
-    <span class="quick-action-name">Competitions</span>
-  </button>
+<!-- ========================================
+     DOCUMENT STATUS
+========================================= -->
 
-  <button class="quick-action" type="button" data-scroll-target="news">
-    <span class="quick-action-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24">
-        <path d="M4 3h13a2 2 0 0 1 2 2v1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a3 3 0 0 1-3-3V5a2 2 0 0 1 2-2Zm0 2v13a1 1 0 0 0 1 1h12V5H4Zm15 3v11h1V8h-1ZM6 7h8v2H6V7Zm0 4h8v2H6v-2Zm0 4h5v2H6v-2Z"/>
-      </svg>
-    </span>
-    <span class="quick-action-name">News</span>
-  </button>
+<section class="app-card app-card-dark" id="status-section">
 
-  <button class="quick-action" type="button" data-scroll-target="magazine">
-    <span class="quick-action-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24">
-        <path d="M3 4.5A3.5 3.5 0 0 1 6.5 1H11a2 2 0 0 1 2 2v16.2c-.7-.8-1.7-1.2-3-1.2H6.5A3.5 3.5 0 0 0 3 21.5v-17Zm18 0v17A3.5 3.5 0 0 0 17.5 18H14V3a2 2 0 0 1 2-2h1.5A3.5 3.5 0 0 1 21 4.5Z"/>
-      </svg>
-    </span>
-    <span class="quick-action-name">Magazine</span>
-  </button>
-
-</section>
-
-<!-- ORGANISATION -->
-<section class="app-card" id="organisation">
-
-  <p class="section-label">The Organisation</p>
+  <p class="section-label">
+    Official Organisational Notice
+  </p>
 
   <h2 class="section-heading">
-    A distinct position in international sport.
+    Copyright &amp; Intellectual Property.
   </h2>
 
-  <div class="gold-line"></div>
+  <div class="legal-meta">
 
-  <p class="app-copy">
-    Sport is a world of competition, achievement and moments
-    that transcend borders. Sport is shaped by the people who
-    take the stage, the contests that capture the imagination
-    and the performances that become part of history.
-  </p>
+    <div class="meta-item">
+      <span>Document Reference</span>
+      <strong>IP/01</strong>
+    </div>
 
-  <p class="app-copy">
-    <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> stands within this world with a distinctive
-    international identity. Originality, competitive excellence
-    and the significance of the world stage come together.
-  </p>
+    <div class="meta-item">
+      <span>Issuing Organisation</span>
+      <strong class="notranslate" translate="no">PHRINUSOMYIS™</strong>
+    </div>
 
-  <div class="identity-panel">
-    <p class="eyebrow"><span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span></p>
-    <p class="identity-statement">
-      Original sporting formats.
-      Distinct competitions.
-      A different stage for sport.
+    <div class="meta-item">
+      <span>Document Status</span>
+      <strong>Official Organisational Notice</strong>
+    </div>
+
+    <div class="meta-item">
+      <span>Effective Date</span>
+      <strong>6 December 2026</strong>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ========================================
+     INTRODUCTION
+========================================= -->
+
+<section
+  class="app-card"
+  id="copyright-content"
+>
+
+  <div class="legal-intro">
+
+    <span class="section-label">
+      Institutional Scope
+    </span>
+
+    <h2>
+      Ownership, protection, administration and authorised use.
+    </h2>
+
+    <p>
+      PHRINUSOMYIS™ establishes, develops, administers and
+      protects sporting, commercial, creative, production,
+      technological and institutional properties under its
+      organisational identity.
     </p>
-    <p class="identity-tagline">COMMANDING THE WORLD STAGE™</p>
-  </div>
 
-</section>
+    <p>
+      The PHRINUSOMYIS™ name and identity, together with the
+      Organisation's marks, sporting properties, competition
+      and event identities, production works, publications,
+      designs, digital properties, original materials and
+      associated intellectual property, form part of its
+      institutional and commercial interests.
+    </p>
 
-<!-- WORLD OF SPORT -->
-<section class="app-card app-card-dark" id="sports">
+    <p>
+      This notice establishes the Organisation's position
+      concerning the ownership, protection, administration and
+      authorised use of those interests. It applies to
+      intellectual property owned by PHRINUSOMYIS™ and to
+      rights acquired, assigned, commissioned, licensed or
+      otherwise lawfully placed under its control.
+    </p>
 
-  <p class="section-label">The World of Sport</p>
+    <p>
+      Publication, disclosure, distribution, transmission,
+      sale, exhibition or other public availability of a
+      protected property does not, by itself, grant any right
+      to reproduce, adapt, register, distribute, license,
+      broadcast, commercially exploit or otherwise use that
+      property.
+    </p>
 
-  <h2 class="section-heading">Sport takes centre stage.</h2>
-
-  <p class="section-intro">
-    Across the world, sport brings together extraordinary
-    performances, remarkable achievements and moments
-    that define generations.
-  </p>
-
-  <div class="app-rail sports-rail" data-app-rail>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0010.jpg" alt="Sports in action" loading="lazy" decoding="async">
-      <div class="app-caption">Sports the Light</div>
-    </article>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0011.jpg" alt="Resilience" loading="lazy" decoding="async">
-      <div class="app-caption">Resilience</div>
-    </article>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0012.jpg" alt="Excellence" loading="lazy" decoding="async">
-      <div class="app-caption">Excellence</div>
-    </article>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0013.jpg" alt="Glory" loading="lazy" decoding="async">
-      <div class="app-caption">Glory</div>
-    </article>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0014.jpg" alt="Records" loading="lazy" decoding="async">
-      <div class="app-caption">Records</div>
-    </article>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0015.jpg" alt="Greatness" loading="lazy" decoding="async">
-      <div class="app-caption">Greatness</div>
-    </article>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0016.jpg" alt="Speed" loading="lazy" decoding="async">
-      <div class="app-caption">Speed</div>
-    </article>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0017.jpg" alt="Legacy" loading="lazy" decoding="async">
-      <div class="app-caption">Legacy</div>
-    </article>
+    <p>
+      No right, title, licence, authority or permission shall
+      arise except by operation of law or by the express
+      authority of the relevant rights holder.
+    </p>
 
   </div>
 
-  <p class="section-intro">
-    Sport reflects human ambition, extraordinary performance
-    and the pursuit of excellence.
-  </p>
+  <div class="highlight-panel">
 
-</section>
-
-<!-- STATEMENT -->
-<section class="app-statement" id="statement-band">
-  <p><span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span></p>
-  <h2>THE RULES ARE NO LONGER THE SAME.</h2>
-</section>
-
-<!-- ZEAVIQ SPORTS -->
-<section class="app-card app-card-dark" id="zeaviq">
-
-  <p class="section-label">A <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> Concept</p>
-
-  <h2 class="section-heading">ZEAVIQ SPORTS™</h2>
-
-  <div class="gold-line"></div>
-
-  <p class="app-copy">
-    ZEAVIQ SPORTS™ occupies a distinct place within the sporting
-    identity of <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>. ZEAVIQ SPORTS™ represents an
-    original expression of competition where sporting ambition,
-    competitive intensity and the experience of the world
-    stage converge.
-  </p>
-
-  <p class="app-copy">
-    The identity of ZEAVIQ SPORTS™ is reflected in original
-    sporting competitions, each carrying a distinct character,
-    competitive purpose and place within the wider world
-    of sport.
-  </p>
-
-  <button class="app-button" type="button" data-scroll-target="competitions">
-    Explore Competitions
-  </button>
-
-</section>
-
-<!-- ORIGINAL FORMATS -->
-<section class="app-card app-card-dark" id="formats">
-
-  <p class="section-label">Original Sporting Formats</p>
-
-  <h2 class="section-heading">Beyond conventional competition.</h2>
-
-  <p class="section-intro">
-    Original sporting formats bring distinctive identities,
-    competitive experiences and new dimensions to the
-    sporting stage.
-  </p>
-
-  <div class="formats-grid">
-
-    <article class="format-card">
-      <div class="format-number">01</div>
-      <h3>Original Formats</h3>
-      <p>
-        Distinctive sporting identities,
-        competitive experiences and original formats.
-      </p>
-    </article>
-
-    <article class="format-card">
-      <div class="format-number">02</div>
-      <h3>Competition Administration</h3>
-      <p>
-        Sporting competitions under the ownership
-        and administration of <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>.
-      </p>
-    </article>
-
-    <article class="format-card">
-      <div class="format-number">03</div>
-      <h3>ZEAVIQ SPORTS™</h3>
-      <p>
-        A distinctive sporting identity within
-        the <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> world of competition.
-      </p>
-    </article>
+    <p>
+      All rights belonging to PHRINUSOMYIS™ or lawfully under
+      its control and not expressly granted are reserved.
+    </p>
 
   </div>
 
 </section>
 
-<!-- VIKQUATHEL -->
-<section class="app-card vikquathel-card" id="vikquathel">
+<!-- ========================================
+     NAVIGATION
+========================================= -->
 
-  <p class="section-label">Within ZEAVIQ SPORTS™</p>
+<section class="app-card app-card-dark" id="contents-section">
 
-  <h2 class="section-heading">VIKQUATHEL™</h2>
-
-  <div class="gold-line"></div>
-
-  <p class="app-copy">
-    VIKQUATHEL™ stands as a distinctive competition within
-    ZEAVIQ SPORTS™, defined by the human response to pressure,
-    endurance, resolve and performance when the challenge
-    reaches its greatest intensity.
+  <p class="section-label">
+    Inside This Notice
   </p>
 
-  <button class="app-button" type="button" data-scroll-target="competitions">
-    Discover the Competition
-  </button>
+  <h2 class="section-heading">
+    Sections 01 through 15.
+  </h2>
 
-</section>
+  <div class="page-navigation">
 
-<!-- COMPETITIONS -->
-<section class="app-card" id="competitions">
+    <h3>
+      On This Page
+    </h3>
 
-  <p class="section-label">The Competitive Stage</p>
+    <a href="#section-01">
+      01 · Intellectual Property
+    </a>
 
-  <h2 class="section-heading">One contest. One winner.</h2>
+    <a href="#section-02">
+      02 · Organisational Name, Marks and Identity
+    </a>
 
-  <p class="section-intro">
-    Each competition carries a distinct identity,
-    character and place on the world stage.
-  </p>
+    <a href="#section-03">
+      03 · Sporting Properties and ZEAVIQ SPORTS™
+    </a>
 
-  <div class="dual-presentation">
+    <a href="#section-04">
+      04 · Competitions and Flagship Events
+    </a>
 
-    <article class="media-card">
+    <a href="#section-05">
+      05 · Studio, Film and Production Works
+    </a>
 
-      <div
-        class="slideshow-panel"
-        data-slideshow
-        data-caption="competition-caption-one"
-        data-interval="6200"
-        role="group"
-        aria-label="Competition slideshow. Swipe horizontally or tap to change images."
-        tabindex="0"
-      >
+    <a href="#section-06">
+      06 · Commercial and Merchandising Properties
+    </a>
 
-        <img class="is-active" src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS001.jpg" alt="Competition" data-label="COMPETITION" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS002.jpg" alt="Athleticism" data-label="ATHLETICISM" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS003.jpg" alt="Endurance" data-label="ENDURANCE" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS004.jpg" alt="Victory" data-label="VICTORY" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS005.jpg" alt="Championship" data-label="CHAMPIONSHIP" loading="lazy" decoding="async">
+    <a href="#section-07">
+      07 · Product, Fragrance and Design Properties
+    </a>
 
-      </div>
+    <a href="#section-08">
+      08 · News, Magazines and Publications
+    </a>
 
-      <div class="app-caption" id="competition-caption-one">
-        Competition
-      </div>
+    <a href="#section-09">
+      09 · Software and Digital Technology
+    </a>
 
-    </article>
+    <a href="#section-10">
+      10 · Photography, Audiovisual and Creative Works
+    </a>
 
-    <article class="media-card">
+    <a href="#section-11">
+      11 · Licensing and Authorisation
+    </a>
 
-      <div
-        class="slideshow-panel"
-        data-slideshow
-        data-caption="competition-caption-two"
-        data-interval="7200"
-        role="group"
-        aria-label="Performance slideshow. Swipe horizontally or tap to change images."
-        tabindex="0"
-      >
+    <a href="#section-12">
+      12 · Third-Party Rights
+    </a>
 
-        <img class="is-active" src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS006.jpg" alt="Performance" data-label="PERFORMANCE" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS007.jpg" alt="Control" data-label="CONTROL" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS008.jpg" alt="Precision" data-label="PRECISION" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS009.jpg" alt="Strength" data-label="STRENGTH" loading="lazy" decoding="async">
+    <a href="#section-13">
+      13 · Protection and Enforcement
+    </a>
 
-      </div>
+    <a href="#section-14">
+      14 · Reservation of Rights
+    </a>
 
-      <div class="app-caption" id="competition-caption-two">
-        Performance
-      </div>
+    <a href="#section-15">
+      15 · Administration and Amendment
+    </a>
 
-    </article>
+    <a href="#rights-summary">
+      Final Declaration
+    </a>
+
+    <a href="#contact">
+      Official Organisational Enquiries
+    </a>
 
   </div>
 
 </section>
 
-<!-- NEWS -->
-<section class="app-card app-card-dark" id="news">
+<!-- ========================================
+     COMPLETE LEGAL NOTICE
+========================================= -->
 
-  <p class="section-label">Official Communications</p>
+<article class="app-card" id="notice-article">
 
-  <h2 class="section-heading">News</h2>
+<!-- 01 -->
 
-  <p class="section-intro">
-    Official announcements, organisational statements
-    and press communications from <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>.
+<section
+  class="legal-section"
+  id="section-01"
+>
+
+  <span class="legal-number">
+    Section 01
+  </span>
+
+  <h2>
+    Intellectual Property
+  </h2>
+
+  <p>
+    The intellectual property interests of PHRINUSOMYIS™
+    encompass rights recognised under applicable law in
+    connection with the Organisation's sporting, institutional,
+    creative, technological and commercial activities.
   </p>
 
-  <a href="https://khyvv.phrinusomyis.com/news" class="app-button" data-app-link="internal">
-    Enter News
+  <p>
+    Such interests include copyright, trademarks, service
+    marks, trade names, designs, competition and event
+    identities, audiovisual works, publications, software,
+    digital properties, creative works, commercial identities
+    and other rights capable of legal protection.
+  </p>
+
+  <p>
+    Rights may arise through creation, registration,
+    assignment, acquisition, commission, employment, licence,
+    contractual arrangement or other lawful means.
+  </p>
+
+  <p>
+    PHRINUSOMYIS™ reserves and exercises the rights that it
+    owns or is legally authorised to control. The nature,
+    extent, duration and territorial scope of individual
+    rights shall be determined by applicable law,
+    registration, ownership records, agreements and other
+    governing instruments.
+  </p>
+
+  <p>
+    No publication, communication, announcement, product
+    release, broadcast, exhibition or public presentation by
+    the Organisation shall constitute an assignment,
+    abandonment, waiver or licence of intellectual property
+    unless expressly established otherwise.
+  </p>
+
+</section>
+
+<!-- 02 -->
+
+<section
+  class="legal-section legal-section-dark"
+  id="section-02"
+>
+
+  <span class="legal-number">
+    Section 02
+  </span>
+
+  <h2>
+    Organisational Name, Marks and Identity
+  </h2>
+
+  <p>
+    The name PHRINUSOMYIS™, together with the Organisation's
+    logos, marks, symbols, insignia, slogans, visual systems
+    and other distinctive identifiers, constitutes the
+    identity of the Organisation.
+  </p>
+
+  <p>
+    The PHRINUSOMYIS™ name is the identity of the
+    Organisation as a whole and is not limited to any
+    individual sporting property, competition, event, product,
+    service or field of activity.
+  </p>
+
+  <p>
+    The adoption, registration, reproduction or commercial
+    use of the PHRINUSOMYIS™ name or a protected
+    organisational identifier by another person or entity
+    remains subject to the Organisation's established rights
+    and the laws applicable in the relevant territory.
+  </p>
+
+  <p>
+    No person or entity may use the PHRINUSOMYIS™ name, an
+    identical or confusingly similar name, or a protected
+    organisational identifier in a manner that infringes the
+    Organisation's rights, unlawfully takes advantage of its
+    identity or creates a false or misleading impression of
+    association with the Organisation.
+  </p>
+
+  <p>
+    No unauthorised use may represent or imply recognition,
+    affiliation, appointment, sponsorship, partnership,
+    licensing, endorsement, approval or other official status
+    in relation to PHRINUSOMYIS™.
+  </p>
+
+  <p>
+    An authorised use of the Organisation's name, mark or
+    identity is limited to the purpose and conditions for
+    which that authority was granted. Such permission does not
+    confer ownership of the relevant property or establish
+    rights beyond the terms of the applicable authorisation.
+  </p>
+
+  <p>
+    PHRINUSOMYIS™ reserves and administers its rights in its
+    name, marks and organisational identity in accordance with
+    their legal status in each applicable territory.
+  </p>
+
+</section>
+
+<!-- 03 -->
+
+<section
+  class="legal-section"
+  id="section-03"
+>
+
+  <span class="legal-number">
+    Section 03
+  </span>
+
+  <h2>
+    Sporting Properties and ZEAVIQ SPORTS™
+  </h2>
+
+  <p>
+    PHRINUSOMYIS™ establishes, develops and administers
+    sporting properties, including properties operated or
+    developed under ZEAVIQ SPORTS™.
+  </p>
+
+  <p>
+    These properties may comprise sporting identities,
+    competition identities, rules and official materials,
+    marks, logos, graphics, publications, promotional works,
+    audiovisual materials and associated commercial properties.
+  </p>
+
+  <p>
+    Intellectual property arising in connection with a
+    sporting property remains subject to its individual
+    ownership, registration, licensing and contractual
+    arrangements.
+  </p>
+
+  <p>
+    The inclusion or participation of athletes, officials,
+    clubs, teams, creators, commercial partners, broadcasters
+    or other persons or organisations in a PHRINUSOMYIS™
+    sporting activity does not, by itself, transfer their
+    independent intellectual property rights to the
+    Organisation.
+  </p>
+
+  <p>
+    Equally, participation in or association with an activity
+    administered by PHRINUSOMYIS™ does not confer a general
+    right to use the Organisation's protected identities or
+    properties.
+  </p>
+
+  <p>
+    Protected sporting properties may be used only to the
+    extent authorised by their respective rights holders or
+    otherwise permitted by applicable law.
+  </p>
+
+</section>
+
+<!-- 04 -->
+
+<section
+  class="legal-section legal-section-dark"
+  id="section-04"
+>
+
+  <span class="legal-number">
+    Section 04
+  </span>
+
+  <h2>
+    Competitions and Flagship Events
+  </h2>
+
+  <p>
+    Competitions and flagship events administered by
+    PHRINUSOMYIS™ may possess distinct names, identities,
+    marks, insignia, visual systems, official materials,
+    original productions and associated commercial properties.
+  </p>
+
+  <p>
+    Rights associated with those properties may extend, where
+    legally applicable, to official event identities, marks,
+    graphics, artwork, publications, promotional campaigns,
+    audiovisual productions, recordings and other original
+    works created for or in connection with an event.
+  </p>
+
+  <p>
+    The announcement, promotion, staging, broadcast or public
+    presentation of a competition or event does not place its
+    protected properties in the public domain or constitute a
+    relinquishment of any applicable intellectual property
+    right.
+  </p>
+
+  <p>
+    Access to an event, accreditation, participation,
+    commercial involvement or receipt of official materials
+    does not independently confer a licence to exploit a
+    protected competition or event property.
+  </p>
+
+  <p>
+    Commercial reproduction, adaptation, registration,
+    distribution or exploitation of protected event properties
+    requires the appropriate rights or authorisation except to
+    the extent otherwise permitted by law.
+  </p>
+
+</section>
+
+<!-- 05 -->
+
+<section
+  class="legal-section legal-section-gold"
+  id="section-05"
+>
+
+  <span class="legal-number">
+    Section 05
+  </span>
+
+  <h2>
+    Studio, Film and Production Works
+  </h2>
+
+  <p>
+    PHRINUSOMYIS™ may create, commission, finance, produce,
+    co-produce, acquire, license, distribute or otherwise
+    participate in films, documentaries, programmes and other
+    audiovisual or creative productions.
+  </p>
+
+  <p>
+    Production properties may include scripts, screenplays,
+    treatments, recordings, cinematographic works,
+    photography, artwork, graphics, animation, sound
+    materials, production designs and other original elements.
+  </p>
+
+  <p>
+    Rights associated with individual productions may include
+    copyright and related rights together with contractual,
+    licensing, distribution, performance and other legally
+    recognised interests.
+  </p>
+
+  <p>
+    Ownership and exploitation rights shall be determined by
+    the agreements, assignments, licences and laws applicable
+    to each production.
+  </p>
+
+  <p>
+    Participation by an actor, presenter, writer, director,
+    producer, composer, photographer, designer, performer,
+    production company or other contributor does not, by
+    itself, determine ownership of a production or transfer
+    rights beyond those established by law or agreement.
+  </p>
+
+  <p>
+    The Organisation shall not claim ownership of
+    independently held rights solely because protected
+    third-party material appears within an authorised
+    PHRINUSOMYIS™ production.
+  </p>
+
+</section>
+
+<!-- 06 -->
+
+<section
+  class="legal-section"
+  id="section-06"
+>
+
+  <span class="legal-number">
+    Section 06
+  </span>
+
+  <h2>
+    Commercial and Merchandising Properties
+  </h2>
+
+  <p>
+    PHRINUSOMYIS™ may develop, commission, acquire, license
+    and administer merchandise and other commercial properties
+    associated with its activities.
+  </p>
+
+  <p>
+    Such properties may include product identities, marks,
+    labels, packaging, artwork, graphics, promotional
+    materials and distinctive commercial presentations.
+  </p>
+
+  <p>
+    The manufacture, reproduction, distribution, marketing or
+    sale of goods bearing protected PHRINUSOMYIS™ properties
+    requires the rights and authorisations applicable to that
+    use.
+  </p>
+
+  <p>
+    A manufacturer, distributor, retailer, supplier, sponsor,
+    licensee or other commercial party receives only the rights
+    expressly granted under the governing agreement or
+    authority.
+  </p>
+
+  <p>
+    A commercial relationship with PHRINUSOMYIS™ shall not be
+    interpreted as transferring ownership of the
+    Organisation's intellectual property or granting any right
+    beyond the scope of the applicable arrangement.
+  </p>
+
+  <p>
+    The termination or expiry of an authorisation shall be
+    governed by its terms and applicable law, including any
+    provisions governing continued use, existing materials or
+    remaining commercial obligations.
+  </p>
+
+</section>
+
+<!-- 07 -->
+
+<section
+  class="legal-section legal-section-dark"
+  id="section-07"
+>
+
+  <span class="legal-number">
+    Section 07
+  </span>
+
+  <h2>
+    Product, Fragrance and Design Properties
+  </h2>
+
+  <p>
+    Product, fragrance and design properties associated with
+    PHRINUSOMYIS™ may include product names, marks,
+    packaging, containers, bottle designs, labels, artwork,
+    visual identities, industrial designs and other
+    distinctive creative or commercial elements.
+  </p>
+
+  <p>
+    Protection may arise, according to the nature of the
+    property and applicable law, through copyright,
+    trademarks, design rights, trade dress, confidentiality,
+    contract or other recognised rights.
+  </p>
+
+  <p>
+    The development, manufacture, release, sale, exhibition
+    or distribution of a product does not, by itself, abandon
+    or transfer intellectual property associated with that
+    product.
+  </p>
+
+  <p>
+    Where product development involves an external designer,
+    manufacturer, laboratory, supplier or commercial partner,
+    ownership and permitted use shall be determined by the
+    applicable agreement and law.
+  </p>
+
+  <p>
+    PHRINUSOMYIS™ reserves all rights that it owns or is
+    lawfully authorised to exercise in connection with its
+    product, fragrance and design properties.
+  </p>
+
+</section>
+
+<!-- 08 -->
+
+<section
+  class="legal-section"
+  id="section-08"
+>
+
+  <span class="legal-number">
+    Section 08
+  </span>
+
+  <h2>
+    News, Magazines and Publications
+  </h2>
+
+  <p>
+    PHRINUSOMYIS™ may create, commission, publish and
+    distribute news, magazines, reports, editorial works and
+    other publications.
+  </p>
+
+  <p>
+    Publication properties may include names, mastheads,
+    titles, articles, photography, illustrations, covers,
+    layouts, artwork, graphics, editorial materials and
+    associated visual identities.
+  </p>
+
+  <p>
+    Original material owned by or lawfully controlled by
+    PHRINUSOMYIS™ remains subject to the applicable
+    intellectual property rights.
+  </p>
+
+  <p>
+    Reproduction, republication, adaptation, redistribution
+    or commercial exploitation of protected publication
+    materials requires the applicable permission except where
+    the proposed use is otherwise permitted by law.
+  </p>
+
+  <p>
+    The inclusion of material supplied by a journalist,
+    photographer, illustrator, agency, contributor, publisher
+    or other third party does not, by itself, transfer
+    ownership of that material to PHRINUSOMYIS™.
+  </p>
+
+  <p>
+    Authorship, copyright, licensing and attribution
+    requirements applicable to third-party contributions remain
+    governed by their respective legal and contractual
+    arrangements.
+  </p>
+
+</section>
+
+<!-- 09 -->
+
+<section
+  class="legal-section legal-section-dark"
+  id="section-09"
+>
+
+  <span class="legal-number">
+    Section 09
+  </span>
+
+  <h2>
+    Software and Digital Technology
+  </h2>
+
+  <p>
+    Software and digital properties developed, commissioned,
+    acquired, licensed or administered by PHRINUSOMYIS™ may
+    include software systems, source code, object code,
+    interfaces, graphical elements, documentation, databases,
+    digital products and related technological materials.
+  </p>
+
+  <p>
+    PHRINUSOMYIS™ reserves the intellectual property rights
+    that it owns or is authorised to exercise in relation to
+    such properties.
+  </p>
+
+  <p>
+    Original software code, documentation, graphical works and
+    other eligible materials may be protected in accordance
+    with applicable law. Product names, marks, logos and
+    other distinctive identities may be separately protected
+    where applicable.
+  </p>
+
+  <p>
+    Third-party software, open-source components, libraries,
+    frameworks, technologies and other licensed materials
+    remain subject to their respective ownership and licence
+    conditions.
+  </p>
+
+  <p>
+    Incorporation of third-party technology into, or
+    interoperability with, a PHRINUSOMYIS™ product does not
+    transfer ownership of that technology to the
+    Organisation.
+  </p>
+
+  <p>
+    Nothing in this notice overrides a licence governing
+    third-party or open-source software.
+  </p>
+
+</section>
+
+<!-- 10 -->
+
+<section
+  class="legal-section"
+  id="section-10"
+>
+
+  <span class="legal-number">
+    Section 10
+  </span>
+
+  <h2>
+    Photography, Audiovisual and Creative Works
+  </h2>
+
+  <p>
+    Photographs, films, videos, recordings, animations,
+    illustrations, graphics, sound recordings, artwork and
+    other original creative materials may form part of the
+    activities and properties of PHRINUSOMYIS™.
+  </p>
+
+  <p>
+    Where the applicable rights are owned by or lawfully
+    controlled by the Organisation, reproduction, adaptation,
+    publication, distribution, broadcasting and commercial
+    exploitation remain subject to those rights.
+  </p>
+
+  <p>
+    Where a work belongs to an independent photographer,
+    filmmaker, artist, author, performer, producer, agency or
+    other creator or rights holder, those independent rights
+    remain recognised according to applicable law and
+    agreement.
+  </p>
+
+  <p>
+    Commission, accreditation, access, publication or display
+    does not alone determine ownership of a creative work.
+  </p>
+
+  <p>
+    The public availability of a photograph, recording or
+    other work does not constitute unrestricted permission for
+    its reproduction, alteration or commercial exploitation.
+  </p>
+
+</section>
+
+<!-- 11 -->
+
+<section
+  class="legal-section legal-section-gold"
+  id="section-11"
+>
+
+  <span class="legal-number">
+    Section 11
+  </span>
+
+  <h2>
+    Licensing and Authorisation
+  </h2>
+
+  <p>
+    Rights in property owned by or lawfully controlled by
+    PHRINUSOMYIS™ may be licensed or otherwise authorised in
+    accordance with terms determined by the Organisation or
+    the applicable rights holder.
+  </p>
+
+  <p>
+    An authorisation may define the property concerned,
+    permitted purpose, territory, duration, media, platform,
+    manner of presentation, commercial conditions and other
+    limitations or obligations.
+  </p>
+
+  <p>
+    A licence grants only the rights stated or necessarily
+    arising under its governing terms. It does not transfer
+    ownership unless a transfer is expressly established.
+  </p>
+
+  <p>
+    Permission granted for one property, territory, purpose,
+    medium or period does not automatically extend to another.
+  </p>
+
+  <p>
+    No approval, affiliation, sponsorship, partnership,
+    appointment, endorsement, representation, licence or
+    other official relationship with PHRINUSOMYIS™ may be
+    inferred merely from a reference to the Organisation,
+    participation in one of its activities or the existence of
+    a separate commercial relationship.
+  </p>
+
+  <p>
+    Any representation of official status must correspond to
+    authority actually granted.
+  </p>
+
+</section>
+
+<!-- 12 -->
+
+<section
+  class="legal-section"
+  id="section-12"
+>
+
+  <span class="legal-number">
+    Section 12
+  </span>
+
+  <h2>
+    Third-Party Rights
+  </h2>
+
+  <p>
+    PHRINUSOMYIS™ recognises the intellectual property rights
+    of independent organisations, athletes, creators,
+    photographers, broadcasters, producers, developers,
+    publishers, licensors, commercial partners, institutions
+    and other rights holders.
+  </p>
+
+  <p>
+    Third-party names, marks, logos, images, music, footage,
+    publications, software, technologies and other protected
+    properties remain subject to the rights of their
+    respective owners.
+  </p>
+
+  <p>
+    Reference to, appearance of or authorised use of a
+    third-party property in connection with PHRINUSOMYIS™ does
+    not, by itself, transfer ownership of that property to
+    the Organisation.
+  </p>
+
+  <p>
+    Nor shall such reference, appearance or use
+    independently establish sponsorship, endorsement,
+    affiliation, partnership or another institutional
+    relationship.
+  </p>
+
+  <p>
+    PHRINUSOMYIS™ claims no right in third-party property
+    beyond the rights acquired or otherwise available to it
+    under applicable law, licence, agreement or other lawful
+    authority.
+  </p>
+
+  <p>
+    Where the rights of PHRINUSOMYIS™ and those of another
+    rights holder apply to the same activity or production,
+    each remains governed by its respective legal and
+    contractual basis.
+  </p>
+
+</section>
+
+<!-- 13 -->
+
+<section
+  class="legal-section legal-section-dark"
+  id="section-13"
+>
+
+  <span class="legal-number">
+    Section 13
+  </span>
+
+  <h2>
+    Protection and Enforcement
+  </h2>
+
+  <p>
+    PHRINUSOMYIS™ reserves the right to protect and enforce
+    intellectual property rights owned by it or lawfully under
+    its control.
+  </p>
+
+  <p>
+    Where appropriate and in accordance with applicable law,
+    action may be taken in respect of infringement,
+    unauthorised reproduction or registration,
+    misappropriation, counterfeiting, unlawful commercial
+    exploitation or false or misleading representations of
+    affiliation or authority.
+  </p>
+
+  <p>
+    Available measures shall be determined according to the
+    rights concerned, applicable law, contractual
+    arrangements and the circumstances of the matter.
+  </p>
+
+  <p>
+    The Organisation may require an unauthorised use to cease,
+    exercise contractual rights, pursue available
+    administrative procedures or seek other remedies available
+    to the relevant rights holder.
+  </p>
+
+  <p>
+    No failure or delay in exercising a right or remedy
+    shall, by itself, constitute an abandonment of
+    intellectual property or permission for continuing or
+    subsequent use.
+  </p>
+
+  <p>
+    Nothing in this notice constitutes a waiver of any right
+    or remedy available to PHRINUSOMYIS™ or another lawful
+    rights holder.
+  </p>
+
+</section>
+
+<!-- 14 -->
+
+<section
+  class="legal-section"
+  id="section-14"
+>
+
+  <span class="legal-number">
+    Section 14
+  </span>
+
+  <h2>
+    Reservation of Rights
+  </h2>
+
+  <p>
+    All intellectual property rights belonging to PHRINUSOMYIS™
+    or lawfully under its control remain reserved except to
+    the extent expressly granted or otherwise provided by
+    applicable law.
+  </p>
+
+  <p>
+    No publication, disclosure, exhibition, sale, broadcast,
+    transmission, distribution or other availability of a
+    protected property shall, by itself:
+  </p>
+
+  <ul>
+    <li>
+      transfer ownership;
+    </li>
+
+    <li>
+      create an implied licence;
+    </li>
+
+    <li>
+      authorise registration;
+    </li>
+
+    <li>
+      permit commercial exploitation;
+    </li>
+
+    <li>
+      establish sponsorship, affiliation, endorsement or
+      official status; or
+    </li>
+
+    <li>
+      waive any intellectual property right.
+    </li>
+  </ul>
+
+  <p>
+    An express authorisation operates only within its lawful
+    and agreed scope.
+  </p>
+
+  <p>
+    Rights belonging to third parties remain reserved to
+    their respective rights holders.
+  </p>
+
+  <p>
+    Nothing in this notice expands the rights of
+    PHRINUSOMYIS™ beyond those that the Organisation owns,
+    lawfully controls or is otherwise legally entitled to
+    exercise.
+  </p>
+
+</section>
+
+<!-- 15 -->
+
+<section
+  class="legal-section legal-section-gold"
+  id="section-15"
+>
+
+  <span class="legal-number">
+    Section 15
+  </span>
+
+  <h2>
+    Administration and Amendment
+  </h2>
+
+  <p>
+    This notice constitutes the general institutional position
+    of PHRINUSOMYIS™ concerning copyright, intellectual
+    property, authorised use and the administration of
+    protected organisational properties.
+  </p>
+
+  <p>
+    Individual properties may additionally be governed by
+    registrations, ownership records, policies, competition
+    rules, production agreements, licences, commercial
+    contracts, terms of use or property-specific notices.
+  </p>
+
+  <p>
+    Where a specific agreement or legally controlling
+    instrument governs a property or authorised use, that
+    instrument determines the rights and obligations arising
+    under it.
+  </p>
+
+  <p>
+    PHRINUSOMYIS™ may revise, replace or update this notice
+    to reflect changes affecting its properties, activities,
+    operations or legal requirements.
+  </p>
+
+  <p>
+    Any amendment shall apply in accordance with its stated
+    effective date and subject to applicable law and existing
+    contractual rights.
+  </p>
+
+  <p>
+    The official version in force constitutes the
+    Organisation's current published statement on the matters
+    addressed by this notice.
+  </p>
+
+</section>
+
+</article>
+
+<!-- ========================================
+     FINAL DECLARATION
+========================================= -->
+
+<section class="app-card rights-summary" id="rights-summary">
+
+  <span class="section-label">
+    Final Declaration
+  </span>
+
+  <h2>
+    Protected Identity. Sporting Properties. Competition Properties. Studio Productions. Publications. Technology. Designs. Original Works. Commercial Interests.
+  </h2>
+
+  <p>
+    PHRINUSOMYIS™ maintains its intellectual property as an
+    integral part of the Organisation's institutional,
+    sporting, creative, technological and commercial
+    interests.
+  </p>
+
+  <p>
+    The Organisation reserves and administers its rights
+    through its established ownership, registrations,
+    licences, authorisations and other applicable legal
+    protections.
+  </p>
+
+  <p>
+    No person or entity is authorised to represent,
+    register, reproduce, license, use or commercially exploit
+    a protected PHRINUSOMYIS™ property beyond the rights
+    lawfully held or expressly granted.
+  </p>
+
+  <p>
+    Rights belonging to third parties remain reserved to
+    their respective lawful owners.
+  </p>
+
+  <strong>
+    © PHRINUSOMYIS™. All Rights Reserved.
+  </strong>
+
+</section>
+
+<!-- ========================================
+     OFFICIAL ORGANISATIONAL ENQUIRIES
+========================================= -->
+
+<section
+  class="app-card contact-card"
+  id="contact"
+>
+
+  <span class="section-label">
+    <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+    Official Organisational Enquiries
+  </span>
+
+  <h2>
+    Corporate and Intellectual Property Affairs
+  </h2>
+
+  <p>
+    Matters concerning intellectual property ownership,
+    trademarks, copyright, licensing, permissions,
+    authorised reproduction, commercial use, production
+    rights, digital properties and other intellectual
+    property matters may be directed to PHRINUSOMYIS™
+    through its official organisational correspondence
+    channels.
+  </p>
+
+  <a
+    class="app-button"
+    href="https://khyvv.phrinusomyis.com/contact"
+    data-app-link="internal"
+  >
+    Official Contact Page
   </a>
 
-  <div class="app-rail" data-app-rail>
-
-    <a class="app-slide" href="https://khyvv.phrinusomyis.com/news" data-app-link="internal">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-NEWSWIRE01.jpg" alt="News announcements" loading="lazy" decoding="async">
-      <div class="app-caption">Announcements</div>
-    </a>
-
-    <a class="app-slide" href="https://khyvv.phrinusomyis.com/news" data-app-link="internal">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-NEWSWIRE02.jpg" alt="News statements" loading="lazy" decoding="async">
-      <div class="app-caption">Statements</div>
-    </a>
-
-    <a class="app-slide" href="https://khyvv.phrinusomyis.com/news" data-app-link="internal">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-NEWSWIRE03.jpg" alt="Press releases" loading="lazy" decoding="async">
-      <div class="app-caption">Press Releases</div>
-    </a>
-
-    <a class="app-slide" href="https://khyvv.phrinusomyis.com/news" data-app-link="internal">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-NEWSWIRE04.jpg" alt="News updates" loading="lazy" decoding="async">
-      <div class="app-caption">Updates</div>
-    </a>
-
-    <a class="app-slide" href="https://khyvv.phrinusomyis.com/news" data-app-link="internal">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-NEWSWIRE05.jpg" alt="News communiqués" loading="lazy" decoding="async">
-      <div class="app-caption">Communiqués</div>
-    </a>
-
-  </div>
-
 </section>
 
-<!-- MAGAZINE -->
-<section class="app-card" id="magazine">
+<!-- ========================================
+     ORGANISATION
+========================================= -->
 
-  <p class="section-label">Editorial Publication</p>
+<section class="app-card app-information" id="organisation-section">
 
-  <h2 class="section-heading"><span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> Magazine</h2>
-
-  <p class="section-intro">
-    Sporting perspectives, features, stories,
-    photography and selected editorial coverage.
+  <p class="section-label">
+    <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
   </p>
 
-  <a href="https://www.phrinusomyis.com/magazine/news" class="app-button" data-app-link="internal">
-    Enter Magazine
-  </a>
+  <h2 class="section-heading">
+    Copyright &amp; Intellectual Property.
+  </h2>
 
-  <div class="dual-presentation">
-
-    <!-- EDITIONS 01–05 -->
-    <article class="media-card">
-
-      <div
-        class="slideshow-panel"
-        data-slideshow
-        data-magazine
-        data-caption="magazine-caption-one"
-        data-interval="6500"
-        role="group"
-        aria-label="Magazine editions one to five. Swipe horizontally or tap to change editions."
-        tabindex="0"
-      >
-
-        <img class="is-active" src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-EDGEWISE-Edition001.jpg" alt="The Edgewise Edition 001" data-edition="EDITION 01" data-label="THE EDGEWISE" data-statement="The story beyond what we see." loading="lazy" decoding="async">
-
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-BIG-STORY-Edition001.jpg" alt="The Big Story Edition 001" data-edition="EDITION 02" data-label="THE BIG STORY" data-statement="Some moments change the course of history." loading="lazy" decoding="async">
-
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-APEX-Edition001.jpg" alt="The Apex Edition 001" data-edition="EDITION 03" data-label="THE APEX" data-statement="The height is only the beginning." loading="lazy" decoding="async">
-
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-CHRONICLE-Edition001.jpg" alt="The Chronicle Edition 001" data-edition="EDITION 04" data-label="THE CHRONICLE" data-statement="Not everything belongs to the present." loading="lazy" decoding="async">
-
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-LIFELINE-Edition001.jpg" alt="Lifeline Edition 001" data-edition="EDITION 05" data-label="LIFELINE" data-statement="Behind every survival, there is a story." loading="lazy" decoding="async">
-
-      </div>
-
-      <div class="magazine-caption" id="magazine-caption-one" aria-live="off">
-        <span class="magazine-number">EDITION 01</span>
-        <span class="magazine-title">THE EDGEWISE</span>
-        <span class="magazine-statement">The story beyond what we see.</span>
-      </div>
-
-    </article>
-
-    <!-- EDITIONS 06–10 -->
-    <article class="media-card">
-
-      <div
-        class="slideshow-panel"
-        data-slideshow
-        data-magazine
-        data-caption="magazine-caption-two"
-        data-interval="7800"
-        role="group"
-        aria-label="Magazine editions six to ten. Swipe horizontally or tap to change editions."
-        tabindex="0"
-      >
-
-        <img class="is-active" src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-WORLD-PULSE-Edition001.jpg" alt="The World Pulse Edition 001" data-edition="EDITION 06" data-label="THE WORLD PULSE" data-statement="The world has more than one heartbeat." loading="lazy" decoding="async">
-
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-MOMINANTS-Edition001.jpg" alt="The Mominants Edition 001" data-edition="EDITION 07" data-label="THE MOMINANTS™" data-statement="Some leave footprints. Others change the ground." loading="lazy" decoding="async">
-
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-SNOW-JOURNEY-Edition001.jpg" alt="The Snow Journey Edition 001" data-edition="EDITION 08" data-label="THE SNOW JOURNEY" data-statement="Every journey has an untold side." loading="lazy" decoding="async">
-
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-POWERSHIFT-Edition001.jpg" alt="The Powershift Edition 001" data-edition="EDITION 09" data-label="THE POWERSHIFT" data-statement="Every shift has a beginning." loading="lazy" decoding="async">
-
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-TAKEOVER-Edition001.jpg" alt="The Takeover Edition 001" data-edition="EDITION 10" data-label="THE TAKEOVER" data-statement="Every new era has a defining moment." loading="lazy" decoding="async">
-
-      </div>
-
-      <div class="magazine-caption" id="magazine-caption-two" aria-live="off">
-        <span class="magazine-number">EDITION 06</span>
-        <span class="magazine-title">THE WORLD PULSE</span>
-        <span class="magazine-statement">The world has more than one heartbeat.</span>
-      </div>
-
-    </article>
-
-  </div>
-
-</section>
-
-<!-- PERFUME -->
-<section class="app-card" id="perfume">
-
-  <p class="section-label"><span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> Luxury</p>
-
-  <h2 class="section-heading">The Perfume Collection.</h2>
-
-  <p class="section-intro">
-    Discover the perfume collection presented
-    through <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> Luxury.
+  <p>
+    Official organisational notice IP/01 concerning
+    ownership, protection, administration and authorised use
+    of PHRINUSOMYIS™ properties.
   </p>
 
-  <a href="https://www.phrinusomyis.com/perfume" class="app-button" data-app-link="internal">
-    Explore Luxury
-  </a>
-
-  <div class="dual-presentation">
-
-    <article class="media-card">
-
-      <div
-        class="slideshow-panel"
-        data-slideshow
-        data-caption="perfume-caption-one"
-        data-interval="7000"
-        role="group"
-        aria-label="Perfume presentation. Swipe horizontally or tap to change images."
-        tabindex="0"
-      >
-
-        <img class="is-active" src="https://www.phrinusomyis.com/PHRINUSOMYIS-PERFUME001.jpg" alt="Fragrance" data-label="FRAGRANCE" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-PERFUME002.jpg" alt="Essence" data-label="ESSENCE" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-PERFUME003.jpg" alt="Perfumery" data-label="PERFUMERY" loading="lazy" decoding="async">
-
-      </div>
-
-      <div class="app-caption" id="perfume-caption-one">Fragrance</div>
-
-    </article>
-
-    <article class="media-card">
-
-      <div
-        class="slideshow-panel"
-        data-slideshow
-        data-caption="perfume-caption-two"
-        data-interval="8500"
-        role="group"
-        aria-label="Luxury perfume presentation. Swipe horizontally or tap to change images."
-        tabindex="0"
-      >
-
-        <img class="is-active" src="https://www.phrinusomyis.com/PHRINUSOMYIS-PERFUME004.jpg" alt="Elegance" data-label="ELEGANCE" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-PERFUME005.jpg" alt="Signature" data-label="SIGNATURE" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-PERFUME006.jpg" alt="Opulence" data-label="OPULENCE" loading="lazy" decoding="async">
-
-      </div>
-
-      <div class="app-caption" id="perfume-caption-two">Elegance</div>
-
-    </article>
-
-  </div>
-
-</section>
-
-<!-- FAQ -->
-<section class="app-card" id="faq">
-
-  <p class="section-label">Information</p>
-
-  <h2 class="section-heading">Frequently Asked Questions.</h2>
-
-  <div class="faq-list">
-
-    <details class="faq-item">
-      <summary>What is <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>?</summary>
-      <p>
-        <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> is an international sports organisation
-        that develops, owns and administers sporting competitions
-        and original sports properties worldwide.
-      </p>
-    </details>
-
-    <details class="faq-item">
-      <summary>What is ZEAVIQ SPORTS™?</summary>
-      <p>
-        ZEAVIQ SPORTS™ is a sporting division of <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>,
-        encompassing original competitive properties,
-        sporting formats and organised live competitions.
-      </p>
-    </details>
-
-    <details class="faq-item">
-      <summary>What is VIKQUATHEL™?</summary>
-      <p>
-        VIKQUATHEL™ is a competitive sporting property within
-        ZEAVIQ SPORTS™, developed and administered by
-        <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>.
-      </p>
-    </details>
-
-    <details class="faq-item">
-      <summary>Where can I find official announcements?</summary>
-      <p>
-        Official announcements, statements and press releases
-        are available through <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> News.
-      </p>
-    </details>
-
-    <details class="faq-item">
-      <summary>Which titles are in Magazine Edition 001?</summary>
-      <p>
-        The ten titles are THE EDGEWISE, THE BIG STORY,
-        THE APEX, THE CHRONICLE, LIFELINE, THE WORLD PULSE,
-        THE MOMINANTS™, THE SNOW JOURNEY, THE POWERSHIFT
-        and THE TAKEOVER.
-      </p>
-    </details>
-
-  </div>
+  <span class="app-motto">
+    COMMANDING THE WORLD STAGE™
+  </span>
 
 </section>
 
 </main>
 
-<!-- 21-LANGUAGE SELECTION DRAWER SHEET -->
+<!-- DRAWER SHEET: SECTIONS + 21 LANGUAGES -->
 <div class="more-drawer-backdrop" id="moreDrawerBackdrop" aria-hidden="true"></div>
-<aside class="more-drawer-sheet" id="moreDrawerSheet" aria-label="Language selection menu" aria-hidden="true">
+<aside class="more-drawer-sheet" id="moreDrawerSheet" aria-label="Sections and language selection menu" aria-hidden="true">
   <div class="more-drawer-panel">
     <div class="more-drawer-header">
-      <p class="more-drawer-title" id="langMenuTitle">21 LANGUAGES</p>
-      <button type="button" class="more-drawer-close" id="closeMoreDrawer" aria-label="Close language menu">✕</button>
+      <p class="more-drawer-title" id="drawerMainTitle">SECTIONS &amp; 21 LANGUAGES</p>
+      <button type="button" class="more-drawer-close" id="closeMoreDrawer" aria-label="Close menu">✕</button>
     </div>
+
+    <div class="more-drawer-sections-grid" id="drawerSectionsGrid">
+      <button type="button" class="more-section-btn" data-drawer-target="copyright-content">
+        <span>00 · Scope &amp; Overview</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="section-01">
+        <span>01 · Intellectual Property</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="section-02">
+        <span>02 · Name &amp; Identity</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="section-03">
+        <span>03 · ZEAVIQ SPORTS™</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="section-08">
+        <span>08 · Publications</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="section-09">
+        <span>09 · Software &amp; Tech</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="section-11">
+        <span>11 · Licensing</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="section-13">
+        <span>13 · Enforcement</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+    </div>
+
+    <p class="more-drawer-subtitle" id="langMenuTitle">21 LANGUAGES</p>
     <div class="more-drawer-grid" id="languageMenuGrid" role="listbox" aria-label="Select language"></div>
   </div>
 </aside>
 
 <!-- MOBILE BOTTOM TAP NAVIGATION BAR -->
 <nav class="bottom-tab-bar" aria-label="Mobile app navigation">
-  <div class="bottom-tab-inner" id="bottomTabInner">
+  <div class="bottom-tab-inner">
 
     <button type="button" class="bottom-tab-btn is-active" data-tab-target="home" aria-label="Home">
       <span class="bottom-tab-icon" aria-hidden="true">
@@ -2212,33 +3315,34 @@ html[dir="rtl"] .more-drawer-item {
       <span class="bottom-tab-label">Home</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="sports" aria-label="Sports">
-      <span class="bottom-tab-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24">
-          <path d="M8 21h8M12 17v4M7 4h10v4a5 5 0 0 1-10 0V4ZM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3"/>
-        </svg>
-      </span>
-      <span class="bottom-tab-label">Sports</span>
-    </button>
-
-    <button type="button" class="bottom-tab-btn" data-tab-target="competitions" aria-label="Competitions">
+    <button type="button" class="bottom-tab-btn" data-tab-target="copyright-content" aria-label="Notice">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
           <path d="M12 3 4 6.5V12c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6.5L12 3Z"/>
-          <path d="m9.5 12 1.8 1.8 3.4-3.6"/>
+          <path d="M9.5 10.5a3 3 0 1 1 0 3"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Competitions</span>
+      <span class="bottom-tab-label">Notice</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="magazine" aria-label="Magazine">
+    <button type="button" class="bottom-tab-btn" data-tab-target="rights-summary" aria-label="Rights">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
-          <path d="M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/>
-          <path d="M8 8h8M8 12h8M8 16h5"/>
+          <rect x="3" y="11" width="18" height="10" rx="2"/>
+          <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Magazine</span>
+      <span class="bottom-tab-label">Rights</span>
+    </button>
+
+    <button type="button" class="bottom-tab-btn" data-tab-target="contact" aria-label="Contact">
+      <span class="bottom-tab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <rect x="2.5" y="4.5" width="19" height="15" rx="2"/>
+          <path d="m3 6 9 7 9-7"/>
+        </svg>
+      </span>
+      <span class="bottom-tab-label">Contact</span>
     </button>
 
     <button type="button" class="bottom-tab-btn" id="moreTabBtn" data-tab-more="true" aria-label="More" aria-expanded="false">
@@ -2252,13 +3356,14 @@ html[dir="rtl"] .more-drawer-item {
       <span class="bottom-tab-label" id="moreTabLabel">More</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" id="backTabBtn" data-tab-back="true" aria-label="Back">
-      <span class="bottom-tab-icon" aria-hidden="true">
+    <button type="button" class="bottom-back-btn" id="bottomBackBtn" aria-label="Back">
+      <span class="bottom-back-arrow" aria-hidden="true">
         <svg viewBox="0 0 24 24">
-          <path d="M15 18l-6-6 6-6"/>
+          <path d="M19 12H5"/>
+          <path d="m11 6-6 6 6 6"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Back</span>
+      <span class="bottom-back-label" id="bottomBackLabel">Back</span>
     </button>
 
   </div>
@@ -2268,104 +3373,104 @@ html[dir="rtl"] .more-drawer-item {
 (function () {
   "use strict";
 
-  /* ANDROID PHONE AND TABLET PRESENTATION */
-  const root = document.documentElement;
-  const phoneQuery = window.matchMedia("(max-width: 560px)");
+  const reducedMotion =
+    window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    );
 
-  function updateDeviceClass() {
-    root.classList.remove("device-phone", "device-tablet");
-    root.classList.add(phoneQuery.matches ? "device-phone" : "device-tablet");
-  }
+  /* ======================================
+     WITHIN-PAGE SCROLLING
+  ====================================== */
 
-  updateDeviceClass();
+  document
+    .querySelectorAll(
+      "[data-scroll-target]"
+    )
+    .forEach(function (control) {
 
-  if (phoneQuery.addEventListener) {
-    phoneQuery.addEventListener("change", updateDeviceClass);
-  } else {
-    phoneQuery.addListener(updateDeviceClass);
-  }
+      control.addEventListener(
+        "click",
+        function () {
 
-  /* REDUCED MOTION */
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+          const target =
+            document.getElementById(
+              control.dataset.scrollTarget
+            );
 
-  /* APP STUDIO / WEBVIEW CONNECTION BRIDGE */
-  function sendToAppHost(payload) {
-    try {
-      const serialized = JSON.stringify(payload);
-      if (window.AppStudioBridge && typeof window.AppStudioBridge.postMessage === "function") {
-        window.AppStudioBridge.postMessage(serialized);
-      } else if (window.AndroidInterface && typeof window.AndroidInterface.onWebEvent === "function") {
-        window.AndroidInterface.onWebEvent(serialized);
-      } else if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.appBridge) {
-        window.webkit.messageHandlers.appBridge.postMessage(payload);
-      }
-    } catch (e) {
-      /* Safe no-op outside native host */
-    }
-  }
+          if (!target) {
+            return;
+          }
 
-  function setBackButtonDisabled(disabled) {
-    const backBtn = document.getElementById("backTabBtn");
-    if (!backBtn) return;
-    const isDisabled = Boolean(disabled);
-    backBtn.disabled = isDisabled;
-    backBtn.classList.toggle("is-disabled", isDisabled);
-    backBtn.setAttribute("aria-disabled", isDisabled ? "true" : "false");
-  }
+          target.scrollIntoView({
+            behavior:
+              reducedMotion.matches
+                ? "auto"
+                : "smooth",
 
-  function setBackButtonVisible(visible) {
-    const backBtn = document.getElementById("backTabBtn");
-    const inner = document.getElementById("bottomTabInner");
-    if (!backBtn) return;
-    const isVisible = Boolean(visible);
-    backBtn.classList.toggle("is-hidden", !isVisible);
-    if (inner) {
-      inner.classList.toggle("is-back-hidden", !isVisible);
-    }
-  }
+            block:"start"
+          });
 
-  window.PhrinusomyisApp = {
-    version: "1.0.3-xmas",
-    brand: "PHRINUSOMYIS™",
-    notifyHost: sendToAppHost,
-    setBackButtonDisabled: setBackButtonDisabled,
-    setBackButtonVisible: setBackButtonVisible,
-    scrollTo: function (id) {
-      const el = document.getElementById(id);
-      if (el) {
-        el.scrollIntoView({
-          behavior: reducedMotion.matches ? "auto" : "smooth",
-          block: "start"
-        });
-      }
-    }
-  };
+        }
+      );
 
-  sendToAppHost({ type: "APP_READY", brand: "PHRINUSOMYIS™" });
+    });
 
-  /* 21 LANGUAGES DATA */
+  /* ======================================
+     INTERNAL LINKS
+  ====================================== */
+
+  document
+    .querySelectorAll(
+      'a[data-app-link="internal"]'
+    )
+    .forEach(function (link) {
+
+      link.addEventListener(
+        "click",
+        function () {
+
+          try {
+
+            sessionStorage.setItem(
+              "phrinusomyis_last_internal_page",
+              link.href
+            );
+
+          } catch (error) {
+            /* Storage is optional. */
+          }
+
+        }
+      );
+
+    });
+
+  /* ======================================
+     21 LANGUAGES DATA
+  ====================================== */
+
   const TWENTY_ONE_LANGUAGES = [
-    { code: "en", name: "English", native: "English", menuTitle: "21 LANGUAGES", moreLabel: "More" },
-    { code: "fr", name: "French", native: "Français", menuTitle: "21 LANGUES", moreLabel: "Plus" },
-    { code: "es", name: "Spanish", native: "Español", menuTitle: "21 IDIOMAS", moreLabel: "Más" },
-    { code: "de", name: "German", native: "Deutsch", menuTitle: "21 SPRACHEN", moreLabel: "Mehr" },
-    { code: "ar", name: "Arabic", native: "العربية", menuTitle: "21 لغة", moreLabel: "المزيد" },
-    { code: "zh-CN", name: "Chinese", native: "简体中文", menuTitle: "21 种语言", moreLabel: "更多" },
-    { code: "ru", name: "Russian", native: "Русский", menuTitle: "21 ЯЗЫК", moreLabel: "Ещё" },
-    { code: "pt", name: "Portuguese", native: "Português", menuTitle: "21 IDIOMAS", moreLabel: "Mais" },
-    { code: "ja", name: "Japanese", native: "日本語", menuTitle: "21言語", moreLabel: "その他" },
-    { code: "ko", name: "Korean", native: "한국어", menuTitle: "21개 언어", moreLabel: "더보기" },
-    { code: "it", name: "Italian", native: "Italiano", menuTitle: "21 LINGUE", moreLabel: "Altro" },
-    { code: "nl", name: "Dutch", native: "Nederlands", menuTitle: "21 TALEN", moreLabel: "Meer" },
-    { code: "tr", name: "Turkish", native: "Türkçe", menuTitle: "21 DİL", moreLabel: "Daha" },
-    { code: "hi", name: "Hindi", native: "हिन्दी", menuTitle: "21 भाषाएं", moreLabel: "अधिक" },
-    { code: "id", name: "Indonesian", native: "Bahasa Indonesia", menuTitle: "21 BAHASA", moreLabel: "Lainnya" },
-    { code: "vi", name: "Vietnamese", native: "Tiếng Việt", menuTitle: "21 NGÔN NGỮ", moreLabel: "Thêm" },
-    { code: "th", name: "Thai", native: "ไทย", menuTitle: "21 ภาษา", moreLabel: "เพิ่มเติม" },
-    { code: "pl", name: "Polish", native: "Polski", menuTitle: "21 JĘZYKÓW", moreLabel: "Więcej" },
-    { code: "sv", name: "Swedish", native: "Svenska", menuTitle: "21 SPRÅK", moreLabel: "Mer" },
-    { code: "fi", name: "Finnish", native: "Suomi", menuTitle: "21 KIELTÄ", moreLabel: "Lisää" },
-    { code: "da", name: "Danish", native: "Dansk", menuTitle: "21 SPROG", moreLabel: "Mere" }
+    { code: "en", name: "English", native: "English", menuTitle: "21 LANGUAGES", moreLabel: "More", backLabel: "Back" },
+    { code: "fr", name: "French", native: "Français", menuTitle: "21 LANGUES", moreLabel: "Plus", backLabel: "Retour" },
+    { code: "es", name: "Spanish", native: "Español", menuTitle: "21 IDIOMAS", moreLabel: "Más", backLabel: "Atrás" },
+    { code: "de", name: "German", native: "Deutsch", menuTitle: "21 SPRACHEN", moreLabel: "Mehr", backLabel: "Zurück" },
+    { code: "ar", name: "Arabic", native: "العربية", menuTitle: "21 لغة", moreLabel: "المزيد", backLabel: "رجوع" },
+    { code: "zh-CN", name: "Chinese", native: "简体中文", menuTitle: "21 种语言", moreLabel: "更多", backLabel: "返回" },
+    { code: "ru", name: "Russian", native: "Русский", menuTitle: "21 ЯЗЫК", moreLabel: "Ещё", backLabel: "Назад" },
+    { code: "pt", name: "Portuguese", native: "Português", menuTitle: "21 IDIOMAS", moreLabel: "Mais", backLabel: "Voltar" },
+    { code: "ja", name: "Japanese", native: "日本語", menuTitle: "21言語", moreLabel: "その他", backLabel: "戻る" },
+    { code: "ko", name: "Korean", native: "한국어", menuTitle: "21개 언어", moreLabel: "더보기", backLabel: "뒤로" },
+    { code: "it", name: "Italian", native: "Italiano", menuTitle: "21 LINGUE", moreLabel: "Altro", backLabel: "Indietro" },
+    { code: "nl", name: "Dutch", native: "Nederlands", menuTitle: "21 TALEN", moreLabel: "Meer", backLabel: "Terug" },
+    { code: "tr", name: "Turkish", native: "Türkçe", menuTitle: "21 DİL", moreLabel: "Daha", backLabel: "Geri" },
+    { code: "hi", name: "Hindi", native: "हिन्दी", menuTitle: "21 भाषाएं", moreLabel: "अधिक", backLabel: "पीछे" },
+    { code: "id", name: "Indonesian", native: "Bahasa Indonesia", menuTitle: "21 BAHASA", moreLabel: "Lainnya", backLabel: "Kembali" },
+    { code: "vi", name: "Vietnamese", native: "Tiếng Việt", menuTitle: "21 NGÔN NGỮ", moreLabel: "Thêm", backLabel: "Quay lại" },
+    { code: "th", name: "Thai", native: "ไทย", menuTitle: "21 ภาษา", moreLabel: "เพิ่มเติม", backLabel: "กลับ" },
+    { code: "pl", name: "Polish", native: "Polski", menuTitle: "21 JĘZYKÓW", moreLabel: "Więcej", backLabel: "Wstecz" },
+    { code: "sv", name: "Swedish", native: "Svenska", menuTitle: "21 SPRÅK", moreLabel: "Mer", backLabel: "Tillbaka" },
+    { code: "fi", name: "Finnish", native: "Suomi", menuTitle: "21 KIELTÄ", moreLabel: "Lisää", backLabel: "Takaisin" },
+    { code: "da", name: "Danish", native: "Dansk", menuTitle: "21 SPROG", moreLabel: "Mere", backLabel: "Tilbage" }
   ];
 
   function updateLanguageMenuUI(langCode) {
@@ -2383,6 +3488,11 @@ html[dir="rtl"] .more-drawer-item {
       moreLabelEl.textContent = activeLang.moreLabel;
     }
 
+    const backLabelEl = document.getElementById("bottomBackLabel");
+    if (backLabelEl) {
+      backLabelEl.textContent = activeLang.backLabel;
+    }
+
     const gridEl = document.getElementById("languageMenuGrid");
     if (gridEl) {
       Array.from(gridEl.querySelectorAll(".more-drawer-item")).forEach(function (btn) {
@@ -2393,36 +3503,18 @@ html[dir="rtl"] .more-drawer-item {
     }
   }
 
-  /* MOBILE BOTTOM TAP NAVIGATION & 21-LANGUAGE DRAWER */
+  /* ======================================
+     MOBILE BOTTOM TAP NAVIGATION, BACK & DRAWER
+  ====================================== */
+
   (function initBottomTapMenu() {
-    const backBtn = document.getElementById("backTabBtn");
     const tabButtons = Array.from(document.querySelectorAll(".bottom-tab-btn[data-tab-target]"));
     const moreBtn = document.getElementById("moreTabBtn");
+    const backBtn = document.getElementById("bottomBackBtn");
     const backdrop = document.getElementById("moreDrawerBackdrop");
     const drawer = document.getElementById("moreDrawerSheet");
     const closeBtn = document.getElementById("closeMoreDrawer");
     const gridEl = document.getElementById("languageMenuGrid");
-
-    if (backBtn) {
-      backBtn.addEventListener("click", function (event) {
-        if (backBtn.disabled || backBtn.classList.contains("is-disabled")) {
-          event.preventDefault();
-          return;
-        }
-        closeMoreDrawer();
-        sendToAppHost({ type: "BACK_TAB_CLICKED" });
-        sendToAppHost({ type: "EXIT_WEBSITE" });
-        try {
-          window.open("", "_self");
-          window.close();
-        } catch (e) {}
-        if (document.referrer && document.referrer.indexOf("google.") === -1 && window.history.length > 1) {
-          window.history.back();
-          return;
-        }
-        window.location.replace("about:blank");
-      });
-    }
 
     if (gridEl && !gridEl.children.length) {
       TWENTY_ONE_LANGUAGES.forEach(function (lang) {
@@ -2446,10 +3538,9 @@ html[dir="rtl"] .more-drawer-item {
         btn.addEventListener("click", function () {
           closeMoreDrawer();
           updateLanguageMenuUI(lang.code);
-          if (window.PhrinusomyisApp && typeof window.PhrinusomyisApp.setLanguage === "function") {
-            window.PhrinusomyisApp.setLanguage(lang.code);
+          if (typeof window.changeWebsiteLanguage === "function") {
+            window.changeWebsiteLanguage(lang.code);
           }
-          sendToAppHost({ type: "SELECT_LANGUAGE", language: lang.code });
         });
 
         gridEl.appendChild(btn);
@@ -2474,7 +3565,6 @@ html[dir="rtl"] .more-drawer-item {
         moreBtn.setAttribute("aria-expanded", "true");
         moreBtn.classList.add("is-active");
       }
-      sendToAppHost({ type: "OPEN_LANGUAGE_MENU" });
     }
 
     function closeMoreDrawer() {
@@ -2497,21 +3587,33 @@ html[dir="rtl"] .more-drawer-item {
 
         if (targetId === "home") {
           window.scrollTo({
-            top: 0,
-            behavior: reducedMotion.matches ? "auto" : "smooth"
+            top:0,
+            behavior:reducedMotion.matches ? "auto" : "smooth"
           });
-          sendToAppHost({ type: "BOTTOM_TAB_SELECT", tab: "home" });
           return;
         }
 
         const targetEl = document.getElementById(targetId);
         if (targetEl) {
           targetEl.scrollIntoView({
-            behavior: reducedMotion.matches ? "auto" : "smooth",
-            block: "start"
+            behavior:reducedMotion.matches ? "auto" : "smooth",
+            block:"start"
           });
         }
-        sendToAppHost({ type: "BOTTOM_TAB_SELECT", tab: targetId });
+      });
+    });
+
+    document.querySelectorAll("[data-drawer-target]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const targetId = btn.dataset.drawerTarget;
+        closeMoreDrawer();
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) {
+          targetEl.scrollIntoView({
+            behavior:reducedMotion.matches ? "auto" : "smooth",
+            block:"start"
+          });
+        }
       });
     });
 
@@ -2522,6 +3624,24 @@ html[dir="rtl"] .more-drawer-item {
           closeMoreDrawer();
         } else {
           openMoreDrawer();
+        }
+      });
+    }
+
+    if (backBtn) {
+      backBtn.addEventListener("click", function () {
+        if (drawer && drawer.classList.contains("is-open")) {
+          closeMoreDrawer();
+          return;
+        }
+
+        if (window.history.length > 1) {
+          window.history.back();
+        } else {
+          window.scrollTo({
+            top:0,
+            behavior:reducedMotion.matches ? "auto" : "smooth"
+          });
         }
       });
     }
@@ -2540,17 +3660,17 @@ html[dir="rtl"] .more-drawer-item {
       }
     });
 
-    const trackedSections = ["home", "sports", "competitions", "magazine"];
+    const trackedSections = ["home", "copyright-content", "rights-summary", "contact"];
     if ("IntersectionObserver" in window) {
       const tabObserver = new IntersectionObserver(function (entries) {
         if (drawer && drawer.classList.contains("is-open")) return;
         entries.forEach(function (entry) {
-          if (entry.isIntersecting && entry.intersectionRatio >= 0.25) {
+          if (entry.isIntersecting && entry.intersectionRatio >= 0.2) {
             setActiveTab(entry.target.id);
           }
         });
       }, {
-        threshold: [0.25]
+        threshold:[0.2]
       });
 
       trackedSections.forEach(function (id) {
@@ -2560,7 +3680,10 @@ html[dir="rtl"] .more-drawer-item {
     }
   })();
 
-  /* CHRISTMAS TREES, WRAPPED LIGHTS, CAPS & REAL SNOWDROPS */
+  /* ======================================
+     CHRISTMAS TREES, WRAPPED LIGHTS, CAPS & 2PX SNOWDROPS
+  ====================================== */
+
   (function initChristmasDecorations() {
     const SVG_NS = "http://www.w3.org/2000/svg";
 
@@ -2574,44 +3697,44 @@ html[dir="rtl"] .more-drawer-item {
 
     function createCapSvg(className, pomRadius) {
       const svg = createSvgEl("svg", {
-        viewBox: "0 0 96 76",
-        class: className,
-        "aria-hidden": "true"
+        viewBox:"0 0 96 76",
+        class:className,
+        "aria-hidden":"true"
       });
 
       svg.appendChild(createSvgEl("path", {
-        d: "M14 54 C18 20, 44 6, 76 14 C68 27, 67 41, 70 54 Z",
-        fill: "#b81422",
-        stroke: "#690810",
-        "stroke-width": "2"
+        d:"M14 54 C18 20, 44 6, 76 14 C68 27, 67 41, 70 54 Z",
+        fill:"#b81422",
+        stroke:"#690810",
+        "stroke-width":"2"
       }));
 
       svg.appendChild(createSvgEl("path", {
-        d: "M28 36 C39 22, 54 16, 70 18",
-        fill: "none",
-        stroke: "#e0be7c",
-        "stroke-width": "3",
-        "stroke-linecap": "round"
+        d:"M28 36 C39 22, 54 16, 70 18",
+        fill:"none",
+        stroke:"#e0be7c",
+        "stroke-width":"3",
+        "stroke-linecap":"round"
       }));
 
       svg.appendChild(createSvgEl("rect", {
-        x: "9",
-        y: "49",
-        width: "68",
-        height: "13",
-        rx: "6.5",
-        fill: "#fbf8f2",
-        stroke: "#d8cebd",
-        "stroke-width": "1.5"
+        x:"9",
+        y:"49",
+        width:"68",
+        height:"13",
+        rx:"6.5",
+        fill:"#fbf8f2",
+        stroke:"#d8cebd",
+        "stroke-width":"1.5"
       }));
 
       svg.appendChild(createSvgEl("circle", {
-        cx: "78",
-        cy: "16",
-        r: String(pomRadius || 9.5),
-        fill: "#fbf8f2",
-        stroke: "#c5a36b",
-        "stroke-width": "1.8"
+        cx:"78",
+        cy:"16",
+        r:String(pomRadius || 9.5),
+        fill:"#fbf8f2",
+        stroke:"#c5a36b",
+        "stroke-width":"1.8"
       }));
 
       return svg;
@@ -2627,80 +3750,80 @@ html[dir="rtl"] .more-drawer-item {
       }
 
       const svg = createSvgEl("svg", {
-        viewBox: "0 0 100 136",
-        class: "xmas-tree-svg"
+        viewBox:"0 0 100 136",
+        class:"xmas-tree-svg"
       });
 
       svg.appendChild(createSvgEl("rect", {
-        x: "44",
-        y: "110",
-        width: "12",
-        height: "18",
-        rx: "2",
-        fill: "#5c3a21"
+        x:"44",
+        y:"110",
+        width:"12",
+        height:"18",
+        rx:"2",
+        fill:"#5c3a21"
       }));
 
       svg.appendChild(createSvgEl("polygon", {
-        points: "50,18 22,56 78,56",
-        fill: "#195c36"
+        points:"50,18 22,56 78,56",
+        fill:"#195c36"
       }));
 
       svg.appendChild(createSvgEl("polygon", {
-        points: "50,38 16,82 84,82",
-        fill: "#144b2c"
+        points:"50,38 16,82 84,82",
+        fill:"#144b2c"
       }));
 
       svg.appendChild(createSvgEl("polygon", {
-        points: "50,62 11,110 89,110",
-        fill: "#0f3b22"
+        points:"50,62 11,110 89,110",
+        fill:"#0f3b22"
       }));
 
       svg.appendChild(createSvgEl("path", {
-        d: "M28 45 Q50 55 70 45",
-        fill: "none",
-        stroke: "#2b2a26",
-        "stroke-width": "1.6"
+        d:"M28 45 Q50 55 70 45",
+        fill:"none",
+        stroke:"#2b2a26",
+        "stroke-width":"1.6"
       }));
 
       svg.appendChild(createSvgEl("path", {
-        d: "M21 72 Q50 84 78 72",
-        fill: "none",
-        stroke: "#2b2a26",
-        "stroke-width": "1.6"
+        d:"M21 72 Q50 84 78 72",
+        fill:"none",
+        stroke:"#2b2a26",
+        "stroke-width":"1.6"
       }));
 
       svg.appendChild(createSvgEl("path", {
-        d: "M16 99 Q50 112 83 99",
-        fill: "none",
-        stroke: "#2b2a26",
-        "stroke-width": "1.6"
+        d:"M16 99 Q50 112 83 99",
+        fill:"none",
+        stroke:"#2b2a26",
+        "stroke-width":"1.6"
       }));
 
       const bulbs = [
-        { cx: 33, cy: 47, color: "#ff4d5a" },
-        { cx: 45, cy: 50, color: "#ffd859" },
-        { cx: 56, cy: 50, color: "#56b4ff" },
-        { cx: 66, cy: 47, color: "#ff9e44" },
-        { cx: 26, cy: 74, color: "#ffd859" },
-        { cx: 38, cy: 77, color: "#ff4d5a" },
-        { cx: 50, cy: 79, color: "#6eff9e" },
-        { cx: 62, cy: 77, color: "#56b4ff" },
-        { cx: 73, cy: 74, color: "#ffd859" },
-        { cx: 21, cy: 101, color: "#ff4d5a" },
-        { cx: 34, cy: 104, color: "#56b4ff" },
-        { cx: 47, cy: 106, color: "#ffd859" },
-        { cx: 60, cy: 105, color: "#ff69b4" },
-        { cx: 72, cy: 102, color: "#6eff9e" },
-        { cx: 80, cy: 100, color: "#ffd859" }
+        { cx:33, cy:47, color:"#ff4d5a" },
+        { cx:45, cy:50, color:"#ffd859" },
+        { cx:56, cy:50, color:"#56b4ff" },
+        { cx:66, cy:47, color:"#ff9e44" },
+        { cx:26, cy:74, color:"#ffd859" },
+        { cx:38, cy:77, color:"#ff4d5a" },
+        { cx:50, cy:79, color:"#6eff9e" },
+        { cx:62, cy:77, color:"#56b4ff" },
+        { cx:73, cy:74, color:"#ffd859" },
+        { cx:21, cy:101, color:"#ff4d5a" },
+        { cx:34, cy:104, color:"#56b4ff" },
+        { cx:47, cy:106, color:"#ffd859" },
+        { cx:60, cy:105, color:"#ff69b4" },
+        { cx:72, cy:102, color:"#6eff9e" },
+        { cx:80, cy:100, color:"#ffd859" }
       ];
 
       bulbs.forEach(function (b, i) {
         const bulb = createSvgEl("circle", {
-          cx: b.cx,
-          cy: b.cy,
-          r: "3.2",
-          fill: b.color,
-          class: "xmas-bulb"
+          cx:b.cx,
+          cy:b.cy,
+          r:"3.2",
+          fill:b.color,
+          class:"xmas-bulb"
         });
         bulb.style.animationDelay = ((phaseOffset + i * 0.18) % 1.5).toFixed(2) + "s";
         svg.appendChild(bulb);
@@ -2708,11 +3831,11 @@ html[dir="rtl"] .more-drawer-item {
 
       if (!hasCap) {
         const star = createSvgEl("polygon", {
-          points: "50,4 53.5,12 62,12.8 55.5,18.4 57.5,26.8 50,22.3 42.5,26.8 44.5,18.4 38,12.8 46.5,12",
-          fill: "#ffd86b",
-          stroke: "#a9824d",
-          "stroke-width": "1",
-          class: "xmas-star-glow"
+          points:"50,4 53.5,12 62,12.8 55.5,18.4 57.5,26.8 50,22.3 42.5,26.8 44.5,18.4 38,12.8 46.5,12",
+          fill:"#ffd86b",
+          stroke:"#a9824d",
+          "stroke-width":"1",
+          class:"xmas-star-glow"
         });
         svg.appendChild(star);
       }
@@ -2726,27 +3849,14 @@ html[dir="rtl"] .more-drawer-item {
       heroLogoWrap.appendChild(createCapSvg("xmas-cap-svg", 10.5));
     }
 
-    const statementEl = document.getElementById("statement-band");
-    if (statementEl && !statementEl.querySelector(".xmas-card-trees")) {
-      const stTrees = document.createElement("div");
-      stTrees.className = "xmas-card-trees";
-      stTrees.appendChild(createLitChristmasTree("small", "phase-b", false, 0.5));
-      stTrees.appendChild(createLitChristmasTree("medium", "phase-c", false, 1.0));
-      stTrees.appendChild(createLitChristmasTree("big", "phase-a", true, 0.15));
-      statementEl.appendChild(stTrees);
-    }
-
     const cardConfigs = [
-      { id: "organisation", trees: [["medium", "phase-a", true, 0.2], ["small", "phase-b", false, 0.8]], left: false },
-      { id: "sports", trees: [["big", "phase-b", false, 0.4], ["small", "phase-a", true, 1.1]], left: false },
-      { id: "zeaviq", trees: [["medium", "phase-c", true, 0.6], ["small", "phase-b", false, 0.2]], left: false },
-      { id: "formats", trees: [["small", "phase-a", false, 0.7], ["big", "phase-b", true, 0.3]], left: true },
-      { id: "vikquathel", trees: [["big", "phase-a", true, 0.1], ["medium", "phase-c", false, 0.9]], left: false },
-      { id: "competitions", trees: [["medium", "phase-b", true, 0.4], ["small", "phase-a", false, 1.0]], left: true },
-      { id: "news", trees: [["big", "phase-c", false, 0.2], ["small", "phase-b", true, 0.7]], left: false },
-      { id: "magazine", trees: [["medium", "phase-a", true, 0.5], ["small", "phase-c", false, 1.2]], left: true },
-      { id: "perfume", trees: [["small", "phase-b", true, 0.3], ["medium", "phase-a", false, 0.8]], left: false },
-      { id: "faq", trees: [["medium", "phase-c", false, 0.6], ["big", "phase-a", true, 0.1]], left: false }
+      { id:"status-section", trees:[["medium", "phase-a", true, 0.2], ["small", "phase-b", false, 0.8]], left:false },
+      { id:"copyright-content", trees:[["small", "phase-c", false, 0.5], ["big", "phase-a", true, 0.1]], left:true },
+      { id:"contents-section", trees:[["big", "phase-b", false, 0.4], ["small", "phase-a", true, 1.1]], left:false },
+      { id:"notice-article", trees:[["big", "phase-a", true, 0.1], ["medium", "phase-c", false, 0.9]], left:false },
+      { id:"rights-summary", trees:[["medium", "phase-c", false, 0.7], ["small", "phase-a", true, 0.3]], left:true },
+      { id:"contact", trees:[["medium", "phase-b", true, 0.4], ["small", "phase-a", false, 1.0]], left:false },
+      { id:"organisation-section", trees:[["small", "phase-c", false, 0.6], ["big", "phase-a", true, 0.2]], left:true }
     ];
 
     cardConfigs.forEach(function (cfg) {
@@ -2769,10 +3879,8 @@ html[dir="rtl"] .more-drawer-item {
       const flakeCount = 110;
       for (let s = 0; s < flakeCount; s++) {
         const flake = document.createElement("span");
-        const size = (3.5 + (s % 5) * 1.4).toFixed(1) + "px";
         flake.className = "xmas-snowflake";
         flake.style.setProperty("--x", ((s * 19.7) % 99 + 0.5).toFixed(1) + "%");
-        flake.style.setProperty("--size", size);
         flake.style.setProperty("--fall-dur", (6.5 + (s % 6) * 1.2).toFixed(1) + "s");
         flake.style.setProperty("--drift-dur", (2.2 + (s % 4) * 0.65).toFixed(2) + "s");
         flake.style.setProperty("--drift", (10 + (s % 4) * 5.5).toFixed(1) + "px");
@@ -2785,403 +3893,90 @@ html[dir="rtl"] .more-drawer-item {
     }
   })();
 
-  /* AUTOMATICALLY WRAP ANY REMAINING OR TRANSLATED PHRINUSOMYIS TEXT NODES */
-  function wrapPhrinusomyisText(container) {
-    if (!container) return;
+  /* ======================================
+     LANGUAGE SYNCHRONISATION & GOOGLE TRANSLATE
+  ====================================== */
 
-    const walker = document.createTreeWalker(
-      container,
-      NodeFilter.SHOW_TEXT,
-      {
-        acceptNode: function (node) {
-          const parent = node.parentElement;
-          if (!parent) return NodeFilter.FILTER_REJECT;
-          if (parent.closest(".phrinusomyis-spectrum, script, style, #google_translate_element, .more-drawer-sheet")) {
-            return NodeFilter.FILTER_REJECT;
-          }
-          if (/PHRINUSOMYIS™?/i.test(node.nodeValue)) {
-            return NodeFilter.FILTER_ACCEPT;
-          }
-          return NodeFilter.FILTER_SKIP;
-        }
-      }
+  const parameters =
+    new URLSearchParams(
+      window.location.search
     );
 
-    const nodesToReplace = [];
-    let current;
-    while ((current = walker.nextNode())) {
-      nodesToReplace.push(current);
-    }
-
-    nodesToReplace.forEach(function (textNode) {
-      const text = textNode.nodeValue;
-      const parts = text.split(/(PHRINUSOMYIS™?)/gi);
-      if (parts.length <= 1) return;
-
-      const fragment = document.createDocumentFragment();
-      parts.forEach(function (part) {
-        if (/^PHRINUSOMYIS™?$/i.test(part)) {
-          const span = document.createElement("span");
-          span.className = "phrinusomyis-spectrum";
-          span.textContent = part;
-          fragment.appendChild(span);
-        } else if (part) {
-          fragment.appendChild(document.createTextNode(part));
-        }
-      });
-
-      if (textNode.parentNode) {
-        textNode.parentNode.replaceChild(fragment, textNode);
-      }
-    });
-  }
-
-  wrapPhrinusomyisText(document.body);
-
-  /* CONTENT SHORTCUTS */
-  document.querySelectorAll("[data-scroll-target]").forEach(function (control) {
-    control.addEventListener("click", function () {
-      const targetId = control.dataset.scrollTarget;
-      const target = document.getElementById(targetId);
-      if (!target) return;
-
-      target.scrollIntoView({
-        behavior: reducedMotion.matches ? "auto" : "smooth",
-        block: "start"
-      });
-      sendToAppHost({ type: "SCROLL_SECTION", target: targetId });
-    });
-  });
-
-  /* INTERNAL LINKS */
-  document.querySelectorAll('a[data-app-link="internal"]').forEach(function (link) {
-    link.addEventListener("click", function () {
-      const destination = link.href;
-      if (!destination) return;
-
-      try {
-        sessionStorage.setItem("phrinusomyis_last_internal_page", destination);
-      } catch (error) {
-        /* Storage is optional. */
-      }
-      sendToAppHost({ type: "OPEN_INTERNAL_LINK", url: destination });
-    });
-  });
-
-  /* PERFUME MOBILE BOX HEIGHT & FULL-IMAGE FIT CONTROLLER (NO BLACK SIDE SPACE, NO CROP) */
-  function fitPerfumeBox(panel) {
-    if (!panel) return;
-    const isMobile = window.innerWidth <= 560;
-    const card = panel.closest(".media-card");
-    const maxAvailWidth = Math.max(180, (card ? card.clientWidth - 24 : 280));
-    const targetHeight = isMobile ? 220 : 260;
-
-    const activeImg = panel.querySelector("img.is-active") || panel.querySelector("img");
-    const natW = activeImg && activeImg.naturalWidth ? activeImg.naturalWidth : 3;
-    const natH = activeImg && activeImg.naturalHeight ? activeImg.naturalHeight : 4;
-
-    let boxWidth = Math.round((natW / natH) * targetHeight);
-    let boxHeight = targetHeight;
-
-    if (boxWidth > maxAvailWidth) {
-      boxWidth = maxAvailWidth;
-      boxHeight = Math.round((natH / natW) * boxWidth);
-    }
-
-    panel.style.width = boxWidth + "px";
-    panel.style.height = boxHeight + "px";
-
-    panel.querySelectorAll("img").forEach(function (img) {
-      img.style.width = boxWidth + "px";
-      img.style.height = boxHeight + "px";
-      img.style.maxWidth = "none";
-      img.style.maxHeight = "none";
-      img.style.objectFit = "contain";
-    });
-  }
-
-  function refreshAllPerfumeBoxes() {
-    document.querySelectorAll("#perfume [data-slideshow]").forEach(function (panel) {
-      fitPerfumeBox(panel);
-    });
-  }
-
-  /* SLIDESHOW ENGINE */
-  const slideshowInstances = [];
-
-  document.querySelectorAll("[data-slideshow]").forEach(function (panel) {
-    const images = Array.from(panel.querySelectorAll("img"));
-    if (images.length < 2) return;
-
-    const isPerfumePanel = Boolean(panel.closest("#perfume"));
-
-    let currentIndex = images.findIndex(function (image) {
-      return image.classList.contains("is-active");
-    });
-
-    if (currentIndex < 0) currentIndex = 0;
-
-    const interval = Math.max(3000, Number(panel.dataset.interval) || 6500);
-
-    let timer = null;
-    let startX = 0;
-    let startY = 0;
-    let pointerActive = false;
-    let moved = false;
-    let isIntersecting = false;
-    let isPaused = false;
-
-    function updateCaption() {
-      const image = images[currentIndex];
-      const captionId = panel.dataset.caption;
-      if (!captionId) return;
-
-      const caption = document.getElementById(captionId);
-      if (!caption) return;
-
-      if (panel.hasAttribute("data-magazine")) {
-        const edition = caption.querySelector(".magazine-number");
-        const title = caption.querySelector(".magazine-title");
-        const statement = caption.querySelector(".magazine-statement");
-
-        if (edition) edition.textContent = image.dataset.edition || "";
-        if (title) title.textContent = image.dataset.label || "";
-        if (statement) statement.textContent = image.dataset.statement || "";
-        return;
-      }
-
-      caption.textContent = image.dataset.label || "";
-    }
-
-    function showSlide(index) {
-      currentIndex = (index + images.length) % images.length;
-
-      images.forEach(function (image, imageIndex) {
-        const active = imageIndex === currentIndex;
-        image.classList.toggle("is-active", active);
-        image.setAttribute("aria-hidden", active ? "false" : "true");
-      });
-
-      updateCaption();
-      if (isPerfumePanel) {
-        fitPerfumeBox(panel);
-      }
-    }
-
-    if (isPerfumePanel) {
-      images.forEach(function (img) {
-        img.addEventListener("load", function () {
-          fitPerfumeBox(panel);
-        });
-      });
-    }
-
-    function nextSlide() {
-      showSlide(currentIndex + 1);
-    }
-
-    function previousSlide() {
-      showSlide(currentIndex - 1);
-    }
-
-    function stopAutoplay() {
-      if (timer !== null) {
-        window.clearInterval(timer);
-        timer = null;
-      }
-    }
-
-    function canAutoplay() {
-      return (
-        !document.hidden &&
-        !reducedMotion.matches &&
-        isIntersecting &&
-        !isPaused
-      );
-    }
-
-    function refreshAutoplay() {
-      stopAutoplay();
-      if (!canAutoplay()) return;
-      timer = window.setInterval(nextSlide, interval);
-    }
-
-    panel.addEventListener("pointerdown", function (event) {
-      if (event.pointerType === "mouse" && event.button !== 0) return;
-
-      startX = event.clientX;
-      startY = event.clientY;
-      pointerActive = true;
-      moved = false;
-      stopAutoplay();
-    }, { passive: true });
-
-    panel.addEventListener("pointermove", function (event) {
-      if (!pointerActive) return;
-
-      const dx = Math.abs(event.clientX - startX);
-      const dy = Math.abs(event.clientY - startY);
-
-      if (dx > 10 || dy > 10) moved = true;
-    }, { passive: true });
-
-    panel.addEventListener("pointerup", function (event) {
-      if (!pointerActive) return;
-
-      pointerActive = false;
-
-      const dx = event.clientX - startX;
-      const dy = event.clientY - startY;
-      const horizontalSwipe = Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy);
-
-      if (horizontalSwipe) {
-        if (dx < 0) {
-          nextSlide();
-        } else {
-          previousSlide();
-        }
-      } else if (!moved) {
-        nextSlide();
-      }
-
-      refreshAutoplay();
-    }, { passive: true });
-
-    function cancelPointer() {
-      if (!pointerActive) return;
-      pointerActive = false;
-      refreshAutoplay();
-    }
-
-    panel.addEventListener("pointercancel", cancelPointer, { passive: true });
-    panel.addEventListener("lostpointercapture", cancelPointer, { passive: true });
-
-    panel.addEventListener("keydown", function (event) {
-      if (event.key === "ArrowRight") {
-        event.preventDefault();
-        nextSlide();
-        refreshAutoplay();
-      }
-
-      if (event.key === "ArrowLeft") {
-        event.preventDefault();
-        previousSlide();
-        refreshAutoplay();
-      }
-
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        nextSlide();
-        refreshAutoplay();
-      }
-    });
-
-    showSlide(currentIndex);
-
-    const instance = {
-      refresh: refreshAutoplay,
-      setIntersecting: function (visible) {
-        isIntersecting = visible;
-        refreshAutoplay();
-      },
-      pause: function (paused) {
-        isPaused = paused;
-        refreshAutoplay();
-      }
-    };
-
-    slideshowInstances.push({
-      panel: panel,
-      instance: instance
-    });
-
-    refreshAutoplay();
-  });
-
-  refreshAllPerfumeBoxes();
-  window.addEventListener("load", refreshAllPerfumeBoxes);
-  window.addEventListener("resize", refreshAllPerfumeBoxes);
-
-  /* PAUSE WHEN THE APP IS HIDDEN */
-  document.addEventListener("visibilitychange", function () {
-    slideshowInstances.forEach(function (entry) {
-      entry.instance.refresh();
-    });
-  });
-
-  /* PAUSE SLIDESHOWS OUTSIDE THE VIEWPORT */
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        const record = slideshowInstances.find(function (item) {
-          return item.panel === entry.target;
-        });
-
-        if (!record) return;
-
-        record.instance.setIntersecting(
-          entry.isIntersecting && entry.intersectionRatio > 0.05
-        );
-      });
-    }, {
-      threshold: [0, 0.05, 0.25]
-    });
-
-    slideshowInstances.forEach(function (entry) {
-      observer.observe(entry.panel);
-    });
-  } else {
-    slideshowInstances.forEach(function (entry) {
-      entry.instance.setIntersecting(true);
-    });
-  }
-
-  /* REDUCED MOTION CHANGES */
-  function handleMotionChange() {
-    slideshowInstances.forEach(function (entry) {
-      entry.instance.refresh();
-    });
-  }
-
-  if (reducedMotion.addEventListener) {
-    reducedMotion.addEventListener("change", handleMotionChange);
-  } else {
-    reducedMotion.addListener(handleMotionChange);
-  }
-
-  /* FULL GOOGLE TRANSLATE & COOKIE SYNCHRONISATION FROM FIRST HTML */
-  const parameters = new URLSearchParams(window.location.search);
-  const DEFAULT_LANGUAGE = "en";
-  const LANGUAGE_COOKIE = "phrinusomyis_lang";
+  const DEFAULT_LANGUAGE =
+    "en";
+
+  const LANGUAGE_COOKIE =
+    "phrinusomyis_lang";
 
   const INCLUDED_LANGUAGES =
-    "fr,es,de,ar,zh-CN,ru,pt,ja,ko,it,nl,tr,hi,id,vi,th,pl,sv,fi,da";
+    "en,fr,es,de,ar,zh-CN,ru,pt,ja,ko,it,nl,tr,hi,id,vi,th,pl,sv,fi,da";
 
-  const SUPPORTED_LANGUAGES = new Set([
-    "en","fr","es","de","ar","zh","zh-cn",
-    "ru","pt","ja","ko","it","nl","tr","hi",
-    "id","vi","th","pl","sv","fi","da"
-  ]);
+  const SUPPORTED_LANGUAGES =
+    new Set([
+      "en",
+      "fr",
+      "es",
+      "de",
+      "ar",
+      "zh",
+      "zh-cn",
+      "ru",
+      "pt",
+      "ja",
+      "ko",
+      "it",
+      "nl",
+      "tr",
+      "hi",
+      "id",
+      "vi",
+      "th",
+      "pl",
+      "sv",
+      "fi",
+      "da"
+    ]);
 
-  const RTL_LANGUAGES = new Set(["ar","fa","he","ur"]);
+  const RTL_LANGUAGES =
+    new Set([
+      "ar",
+      "fa",
+      "he",
+      "ur"
+    ]);
 
   let selectedLanguage = DEFAULT_LANGUAGE;
-  let translateWaitTimer = null;
   let translateAttempts = 0;
+  let translateTimer = null;
 
   function readCookie(name) {
-    const prefix = name + "=";
-    const entry = document.cookie.split("; ").find(function (item) {
-      return item.indexOf(prefix) === 0;
-    });
 
-    if (!entry) return "";
+    const prefix =
+      name + "=";
 
-    try {
-      return decodeURIComponent(entry.substring(prefix.length));
-    } catch (error) {
+    const entry =
+      document.cookie
+        .split("; ")
+        .find(function (item) {
+          return item.indexOf(prefix) === 0;
+        });
+
+    if (!entry) {
       return "";
     }
+
+    try {
+
+      return decodeURIComponent(
+        entry.substring(prefix.length)
+      );
+
+    } catch (error) {
+
+      return "";
+
+    }
+
   }
 
   function readGoogTransCookie() {
@@ -3192,261 +3987,330 @@ html[dir="rtl"] .more-drawer-item {
   }
 
   function normaliseLanguage(language) {
-    const value = String(language || "").trim().toLowerCase();
+
+    const value =
+      String(language || "")
+        .trim()
+        .toLowerCase();
 
     if (!SUPPORTED_LANGUAGES.has(value)) {
       return DEFAULT_LANGUAGE;
     }
 
-    if (value === "zh" || value === "zh-cn") return "zh-CN";
+    if (
+      value === "zh" ||
+      value === "zh-cn"
+    ) {
+      return "zh-CN";
+    }
+
     return value;
   }
 
-  function clearGoogleTranslateCookies() {
-    const hostname = window.location.hostname || "";
-    const hostnameParts = hostname ? hostname.split(".") : [];
-    const domains = hostname ? [hostname] : [];
-
-    if (hostnameParts.length > 1) {
-      domains.push("." + hostnameParts.slice(-2).join("."));
-    }
-
-    const cookieNames = ["googtrans", LANGUAGE_COOKIE];
-    const expiry = "expires=Thu, 01 Jan 1970 00:00:00 GMT";
-
-    cookieNames.forEach(function (cookieName) {
-      try {
-        document.cookie = cookieName + "=; " + expiry + "; path=/";
-      } catch (e) {}
-
-      domains.forEach(function (domain) {
-        try {
-          document.cookie = cookieName + "=; " + expiry + "; path=/; domain=" + domain;
-        } catch (e) {}
-      });
-    });
-  }
-
-  function saveLanguageCookies(language) {
-    const maxAge = "; Max-Age=31536000; SameSite=Lax";
+  function getCookieDomains() {
+    const domains = [""];
     const host = window.location.hostname || "";
+    if (!host) return domains;
+
+    domains.push(host);
+    const parts = host.split(".");
+    if (parts.length > 1) {
+      domains.push("." + parts.slice(-2).join("."));
+    }
+    if (host.indexOf("phrinusomyis.com") !== -1) {
+      domains.push(".phrinusomyis.com");
+    }
+    return Array.from(new Set(domains));
+  }
+
+  function setCookieAcrossDomains(name, value, maxAgeSeconds) {
     const isSecure = window.location.protocol === "https:" ? "; Secure" : "";
-    const domainAttr =
-      host && host.indexOf("phrinusomyis.com") !== -1
-        ? "; Domain=.phrinusomyis.com"
-        : "";
+    const ageClause = typeof maxAgeSeconds === "number"
+      ? "; Max-Age=" + maxAgeSeconds
+      : "; expires=Thu, 01 Jan 1970 00:00:00 GMT";
 
-    try {
-      document.cookie =
-        LANGUAGE_COOKIE + "=" + encodeURIComponent(language) + "; Path=/" + domainAttr + maxAge + isSecure;
-    } catch (e) {}
+    getCookieDomains().forEach(function (domain) {
+      const domainClause = domain ? "; Domain=" + domain : "";
+      try {
+        document.cookie =
+          name + "=" + encodeURIComponent(value) + "; Path=/" + domainClause + ageClause + "; SameSite=Lax" + isSecure;
+      } catch (e) {}
+    });
+  }
 
-    try {
-      document.cookie =
-        LANGUAGE_COOKIE + "=" + encodeURIComponent(language) + "; Path=/" + maxAge + isSecure;
-    } catch (e) {}
-
+  function saveLanguage(language) {
+    setCookieAcrossDomains(LANGUAGE_COOKIE, language, 31536000);
     if (language !== DEFAULT_LANGUAGE) {
-      const gtVal = "/en/" + language;
-      try {
-        document.cookie = "googtrans=" + gtVal + "; Path=/" + domainAttr + maxAge + isSecure;
-      } catch (e) {}
-      try {
-        document.cookie = "googtrans=" + gtVal + "; Path=/" + maxAge + isSecure;
-      } catch (e) {}
+      setCookieAcrossDomains("googtrans", "/en/" + language, 31536000);
+    } else {
+      setCookieAcrossDomains("googtrans", "", null);
     }
   }
 
-  function restorePagePosition() {
-    const htmlEl = document.documentElement;
-    const bodyEl = document.body;
+  function applyDirection(lang) {
+    const baseLanguage =
+      String(lang || DEFAULT_LANGUAGE)
+        .toLowerCase()
+        .split("-")[0];
 
-    if (!htmlEl || !bodyEl) return;
+    document.documentElement.lang =
+      lang;
 
-    if (htmlEl.style.top !== "0px") {
-      htmlEl.style.setProperty("top", "0px", "important");
-    }
-    if (htmlEl.style.marginTop !== "0px") {
-      htmlEl.style.setProperty("margin-top", "0px", "important");
-    }
-    if (htmlEl.style.paddingTop !== "0px") {
-      htmlEl.style.setProperty("padding-top", "0px", "important");
-    }
-    if (bodyEl.style.top !== "0px") {
-      bodyEl.style.setProperty("top", "0px", "important");
-    }
-    if (bodyEl.style.marginTop !== "0px") {
-      bodyEl.style.setProperty("margin-top", "0px", "important");
-    }
-    if (bodyEl.style.paddingTop !== "0px") {
-      bodyEl.style.setProperty("padding-top", "0px", "important");
-    }
+    document.documentElement.dir =
+      RTL_LANGUAGES.has(
+        baseLanguage
+      )
+        ? "rtl"
+        : "ltr";
   }
 
-  function removeGooglePopouts() {
-    const unwantedSelectors = [
-      "iframe.goog-te-banner-frame",
-      ".goog-te-banner-frame",
-      ".goog-te-balloon-frame",
-      "#goog-gt-tt",
-      ".goog-tooltip"
-    ];
+  function applyGoogleLanguage(lang) {
 
-    unwantedSelectors.forEach(function (selector) {
-      document.querySelectorAll(selector).forEach(function (element) {
-        if (!element.closest("#google_translate_element")) {
-          element.remove();
+    const googleSelect =
+      document.querySelector(
+        "#google_translate_element select.goog-te-combo"
+      );
+
+    if (!googleSelect) {
+      return false;
+    }
+
+    const targetValue = lang === DEFAULT_LANGUAGE ? "en" : lang;
+    const optionExists = Array.from(googleSelect.options || []).some(function (opt) {
+      return opt.value === targetValue;
+    });
+
+    if (!optionExists) {
+      return false;
+    }
+
+    googleSelect.value = targetValue;
+
+    googleSelect.dispatchEvent(
+      new Event(
+        "change",
+        {
+          bubbles:true,
+          cancelable:true
         }
-      });
-    });
+      )
+    );
 
-    restorePagePosition();
-  }
-
-  removeGooglePopouts();
-
-  if ("MutationObserver" in window) {
-    const googleInterfaceObserver = new MutationObserver(function (mutations) {
-      removeGooglePopouts();
-      mutations.forEach(function (mutation) {
-        mutation.addedNodes.forEach(function (node) {
-          if (node.nodeType === Node.ELEMENT_NODE) {
-            wrapPhrinusomyisText(node);
-          } else if (node.nodeType === Node.TEXT_NODE && node.parentElement) {
-            wrapPhrinusomyisText(node.parentElement);
-          }
-        });
-      });
-    });
-
-    googleInterfaceObserver.observe(document.documentElement, {
-      childList: true,
-      subtree: true,
-      attributes: true,
-      attributeFilter: ["style", "class"]
-    });
-  }
-
-  window.addEventListener("load", removeGooglePopouts);
-  window.addEventListener("resize", removeGooglePopouts);
-  window.addEventListener("scroll", restorePagePosition);
-
-  function getGoogleSelect() {
-    return document.querySelector("#google_translate_element select.goog-te-combo");
-  }
-
-  function setGoogleLanguage(language) {
-    const googleSelect = getGoogleSelect();
-    if (!googleSelect) return false;
-
-    googleSelect.value = language;
-    if (googleSelect.value !== language) return false;
-
-    googleSelect.dispatchEvent(new Event("change", { bubbles: true }));
-    window.setTimeout(removeGooglePopouts, 150);
+    window.setTimeout(restoreWebViewPosition, 120);
     return true;
   }
 
-  function waitForGoogleTranslate(language) {
-    if (translateWaitTimer) {
-      window.clearInterval(translateWaitTimer);
+  function waitForGoogleTranslate(lang) {
+
+    if (
+      translateTimer !== null
+    ) {
+
+      window.clearInterval(
+        translateTimer
+      );
+
     }
 
-    translateAttempts = 0;
+    translateAttempts =
+      0;
 
-    translateWaitTimer = window.setInterval(function () {
-      translateAttempts++;
+    translateTimer =
+      window.setInterval(
+        function () {
 
-      if (setGoogleLanguage(language)) {
-        window.clearInterval(translateWaitTimer);
-        translateWaitTimer = null;
-        return;
-      }
+          translateAttempts++;
 
-      if (translateAttempts >= 40) {
-        window.clearInterval(translateWaitTimer);
-        translateWaitTimer = null;
-      }
-    }, 500);
-  }
+          if (
+            applyGoogleLanguage(lang) ||
+            translateAttempts >= 40
+          ) {
 
-  function applyDirectionForLang(language) {
-    const baseLang = String(language || DEFAULT_LANGUAGE).toLowerCase().split("-")[0];
-    document.documentElement.lang = language;
-    document.documentElement.dir = RTL_LANGUAGES.has(baseLang) ? "rtl" : "ltr";
+            window.clearInterval(
+              translateTimer
+            );
+
+            translateTimer =
+              null;
+
+          }
+
+        },
+        250
+      );
+
   }
 
   function changeWebsiteLanguage(language) {
     const norm = normaliseLanguage(language);
     selectedLanguage = norm;
-    applyDirectionForLang(norm);
+    applyDirection(norm);
     updateLanguageMenuUI(norm);
-    window.PhrinusomyisApp.language = norm;
+    saveLanguage(norm);
 
     if (norm === DEFAULT_LANGUAGE) {
-      const wasTranslated =
-        document.cookie.indexOf("googtrans=") !== -1 ||
-        document.body.classList.contains("translated-ltr") ||
-        document.body.classList.contains("translated-rtl") ||
-        document.documentElement.classList.contains("translated-ltr") ||
-        document.documentElement.classList.contains("translated-rtl");
-
-      clearGoogleTranslateCookies();
-
-      if (wasTranslated) {
+      const switched = applyGoogleLanguage(DEFAULT_LANGUAGE);
+      if (
+        !switched &&
+        (document.body.classList.contains("translated-ltr") ||
+          document.body.classList.contains("translated-rtl") ||
+          document.documentElement.classList.contains("translated-ltr") ||
+          document.documentElement.classList.contains("translated-rtl"))
+      ) {
         window.location.reload();
       }
+      window.setTimeout(restoreWebViewPosition, 120);
       return;
     }
 
-    saveLanguageCookies(norm);
-
-    if (!setGoogleLanguage(norm)) {
+    if (!applyGoogleLanguage(norm)) {
       waitForGoogleTranslate(norm);
     }
   }
 
-  window.PhrinusomyisApp.setLanguage = changeWebsiteLanguage;
+  window.changeWebsiteLanguage = changeWebsiteLanguage;
 
-  window.googleTranslateElementInit = function () {
-    if (
-      !window.google ||
-      !window.google.translate ||
-      !window.google.translate.TranslateElement
-    ) {
-      return;
-    }
+  const URL_LANGUAGE =
+    parameters.get("lang");
 
-    new window.google.translate.TranslateElement({
-      pageLanguage: DEFAULT_LANGUAGE,
-      includedLanguages: INCLUDED_LANGUAGES,
-      autoDisplay: false
-    }, "google_translate_element");
+  const storedLanguage =
+    readCookie(
+      LANGUAGE_COOKIE
+    );
 
-    if (selectedLanguage !== DEFAULT_LANGUAGE) {
-      waitForGoogleTranslate(selectedLanguage);
-    } else {
-      removeGooglePopouts();
-    }
-  };
+  const googTransLanguage =
+    readGoogTransCookie();
 
-  const URL_LANGUAGE = parameters.get("lang");
-  const storedLanguage = readCookie(LANGUAGE_COOKIE);
-  const googTransLanguage = readGoogTransCookie();
+  const requestedLanguage =
+    normaliseLanguage(
+      URL_LANGUAGE ||
+      storedLanguage ||
+      googTransLanguage ||
+      DEFAULT_LANGUAGE
+    );
 
-  const initialLanguage = normaliseLanguage(
-    URL_LANGUAGE || storedLanguage || googTransLanguage || DEFAULT_LANGUAGE
+  selectedLanguage = requestedLanguage;
+
+  saveLanguage(
+    requestedLanguage
   );
 
-  selectedLanguage = initialLanguage;
-  applyDirectionForLang(initialLanguage);
-  updateLanguageMenuUI(initialLanguage);
-  window.PhrinusomyisApp.language = initialLanguage;
+  applyDirection(requestedLanguage);
+  updateLanguageMenuUI(requestedLanguage);
 
-  if (initialLanguage !== DEFAULT_LANGUAGE) {
-    saveLanguageCookies(initialLanguage);
-    waitForGoogleTranslate(initialLanguage);
+  window.googleTranslateElementInit =
+    function () {
+
+      if (
+        !window.google ||
+        !window.google.translate ||
+        !window.google.translate.TranslateElement
+      ) {
+        return;
+      }
+
+      new window.google.translate.TranslateElement(
+        {
+          pageLanguage:
+            DEFAULT_LANGUAGE,
+
+          includedLanguages:
+            INCLUDED_LANGUAGES,
+
+          autoDisplay:
+            false
+        },
+
+        "google_translate_element"
+      );
+
+      if (
+        selectedLanguage !==
+        DEFAULT_LANGUAGE
+      ) {
+
+        waitForGoogleTranslate(selectedLanguage);
+
+      } else {
+        restoreWebViewPosition();
+      }
+
+    };
+
+  /* ======================================
+     GOOGLE LAYOUT PROTECTION
+  ====================================== */
+
+  function restoreWebViewPosition() {
+
+    document.documentElement.style.setProperty(
+      "top",
+      "0",
+      "important"
+    );
+
+    document.documentElement.style.setProperty(
+      "margin-top",
+      "0",
+      "important"
+    );
+
+    document.documentElement.style.setProperty(
+      "padding-top",
+      "0",
+      "important"
+    );
+
+    document.body.style.setProperty(
+      "top",
+      "0",
+      "important"
+    );
+
+    document.body.style.setProperty(
+      "margin-top",
+      "0",
+      "important"
+    );
+
+    document.body.style.setProperty(
+      "padding-top",
+      "0",
+      "important"
+    );
+
   }
+
+  if ("MutationObserver" in window) {
+
+    const translationObserver =
+      new MutationObserver(
+        restoreWebViewPosition
+      );
+
+    translationObserver.observe(
+      document.documentElement,
+      {
+        childList:true,
+        subtree:true,
+        attributes:true,
+
+        attributeFilter:[
+          "style",
+          "class"
+        ]
+      }
+    );
+
+  }
+
+  window.addEventListener(
+    "load",
+    restoreWebViewPosition,
+    {
+      once:true
+    }
+  );
 
 })();
 </script>
