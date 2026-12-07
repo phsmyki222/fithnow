@@ -336,7 +336,7 @@
       background: var(--paper);
       border: 1px solid var(--line);
       border-left: 4px solid var(--gold);
-      margin-bottom: 55px;
+      margin-bottom: 45px;
     }
 
     .intro-note-label {
@@ -353,6 +353,72 @@
       line-height: 1.9;
       font-weight: 600;
       color: #333333;
+      margin-bottom: 12px;
+    }
+
+    .intro-note p:last-child {
+      margin-bottom: 0;
+    }
+
+    .doc-meta-bar {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+      padding: 20px 24px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      margin-bottom: 45px;
+    }
+
+    .doc-meta-item span {
+      display: block;
+      color: var(--gold);
+      font-size: 9px;
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .doc-meta-item strong {
+      color: var(--black);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .contents-box {
+      padding: 28px 32px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      margin-bottom: 55px;
+    }
+
+    .contents-box h2 {
+      color: var(--black);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .contents-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 28px;
+    }
+
+    .contents-list a {
+      display: inline-block;
+      color: #454545;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    .contents-list a:hover {
+      color: var(--gold);
     }
 
     .terms-section {
@@ -366,7 +432,7 @@
       display: flex;
       align-items: flex-start;
       gap: 18px;
-      margin-bottom: 17px;
+      margin-bottom: 14px;
     }
 
     .section-number {
@@ -384,6 +450,15 @@
       font-weight: 900;
       line-height: 1.45;
       letter-spacing: 0.3px;
+    }
+
+    .section-subtitle {
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      margin: 0 0 16px 30px;
     }
 
     .terms-section p {
@@ -418,6 +493,66 @@
     .terms-section strong {
       color: var(--black);
       font-weight: 800;
+    }
+
+    .correspondence-block {
+      margin-top: 20px;
+      padding: 20px 24px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+    }
+
+    .correspondence-block p {
+      margin-bottom: 6px;
+      font-size: 13px;
+    }
+
+    .correspondence-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    .final-declaration {
+      position: relative;
+      padding: 34px 36px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--gold);
+      margin-top: 45px;
+    }
+
+    .final-declaration-label {
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .final-declaration h2 {
+      color: var(--black);
+      font-size: 18px;
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+
+    .final-declaration-pillars {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .final-declaration p {
+      margin: 0 0 14px;
+      color: #333333;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.9;
+    }
+
+    .final-declaration p:last-child {
+      margin-bottom: 0;
     }
 
     /* CONTACT LINK */
@@ -759,6 +894,14 @@
         display: block;
       }
 
+      .doc-meta-bar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .contents-list {
+        grid-template-columns: 1fr;
+      }
+
       .footer-top {
         flex-direction: column;
       }
@@ -851,11 +994,22 @@
 
       .intro-note {
         padding: 23px 20px;
-        margin-bottom: 43px;
+        margin-bottom: 35px;
       }
 
       .intro-note p {
         font-size: 13px;
+      }
+
+      .doc-meta-bar {
+        grid-template-columns: 1fr;
+        padding: 18px 20px;
+        margin-bottom: 35px;
+      }
+
+      .contents-box {
+        padding: 22px 20px;
+        margin-bottom: 43px;
       }
 
       .terms-section {
@@ -871,9 +1025,17 @@
         font-size: 16px;
       }
 
+      .section-subtitle {
+        margin-left: 24px;
+      }
+
       .terms-section p,
       .terms-section li {
         font-size: 13px;
+      }
+
+      .final-declaration {
+        padding: 24px 20px;
       }
 
       .back-home-wrap {
@@ -1000,20 +1162,18 @@
   <section class="page-intro">
     <div class="hero-inner">
 
-      <div class="eyebrow">Official Organizational Framework</div>
+      <div class="eyebrow">Organisational Authority. Conditions of Use. Legal Responsibilities.</div>
 
       <h1>TERMS OF USE</h1>
 
       <p class="hero-description">
-        The terms governing the use of PHRINUSOMYIS™ official channels,
-        organizational materials, sports properties, publications
-        and authorized activities.
+        These Terms establish the conditions governing access to and use of official PHRINUSOMYIS™ channels, organisational materials, sporting properties, publications, digital services and activities expressly made subject to them.
       </p>
 
       <div class="gold-line"></div>
 
       <div class="hero-reference">
-        Official Organizational Terms
+        Official Organisational Terms · Document Reference TU/01 · Effective 7 December 2026
       </div>
 
     </div>
@@ -1023,791 +1183,1066 @@
 
   <main class="content-wrap">
 
+    <div class="doc-meta-bar">
+      <div class="doc-meta-item">
+        <span>Document Reference</span>
+        <strong>TU/01</strong>
+      </div>
+      <div class="doc-meta-item">
+        <span>Issuing Organisation</span>
+        <strong>PHRINUSOMYIS™</strong>
+      </div>
+      <div class="doc-meta-item">
+        <span>Document Status</span>
+        <strong>Official Organisational Terms</strong>
+      </div>
+      <div class="doc-meta-item">
+        <span>Effective Date</span>
+        <strong>7 December 2026</strong>
+      </div>
+    </div>
+
     <div class="intro-note">
       <div class="intro-note-label">Organizational Authority</div>
 
       <p>
-        PHRINUSOMYIS™ is an international sports organization that
-        develops, owns and administers sports competitions and
-        ZEAVIQ SPORTS™ worldwide. Its organizational identity,
-        intellectual property, official publications, competition
-        properties and authorized relationships are governed
-        by established standards of authority and accountability.
-        These Terms set out the conditions applicable to their use.
+        These Terms establish the conditions governing access to and use of official PHRINUSOMYIS™ channels, organisational materials, sporting properties, publications, digital services and activities expressly made subject to them.
+      </p>
+
+      <p>
+        They protect the integrity of the Organisation, define the responsibilities of users and distinguish general access from relationships requiring separate authorisation, registration, accreditation or agreement.
+      </p>
+
+      <p>
+        Access to an Official Channel does not confer a right to participate in a competition, attend an event, represent the Organisation, use protected intellectual property or enter into a commercial relationship with PHRINUSOMYIS™.
       </p>
     </div>
 
+    <!-- CONTENTS -->
+
+    <nav class="contents-box" aria-label="Contents">
+      <h2>Contents</h2>
+      <ul class="contents-list">
+        <li><a href="#sec-01">01. Acceptance of These Terms</a></li>
+        <li><a href="#sec-14">14. Submissions and Communications</a></li>
+        <li><a href="#sec-02">02. The Organisation</a></li>
+        <li><a href="#sec-15">15. Third-Party Services and Materials</a></li>
+        <li><a href="#sec-03">03. Definitions</a></li>
+        <li><a href="#sec-16">16. Security and Integrity</a></li>
+        <li><a href="#sec-04">04. Scope and Application</a></li>
+        <li><a href="#sec-17">17. Suspension, Restriction and Termination</a></li>
+        <li><a href="#sec-05">05. Accounts and Digital Services</a></li>
+        <li><a href="#sec-18">18. Availability, Accuracy and Disclaimers</a></li>
+        <li><a href="#sec-06">06. Competitions, Events and Participation</a></li>
+        <li><a href="#sec-19">19. Limitation of Liability</a></li>
+        <li><a href="#sec-07">07. Conduct and Responsible Use</a></li>
+        <li><a href="#sec-20">20. Responsibility for Breach</a></li>
+        <li><a href="#sec-08">08. Intellectual Property and Organisational Identity</a></li>
+        <li><a href="#sec-21">21. Privacy and Personal Information</a></li>
+        <li><a href="#sec-09">09. ZEAVIQ SPORTS™ and Competition Properties</a></li>
+        <li><a href="#sec-22">22. Changes to These Terms</a></li>
+        <li><a href="#sec-10">10. Media, Photography and Recordings</a></li>
+        <li><a href="#sec-23">23. Governing Law and Dispute Resolution</a></li>
+        <li><a href="#sec-11">11. News, Magazine and Official Publications</a></li>
+        <li><a href="#sec-24">24. General Provisions</a></li>
+        <li><a href="#sec-12">12. Commercial Activities, Partnerships and Licensing</a></li>
+        <li><a href="#sec-25">25. Official Contact</a></li>
+        <li><a href="#sec-13">13. Representation and Authority</a></li>
+      </ul>
+    </nav>
+
     <!-- 01 -->
 
-    <section class="terms-section">
+    <section id="sec-01" class="terms-section">
       <div class="section-heading">
         <span class="section-number">01</span>
         <h2>ACCEPTANCE OF THESE TERMS</h2>
       </div>
+      <div class="section-subtitle">Access. Notice. Agreement.</div>
 
       <p>
-        These Terms of Use govern access to and use of the official
-        digital properties, organizational information, publications,
-        communications and materials made available by PHRINUSOMYIS™.
+        These Terms govern access to and use of applicable Official Channels, Official Materials, Digital Services and activities expressly incorporating them.
       </p>
 
       <p>
-        By accessing or using an applicable official channel,
-        submitting information or participating in an activity
-        expressly governed by these Terms, the individual or entity
-        concerned agrees to comply with the applicable provisions.
+        By accessing or using an applicable Official Channel or Digital Service, a User acknowledges that such access and use are subject to these Terms to the extent recognised by applicable law.
       </p>
 
       <p>
-        Where a separate written agreement, competition regulation,
-        participation agreement, commercial contract or other
-        specific instrument governs a relationship or activity,
-        that instrument shall prevail within its defined subject matter.
-        These Terms do not replace or override such an agreement.
+        Certain services, transactions and activities may require affirmative acceptance through account registration, electronic confirmation, a signed document or another legally recognised method. Where affirmative acceptance is required, the relevant service, transaction or activity shall not proceed until the necessary acceptance has been provided.
+      </p>
+
+      <p>
+        A person who does not accept the provisions applicable to an Official Channel or Digital Service must not continue to use it, except where access is necessary to review legal information, exercise a legal right or complete an authorised process.
+      </p>
+
+      <p>
+        Use of publicly available information does not, by itself, establish a commercial, professional, sporting or contractual relationship with PHRINUSOMYIS™.
+      </p>
+
+      <p>
+        Where a separate agreement, competition regulation, participation condition, accreditation instrument, commercial contract or other specific document governs a relationship or activity, that instrument shall govern its defined subject matter.
+      </p>
+
+      <p>
+        These Terms apply alongside such an instrument except to the extent of a direct conflict. Where a direct conflict exists, the specific instrument shall govern the matter it expressly addresses.
       </p>
     </section>
 
     <!-- 02 -->
 
-    <section class="terms-section">
+    <section id="sec-02" class="terms-section">
       <div class="section-heading">
         <span class="section-number">02</span>
-        <h2>THE ORGANIZATION</h2>
+        <h2>THE ORGANISATION</h2>
       </div>
+      <div class="section-subtitle">Institutional Identity and Activities</div>
 
       <p>
-        PHRINUSOMYIS™ is an international sports organization
-        headquartered in New York, United States, operating
-        across 21 countries.
+        PHRINUSOMYIS™ is an international sports organisation that establishes, develops, owns and administers sports competitions, original sporting properties and ZEAVIQ SPORTS™.
       </p>
 
       <p>
-        The organization develops, owns and administers sports
-        competitions, original sports formats and ZEAVIQ SPORTS™
-        worldwide. Its activities encompass competition administration,
-        sports properties, official publications, events and
-        authorized commercial operations.
+        Its activities include competition administration, events, sporting properties, publications, media productions, Digital Services and authorised commercial operations.
       </p>
 
       <p>
-        References to PHRINUSOMYIS™ in these Terms include the
-        organization and, where applicable, its authorized
-        representatives, personnel, administrators and designated
-        operating entities acting within their respective authority.
+        References to PHRINUSOMYIS™ or the Organisation in these Terms include its authorised personnel, administrators, representatives and designated operating entities when acting within their respective authority.
+      </p>
+
+      <p>
+        No person or entity acquires authority to represent, commit or bind the Organisation merely through participation, association, provision of services, possession of a title or communication with PHRINUSOMYIS™.
       </p>
     </section>
 
     <!-- 03 -->
 
-    <section class="terms-section">
+    <section id="sec-03" class="terms-section">
       <div class="section-heading">
         <span class="section-number">03</span>
         <h2>DEFINITIONS</h2>
       </div>
+      <div class="section-subtitle">Interpretation of Defined Terms</div>
 
       <p>For the purposes of these Terms:</p>
 
       <ul>
-        <li><strong>Organization</strong> means PHRINUSOMYIS™.</li>
+        <li><strong>Authorised Representative</strong> means a person or entity expressly authorised to act for PHRINUSOMYIS™ within a defined scope of authority.</li>
 
-        <li><strong>Official Channels</strong> means digital properties,
-        online platforms and other communication channels operated
-        or formally authorized by the organization.</li>
+        <li><strong>Digital Service</strong> means a website, mobile application, account facility, registration system, electronic form or other digital service operated or formally authorised by PHRINUSOMYIS™.</li>
 
-        <li><strong>Official Materials</strong> means content,
-        documents, photographs, videos, publications, graphics,
-        marks and other materials issued or authorized by
-        the organization.</li>
+        <li><strong>Official Channel</strong> means a Digital Service, publication channel, social-media account, correspondence channel or other communication facility operated or formally authorised by the Organisation.</li>
 
-        <li><strong>ZEAVIQ SPORTS™</strong> means the sports identity,
-        formats and associated properties administered by
-        PHRINUSOMYIS™ under that name.</li>
+        <li><strong>Official Material</strong> means information, documents, photographs, recordings, publications, graphics, marks and other materials issued or expressly authorised by PHRINUSOMYIS™.</li>
 
-        <li><strong>Participant</strong> means an individual or team
-        admitted to or involved in an activity governed by applicable
-        participation terms or competition regulations.</li>
+        <li><strong>Organisational Property</strong> means a name, identity, mark, sporting property, competition, publication, production, original material or other intellectual property owned by or lawfully controlled by PHRINUSOMYIS™.</li>
 
-        <li><strong>Authorized Representative</strong> means a person
-        or entity expressly authorized to act on behalf of the
-        organization within a defined scope of authority.</li>
+        <li><strong>Participant</strong> means an individual, team or organisation admitted to or involved in an activity governed by applicable participation conditions, competition regulations or another authorising instrument.</li>
 
-        <li><strong>User</strong> means any individual or entity
-        accessing or using an applicable Official Channel.</li>
+        <li><strong>Submission</strong> means information, correspondence, proposals, documents, photographs, recordings, creative material or other content provided to PHRINUSOMYIS™.</li>
 
-        <li><strong>Organizational Properties</strong> means the
-        organization's names, identities, sports formats, competitions,
-        publications, original materials and associated intellectual
-        property interests.</li>
+        <li><strong>Terms</strong> means these Terms of Use, identified by document reference TU/01, as amended in accordance with their provisions.</li>
+
+        <li><strong>User</strong> means an individual or entity accessing or using an Official Channel, Digital Service or activity governed by these Terms.</li>
+
+        <li><strong>ZEAVIQ SPORTS™</strong> means the sporting identity and associated properties established or administered by PHRINUSOMYIS™ under that name.</li>
       </ul>
+
+      <p>
+        References to the singular include the plural where the context requires. References to a person may include an individual or legal entity where appropriate.
+      </p>
+
+      <p>
+        Headings are included for organisation and reference and do not alter the interpretation of these Terms.
+      </p>
     </section>
 
     <!-- 04 -->
 
-    <section class="terms-section">
+    <section id="sec-04" class="terms-section">
       <div class="section-heading">
         <span class="section-number">04</span>
         <h2>SCOPE AND APPLICATION</h2>
       </div>
+      <div class="section-subtitle">Applicable Channels, Materials and Activities</div>
 
       <p>
-        These Terms apply to the use of applicable Official Channels,
-        Official Materials and activities expressly incorporating
-        these provisions.
+        These Terms apply to Official Channels, Official Materials, Digital Services and activities expressly incorporating or referring to them.
       </p>
 
-      <p>They extend, where relevant, to interactions involving:</p>
+      <p>They may govern interactions involving:</p>
 
       <ul>
-        <li>Official organizational information and communications;</li>
-        <li>Sports competitions, events and ZEAVIQ SPORTS™;</li>
-        <li>News, Magazine and other official publications;</li>
-        <li>Media representatives, contributors and publishers;</li>
-        <li>Commercial partners, sponsors, suppliers and licensees;</li>
-        <li>Authorized representatives and operating entities;</li>
-        <li>Individuals submitting inquiries, proposals or materials.</li>
+        <li>official organisational information and communications;</li>
+        <li>Digital Services and account facilities;</li>
+        <li>sporting competitions, events and ZEAVIQ SPORTS™;</li>
+        <li>news, magazines and other official publications;</li>
+        <li>media representatives, contributors and publishers;</li>
+        <li>commercial partners, sponsors, suppliers and licensees;</li>
+        <li>Authorised Representatives and designated operating entities;</li>
+        <li>enquiries, proposals and Submissions; and</li>
+        <li>other activities expressly made subject to these Terms.</li>
       </ul>
 
       <p>
-        These Terms do not independently establish employment,
-        agency, partnership, sponsorship, licensing, competition-entry
-        or other contractual status. Such relationships require
-        the relevant authorization or separate agreement.
+        These Terms do not independently establish employment, agency, partnership, sponsorship, licensing, accreditation, competition entry, appointment or any other formal status.
+      </p>
+
+      <p>
+        Such relationships require the applicable authority, agreement, registration, credential or governing instrument.
+      </p>
+
+      <p>
+        Individual provisions apply only where relevant to the channel, material, service or activity concerned.
       </p>
     </section>
 
     <!-- 05 -->
 
-    <section class="terms-section">
+    <section id="sec-05" class="terms-section">
       <div class="section-heading">
         <span class="section-number">05</span>
-        <h2>COMPETITIONS, EVENTS AND PARTICIPATION</h2>
+        <h2>ACCOUNTS AND DIGITAL SERVICES</h2>
       </div>
+      <div class="section-subtitle">Registration. Credentials. Account Responsibility.</div>
 
       <p>
-        PHRINUSOMYIS™ develops, owns and administers sports
-        competitions and associated activities. Participation,
-        admission, accreditation and access are governed by the
-        applicable event requirements, competition regulations,
-        invitations, credentials and written agreements.
+        A Digital Service may require a User to create an account, provide information, establish authentication credentials or complete a registration process.
       </p>
 
       <p>
-        Access to an Official Channel, an expression of interest
-        or an informal communication does not confer a right
-        to participate, compete, officiate, represent the organization
-        or enter restricted areas.
+        Users must provide information that is accurate to the best of their knowledge and must not knowingly create an account using another person's identity or authority.
       </p>
 
       <p>
-        Participants and authorized persons must comply with
-        the applicable eligibility requirements, competition rules,
-        event instructions and conduct standards.
+        Account credentials must be kept secure. Users must not disclose, transfer or permit the unauthorised use of credentials issued for personal or restricted access.
       </p>
 
       <p>
-        The organization retains the authority to establish,
-        administer, amend, postpone, suspend or discontinue
-        its activities in accordance with applicable rules,
-        agreements and legal obligations.
+        A person acting for an organisation, team or other entity must possess the authority necessary to undertake the relevant action.
+      </p>
+
+      <p>Users should notify PHRINUSOMYIS™ through an appropriate Official Channel if they become aware of:</p>
+
+      <ul>
+        <li>unauthorised access to an account;</li>
+        <li>loss or compromise of account credentials;</li>
+        <li>impersonation or fraudulent account activity;</li>
+        <li>materially inaccurate account information; or</li>
+        <li>another security matter that may affect the account or Digital Service.</li>
+      </ul>
+
+      <p>
+        PHRINUSOMYIS™ may require reasonable verification before creating, restoring, modifying or granting access to an account.
+      </p>
+
+      <p>
+        Account creation does not confer a right to participate in a sporting activity, represent the Organisation, access restricted materials or obtain a service subject to separate conditions.
       </p>
     </section>
 
     <!-- 06 -->
 
-    <section class="terms-section">
+    <section id="sec-06" class="terms-section">
       <div class="section-heading">
         <span class="section-number">06</span>
-        <h2>CONDUCT AND RESPONSIBLE USE</h2>
+        <h2>COMPETITIONS, EVENTS AND PARTICIPATION</h2>
       </div>
+      <div class="section-subtitle">Admission. Accreditation. Sporting Administration.</div>
 
       <p>
-        Users must act lawfully and responsibly when accessing
-        Official Channels or participating in activities governed
-        by these Terms.
+        PHRINUSOMYIS™ establishes, develops and administers sporting competitions, events and associated activities.
+      </p>
+
+      <p>
+        Participation, admission, registration, eligibility, accreditation and access are governed by the rules, invitations, credentials, agreements and operational requirements applicable to the relevant activity.
+      </p>
+
+      <p>Access to an Official Channel, submission of an enquiry or expression of interest does not confer a right to:</p>
+
+      <ul>
+        <li>participate or compete;</li>
+        <li>enter an event or restricted area;</li>
+        <li>officiate or hold an appointment;</li>
+        <li>receive accreditation;</li>
+        <li>represent PHRINUSOMYIS™; or</li>
+        <li>exercise authority in connection with an organisational activity.</li>
+      </ul>
+
+      <p>
+        Participants and authorised persons must comply with applicable eligibility requirements, competition rules, event instructions, accreditation conditions, safety requirements and conduct standards.
+      </p>
+
+      <p>
+        PHRINUSOMYIS™ may establish, administer, amend, postpone, relocate, suspend or discontinue an activity in accordance with the instruments governing that activity, its operational responsibilities and applicable law.
+      </p>
+
+      <p>
+        Tickets, payments, refunds, travel, merchandise and other transactions are subject to the terms presented for the relevant transaction and to applicable legal requirements.
+      </p>
+
+      <p>
+        Nothing in this section overrides a right or remedy available under mandatory law or an applicable agreement.
+      </p>
+    </section>
+
+    <!-- 07 -->
+
+    <section id="sec-07" class="terms-section">
+      <div class="section-heading">
+        <span class="section-number">07</span>
+        <h2>CONDUCT AND RESPONSIBLE USE</h2>
+      </div>
+      <div class="section-subtitle">Lawful Access. Proper Conduct. Protection of Rights.</div>
+
+      <p>
+        Users must act lawfully and responsibly when accessing an Official Channel, using Official Material or participating in an activity governed by these Terms.
       </p>
 
       <p>Users must not:</p>
 
       <ul>
-        <li>Misrepresent their identity, authority, affiliation
-        or relationship with the organization;</li>
-
-        <li>Impersonate PHRINUSOMYIS™, its President,
-        representatives or authorized personnel;</li>
-
-        <li>Publish false statements presented as official
-        organizational announcements;</li>
-
-        <li>Interfere with the operation, security or integrity
-        of an Official Channel;</li>
-
-        <li>Attempt unauthorized access to restricted systems,
-        accounts, records or materials;</li>
-
-        <li>Upload malicious code or disrupt services
-        through automated or other unauthorized means;</li>
-
-        <li>Infringe intellectual property, privacy,
-        confidentiality or other legal rights;</li>
-
-        <li>Use organizational identities or materials
-        in a misleading or unauthorized manner;</li>
-
-        <li>Engage in unlawful, fraudulent, threatening
-        or abusive conduct.</li>
+        <li>misrepresent their identity, authority, appointment, affiliation or relationship with PHRINUSOMYIS™;</li>
+        <li>impersonate the Organisation, its President, officials, representatives or authorised personnel;</li>
+        <li>present an unauthorised statement as an official organisational announcement;</li>
+        <li>obtain or attempt to obtain unauthorised access to an account, system, record, facility or restricted material;</li>
+        <li>interfere with the security, availability, integrity or proper operation of an Official Channel;</li>
+        <li>introduce malicious code, harmful software or unauthorised automated activity;</li>
+        <li>extract, scrape, copy or systematically collect information through unauthorised technical means;</li>
+        <li>circumvent security controls, access restrictions, technological protections or usage limitations;</li>
+        <li>infringe intellectual property, privacy, confidentiality, publicity or other legal rights;</li>
+        <li>use Organisational Properties in a false, misleading or unauthorised manner;</li>
+        <li>submit unlawful, fraudulent, defamatory, threatening, abusive or infringing material;</li>
+        <li>use an Official Channel to facilitate unlawful conduct;</li>
+        <li>disrupt another person's proper access to an Official Channel or organisational activity; or</li>
+        <li>assist or encourage another person to engage in prohibited conduct.</li>
       </ul>
-    </section>
-
-    <!-- 07 -->
-
-    <section class="terms-section">
-      <div class="section-heading">
-        <span class="section-number">07</span>
-        <h2>INTELLECTUAL PROPERTY AND ORGANIZATIONAL IDENTITY</h2>
-      </div>
 
       <p>
-        PHRINUSOMYIS™ retains or controls, as applicable,
-        the rights and interests it holds in its organizational
-        identity, names, logos, visual identity, original materials,
-        publications, competition properties and other protected
-        intellectual property.
+        These restrictions do not prohibit activity expressly authorised by PHRINUSOMYIS™ or otherwise permitted by applicable law.
       </p>
 
       <p>
-        Such materials may be protected under copyright,
-        trademark, design, database, confidentiality,
-        unfair competition and other applicable laws.
-        The nature and extent of protection depend on
-        the relevant material and jurisdiction.
-      </p>
-
-      <p>
-        Nothing in these Terms transfers ownership or grants
-        a general licence to use the organization's intellectual
-        property. Any permitted use requires express authorization
-        or an applicable written licence or agreement.
-      </p>
-
-      <p>
-        The ™ symbol identifies a claimed mark and does not,
-        by itself, represent registration in every jurisdiction.
-      </p>
-
-      <p>
-        No person may reproduce, adapt, distribute, register,
-        commercially exploit or otherwise use organizational
-        marks and protected materials in a manner that implies
-        authorization or affiliation without the required permission.
+        The Organisation may establish additional requirements for particular services, events, accounts or restricted areas.
       </p>
     </section>
 
     <!-- 08 -->
 
-    <section class="terms-section">
+    <section id="sec-08" class="terms-section">
       <div class="section-heading">
         <span class="section-number">08</span>
-        <h2>ZEAVIQ SPORTS™ AND COMPETITION PROPERTIES</h2>
+        <h2>INTELLECTUAL PROPERTY AND ORGANISATIONAL IDENTITY</h2>
       </div>
+      <div class="section-subtitle">Ownership. Protection. Authorised Use.</div>
 
       <p>
-        ZEAVIQ SPORTS™ and the sports competition properties
-        administered by PHRINUSOMYIS™ form part of the
-        organization's sports identity and intellectual
-        property interests.
+        PHRINUSOMYIS™ reserves the rights it owns or lawfully controls in its organisational identity, names, marks, visual systems, publications, productions, competition properties, Digital Services, Official Materials and other protected intellectual property.
       </p>
 
       <p>
-        Public descriptions, photographs, announcements
-        and published information do not confer access to
-        confidential competition documentation, proprietary
-        methods, internal operating procedures, unpublished
-        formats, technical specifications or restricted materials.
+        Such rights may arise under copyright, trademark, design, database, confidentiality, unfair-competition and other applicable laws and agreements.
       </p>
 
       <p>
-        No individual or entity may claim ownership, official
-        status, authorization, representation or commercial
-        rights in relation to ZEAVIQ SPORTS™ or any organizational
-        competition property without express authorization.
+        The scope of protection depends on the relevant property, rights held, registrations, contractual arrangements and applicable jurisdiction.
+      </p>
+
+      <p>Except where expressly stated or otherwise permitted by law, access to an Official Channel or Official Material does not:</p>
+
+      <ul>
+        <li>transfer ownership;</li>
+        <li>grant a general licence;</li>
+        <li>authorise registration;</li>
+        <li>permit reproduction or adaptation;</li>
+        <li>authorise distribution, broadcasting or republication;</li>
+        <li>permit commercial exploitation; or</li>
+        <li>establish affiliation, sponsorship, endorsement or official status.</li>
+      </ul>
+
+      <p>
+        Any permitted use must remain within the purpose, duration, territory, medium and conditions of the applicable authorisation or licence.
+      </p>
+
+      <p>
+        The ™ symbol identifies a claimed mark and does not, by itself, represent registration in every jurisdiction.
+      </p>
+
+      <p>
+        Further provisions concerning the ownership, protection and authorised use of intellectual property are established in the PHRINUSOMYIS™ Copyright &amp; Intellectual Property Notice, document reference IP/01.
       </p>
     </section>
 
     <!-- 09 -->
 
-    <section class="terms-section">
+    <section id="sec-09" class="terms-section">
       <div class="section-heading">
         <span class="section-number">09</span>
-        <h2>MEDIA, PHOTOGRAPHY AND RECORDINGS</h2>
+        <h2>ZEAVIQ SPORTS™ AND COMPETITION PROPERTIES</h2>
       </div>
+      <div class="section-subtitle">Sporting Identity. Restricted Materials. No Implied Rights.</div>
 
       <p>
-        Official photographs, videos, broadcasts, recordings,
-        graphics, articles and other media materials may be
-        protected by intellectual property rights and subject
-        to access, accreditation, confidentiality or licensing conditions.
+        ZEAVIQ SPORTS™ and the competition properties administered by PHRINUSOMYIS™ form part of the Organisation's sporting and commercial portfolio.
       </p>
 
       <p>
-        Media access, event recording, photography, filming,
-        broadcasting, publication and commercial distribution
-        are governed by the permissions and requirements
-        applicable to the relevant event or material.
+        Their associated properties may include names, marks, competition identities, rules, official materials, graphics, audiovisual works, publications and other protected elements.
       </p>
 
       <p>
-        Access to publicly available content does not grant
-        permission to reproduce, modify, distribute, broadcast
-        or commercially exploit that content beyond what
-        applicable law permits.
+        Public descriptions, photographs, announcements and published information do not confer access to confidential competition documentation, proprietary methods, internal operational procedures, unpublished formats, technical specifications or restricted materials.
       </p>
 
       <p>
-        Where event participation or accreditation involves
-        photography, filming or recording, the relevant
-        notices, consent arrangements and event-specific
-        terms shall apply.
+        No person or entity may claim ownership, official status, appointment, authority, representation or commercial rights in relation to ZEAVIQ SPORTS™ or another Organisational Property without the necessary legal right or express authorisation.
+      </p>
+
+      <p>
+        Participation in a competition or association with a sporting activity does not confer a general licence to use its protected identity or materials.
       </p>
     </section>
 
     <!-- 10 -->
 
-    <section class="terms-section">
+    <section id="sec-10" class="terms-section">
       <div class="section-heading">
         <span class="section-number">10</span>
-        <h2>NEWS, MAGAZINE AND OFFICIAL PUBLICATIONS</h2>
+        <h2>MEDIA, PHOTOGRAPHY AND RECORDINGS</h2>
       </div>
+      <div class="section-subtitle">Access. Permissions. Publication Rights.</div>
 
       <p>
-        PHRINUSOMYIS™ issues official announcements,
-        news materials, editorial content, photographs,
-        features and other publications through its designated
-        publication channels, including News and Magazine.
+        Official photographs, broadcasts, recordings, graphics, articles, films and other media materials may be protected by intellectual property and other legal rights.
       </p>
 
       <p>
-        Publication, submission or distribution through
-        these channels does not automatically confer editorial
-        approval, endorsement, partnership status or authority
-        to speak on behalf of the organization.
+        Photography, filming, recording, broadcasting, publication and commercial distribution in connection with an event or organisational activity are subject to applicable permissions, accreditation conditions, venue rules and licensing requirements.
       </p>
 
       <p>
-        Contributors and submitting parties are responsible
-        for the accuracy and lawful use of materials they provide,
-        including obtaining the necessary rights, permissions
-        and consents.
+        Access to publicly available content does not grant permission to reproduce, alter, distribute, broadcast, republish or commercially exploit that content beyond the rights expressly granted or otherwise available under applicable law.
       </p>
 
       <p>
-        The organization retains editorial authority over
-        its publications and may review, edit, decline, remove
-        or discontinue materials, subject to applicable law
-        and relevant written agreements.
+        Media accreditation is subject to its stated conditions. It does not confer unrestricted access, ownership of organisational material or a general right of commercial exploitation.
+      </p>
+
+      <p>
+        Where participation, attendance or accreditation involves photography, filming or recording, the applicable notices, permissions, participation conditions and privacy arrangements shall govern.
+      </p>
+
+      <p>
+        Rights belonging to independent photographers, broadcasters, performers, contributors and other parties remain subject to their respective ownership and agreements.
       </p>
     </section>
 
     <!-- 11 -->
 
-    <section class="terms-section">
+    <section id="sec-11" class="terms-section">
       <div class="section-heading">
         <span class="section-number">11</span>
-        <h2>COMMERCIAL ACTIVITIES, PARTNERSHIPS AND LICENSING</h2>
+        <h2>NEWS, MAGAZINE AND OFFICIAL PUBLICATIONS</h2>
       </div>
+      <div class="section-subtitle">Editorial Authority. Contributions. Official Status.</div>
 
       <p>
-        Commercial relationships involving PHRINUSOMYIS™,
-        including sponsorships, partnerships, supply arrangements,
-        licensing, distribution, representation and other
-        commercial engagements, require appropriate authorization
-        and are governed by their applicable contractual terms.
+        PHRINUSOMYIS™ issues announcements, news, magazine content, reports, photographs, features and other editorial materials through its authorised publication channels.
       </p>
 
       <p>
-        No individual or entity may represent that a commercial
-        relationship, sponsorship, endorsement, appointment,
-        licence or partnership exists unless formally authorized
-        by the organization.
+        Publication, Submission or distribution through an Official Channel does not independently confer endorsement, partnership, appointment or authority to speak for PHRINUSOMYIS™.
+      </p>
+
+      <p>Contributors and submitting parties are responsible for ensuring that materials they provide:</p>
+
+      <ul>
+        <li>are accurate to the extent represented as factual;</li>
+        <li>are lawfully supplied;</li>
+        <li>do not knowingly infringe another person's rights;</li>
+        <li>are accompanied by the necessary rights, permissions and consents; and</li>
+        <li>comply with applicable submission conditions.</li>
+      </ul>
+
+      <p>
+        The Organisation retains editorial authority over its publications and may review, edit, decline, schedule, withdraw, correct or discontinue material, subject to applicable law and governing agreements.
       </p>
 
       <p>
-        The use of organizational names, marks, competition
-        identities or official materials for commercial purposes
-        requires the appropriate written authorization.
+        Submission or editorial assessment does not create an obligation to publish, provide reasons for a decision or establish a further relationship unless expressly agreed.
       </p>
 
       <p>
-        Inquiries, proposals and preliminary communications
-        do not create a binding commercial relationship
-        unless the relevant parties expressly establish
-        one in accordance with applicable law.
+        Requests concerning corrections, withdrawal or published material shall be considered in accordance with applicable editorial standards, legal obligations and the rights of affected parties.
       </p>
     </section>
 
     <!-- 12 -->
 
-    <section class="terms-section">
+    <section id="sec-12" class="terms-section">
       <div class="section-heading">
         <span class="section-number">12</span>
-        <h2>REPRESENTATION AND AUTHORITY</h2>
+        <h2>COMMERCIAL ACTIVITIES, PARTNERSHIPS AND LICENSING</h2>
       </div>
+      <div class="section-subtitle">Formal Authority. Defined Relationships. No Implied Appointment.</div>
 
       <p>
-        Only persons expressly authorized by PHRINUSOMYIS™
-        may act, communicate or make commitments on behalf
-        of the organization within the scope of their authority.
+        Sponsorship, partnership, supply, licensing, distribution, representation and other commercial relationships involving PHRINUSOMYIS™ require appropriate organisational authority.
       </p>
 
       <p>
-        Titles, email signatures, social media descriptions,
-        business cards or claims of association do not
-        independently establish authority to represent
-        or bind the organization.
+        Such relationships are governed by their applicable agreements and confer no rights beyond those expressly established.
       </p>
 
       <p>
-        Third parties should verify material claims of
-        organizational representation through official
-        communication channels before relying on them.
+        No individual or entity may represent that a commercial relationship, sponsorship, endorsement, appointment, licence, distributorship, partnership or official association exists unless properly authorised.
+      </p>
+
+      <p>
+        Use of an Organisational Property for marketing, merchandise, promotion, advertising, representation or another commercial purpose requires the necessary written permission.
+      </p>
+
+      <p>
+        An enquiry, proposal, meeting, negotiation, expression of interest or preliminary communication does not create a binding commercial relationship.
+      </p>
+
+      <p>
+        A binding relationship arises only through an agreement or other legally recognised act completed by persons possessing the necessary authority.
+      </p>
+
+      <p>
+        Prices, delivery, returns, refunds, subscriptions and cancellation conditions for particular transactions are governed by the terms presented for those transactions and by applicable law.
+      </p>
+
+      <p>
+        Where an automatic-renewal or continuous-service arrangement is offered, the relevant terms, consent process, renewal information and cancellation method shall be presented and administered as required by applicable law.
       </p>
     </section>
 
     <!-- 13 -->
 
-    <section class="terms-section">
+    <section id="sec-13" class="terms-section">
       <div class="section-heading">
         <span class="section-number">13</span>
-        <h2>SUBMISSIONS AND COMMUNICATIONS</h2>
+        <h2>REPRESENTATION AND AUTHORITY</h2>
       </div>
+      <div class="section-subtitle">Official Capacity. Verification. Limits of Authority.</div>
 
       <p>
-        Information, proposals, inquiries, documents,
-        photographs and other materials submitted to
-        PHRINUSOMYIS™ must be lawful and must not
-        infringe another person's rights.
+        Only persons expressly authorised by PHRINUSOMYIS™ may act, communicate or make commitments on behalf of the Organisation.
       </p>
 
       <p>
-        Unless a separate written agreement provides otherwise,
-        submitting material does not transfer its ownership
-        to the organization or create an obligation to use,
-        publish, review, accept or respond to it.
+        Authority is limited to the responsibilities, purpose, duration and conditions under which it is granted.
       </p>
 
       <p>
-        Confidential information should not be submitted
-        through a general contact channel unless that channel
-        has been expressly designated for confidential submissions
-        or appropriate confidentiality arrangements have been agreed.
+        A title, email address, email signature, social-media description, uniform, credential, business card, informal communication or claim of association does not independently establish authority to represent or bind PHRINUSOMYIS™.
       </p>
 
       <p>
-        The organization may retain and process communications
-        as necessary to respond, maintain records, protect
-        its interests and comply with applicable legal obligations,
-        subject to its Privacy Policy and applicable law.
+        No person may make a financial, contractual, licensing, employment, appointment or other material commitment for the Organisation outside the scope of their actual authority.
+      </p>
+
+      <p>
+        Third parties should verify material claims of representation through an appropriate Official Channel before relying upon them.
+      </p>
+
+      <p>
+        PHRINUSOMYIS™ is not bound by an unauthorised representation merely because it refers to the Organisation or is made by a person who has some separate association with it.
+      </p>
+
+      <p>
+        Nothing in this section excludes a right or liability arising under applicable law.
       </p>
     </section>
 
     <!-- 14 -->
 
-    <section class="terms-section">
+    <section id="sec-14" class="terms-section">
       <div class="section-heading">
         <span class="section-number">14</span>
-        <h2>THIRD-PARTY SERVICES AND MATERIALS</h2>
+        <h2>SUBMISSIONS AND COMMUNICATIONS</h2>
       </div>
+      <div class="section-subtitle">Ownership. Review. Permitted Use. Confidentiality.</div>
 
       <p>
-        Official Channels and organizational communications
-        may refer to or provide access to third-party services,
-        products, platforms or materials.
+        Submissions must be lawful and must not knowingly infringe intellectual property, privacy, confidentiality, publicity or other rights.
       </p>
 
       <p>
-        Such references do not necessarily constitute
-        endorsement, ownership or control by PHRINUSOMYIS™.
+        Unless a separate written agreement or applicable submission condition provides otherwise, ownership of a Submission does not transfer to PHRINUSOMYIS™ merely because it is sent to or received by the Organisation.
+      </p>
+
+      <p>By making a Submission, the submitting party authorises PHRINUSOMYIS™ to receive, store, reproduce internally and review it to the extent reasonably necessary to:</p>
+
+      <ul>
+        <li>consider its stated purpose;</li>
+        <li>respond to the submitting party;</li>
+        <li>administer the relevant communication;</li>
+        <li>maintain appropriate organisational records;</li>
+        <li>assess rights, permissions and suitability; and</li>
+        <li>comply with applicable legal obligations.</li>
+      </ul>
+
+      <p>
+        This limited administrative permission does not, by itself, authorise public publication, commercial exploitation or use beyond the purpose for which the Submission was provided.
+      </p>
+
+      <p>Any right to publish, distribute, adapt, broadcast, promote or commercially exploit a Submission must arise through:</p>
+
+      <ul>
+        <li>express submission conditions accepted by the submitting party;</li>
+        <li>a separate licence or agreement;</li>
+        <li>another valid authorisation; or</li>
+        <li>a right otherwise available under applicable law.</li>
+      </ul>
+
+      <p>
+        Making a Submission does not create an obligation to review, accept, use, publish, return, preserve or respond to the material.
       </p>
 
       <p>
-        Third-party services are governed by their own
-        terms, privacy policies and applicable conditions.
-        The organization is not responsible for third-party
-        content or services to the extent permitted by law.
+        A person submitting material on behalf of another party must possess the authority necessary to do so.
+      </p>
+
+      <p>
+        Confidential, privileged, proprietary or commercially sensitive information should not be submitted through a general contact channel unless that channel is designated for such material or appropriate confidentiality arrangements have been established.
+      </p>
+
+      <p>
+        Submissions and communications may be processed and retained in accordance with the PHRINUSOMYIS™ Privacy Policy, records-management requirements and applicable law.
       </p>
     </section>
 
     <!-- 15 -->
 
-    <section class="terms-section">
+    <section id="sec-15" class="terms-section">
       <div class="section-heading">
         <span class="section-number">15</span>
-        <h2>SECURITY AND INTEGRITY</h2>
+        <h2>THIRD-PARTY SERVICES AND MATERIALS</h2>
       </div>
+      <div class="section-subtitle">Independent Services. External Conditions. Responsibility.</div>
 
       <p>
-        Users must not compromise or attempt to compromise
-        the security, availability or integrity of Official
-        Channels, organizational accounts, communications
-        or restricted information.
+        Official Channels may contain references or links to platforms, websites, products, services or materials operated or supplied by independent parties.
       </p>
 
       <p>
-        Suspected unauthorized access, impersonation,
-        fraudulent communications or misuse of organizational
-        identity may be reported through the official
-        contact channels.
+        A reference or link does not, by itself, constitute ownership, control, sponsorship, endorsement or approval by PHRINUSOMYIS™.
       </p>
 
       <p>
-        PHRINUSOMYIS™ may investigate suspected misuse
-        and take proportionate measures to protect its systems,
-        materials, activities and organizational interests.
+        Independent services operate under their own terms, policies and practices. Users should review those conditions before using an external service or supplying information to it.
+      </p>
+
+      <p>
+        PHRINUSOMYIS™ does not control the independent operation, availability, security, content or information-handling practices of third-party services, except to the extent that responsibility arises under applicable law or a binding agreement.
+      </p>
+
+      <p>
+        An independent party's involvement in an organisational activity does not make all of its services Official Channels.
+      </p>
+
+      <p>
+        The Organisation may amend or remove references to external services without assuming responsibility for those services.
       </p>
     </section>
 
     <!-- 16 -->
 
-    <section class="terms-section">
+    <section id="sec-16" class="terms-section">
       <div class="section-heading">
         <span class="section-number">16</span>
-        <h2>SUSPENSION, RESTRICTION AND TERMINATION</h2>
+        <h2>SECURITY AND INTEGRITY</h2>
       </div>
+      <div class="section-subtitle">Protection of Channels, Accounts and Information</div>
 
       <p>
-        PHRINUSOMYIS™ may restrict or suspend access
-        to an Official Channel or discontinue a permission
-        granted under these Terms where reasonably necessary
-        to protect the organization, its users, intellectual
-        property, activities or legal interests.
+        Users must not compromise or attempt to compromise the security, integrity or availability of an Official Channel, organisational account, communication system or restricted information.
+      </p>
+
+      <p>Prohibited activity includes:</p>
+
+      <ul>
+        <li>bypassing authentication or access controls;</li>
+        <li>testing systems for vulnerabilities without authorisation;</li>
+        <li>intercepting communications without lawful authority;</li>
+        <li>obtaining credentials through deception or unauthorised means;</li>
+        <li>using compromised credentials;</li>
+        <li>introducing malware or harmful code;</li>
+        <li>interfering with service availability;</li>
+        <li>disguising the source of malicious or unauthorised activity; and</li>
+        <li>extracting restricted information through unauthorised technical methods.</li>
+      </ul>
+
+      <p>
+        Suspected impersonation, fraudulent communications, compromised credentials, unauthorised access or misuse of Organisational Properties may be reported through an appropriate Official Channel.
       </p>
 
       <p>
-        Such measures may be taken in response to suspected
-        unlawful conduct, material breach of these Terms,
-        unauthorized use, security risks or other legitimate
-        grounds, subject to applicable law and relevant agreements.
+        PHRINUSOMYIS™ may investigate suspected misuse and take proportionate action to protect its systems, Users, materials, activities and lawful interests.
       </p>
 
       <p>
-        Suspension or restriction under these Terms does
-        not automatically determine rights or obligations
-        arising under a separate contract, employment
-        arrangement, competition regulation or other agreement.
+        These Terms do not authorise Users to conduct security testing, monitoring or investigations on behalf of the Organisation.
       </p>
     </section>
 
     <!-- 17 -->
 
-    <section class="terms-section">
+    <section id="sec-17" class="terms-section">
       <div class="section-heading">
         <span class="section-number">17</span>
-        <h2>DISCLAIMERS AND LIMITATION OF LIABILITY</h2>
+        <h2>SUSPENSION, RESTRICTION AND TERMINATION</h2>
       </div>
+      <div class="section-subtitle">Protective Measures. Continuing Obligations.</div>
+
+      <p>PHRINUSOMYIS™ may restrict, suspend or terminate access to an Official Channel, account, permission or service where reasonably necessary to:</p>
+
+      <ul>
+        <li>address a material or repeated breach of these Terms;</li>
+        <li>protect an account, User or organisational system;</li>
+        <li>investigate suspected unlawful or fraudulent activity;</li>
+        <li>prevent unauthorised access or use;</li>
+        <li>comply with a legal or regulatory requirement;</li>
+        <li>manage a material operational or security risk;</li>
+        <li>protect intellectual property or confidential information; or</li>
+        <li>close or discontinue a service.</li>
+      </ul>
 
       <p>
-        Official information and materials are provided
-        for their stated informational or operational purposes.
-        The organization takes reasonable care in preparing
-        official communications but does not guarantee
-        that every item of information will always be complete,
-        current or free from error.
+        The nature and duration of any measure shall be determined according to the circumstances, applicable law and any governing agreement.
       </p>
 
       <p>
-        To the fullest extent permitted by applicable law,
-        PHRINUSOMYIS™ excludes implied warranties and
-        conditions that may lawfully be excluded in relation
-        to access to and use of applicable Official Channels
-        and materials.
+        Where notice or an opportunity to respond is required by law or agreement, that requirement shall be observed.
       </p>
 
       <p>
-        Nothing in these Terms excludes or limits liability
-        that cannot lawfully be excluded or limited, including
-        liability for fraud, fraudulent misrepresentation
-        or other liability where exclusion is prohibited by law.
+        A restriction imposed under these Terms does not automatically determine rights arising under a separate employment agreement, commercial contract, competition regulation or other instrument.
       </p>
 
       <p>
-        Subject to mandatory legal protections, the organization
-        shall not be liable for indirect or consequential
-        losses arising from the use of an Official Channel
-        or material where such exclusion is permitted
-        by applicable law.
+        Termination of access does not extinguish provisions that, by their nature, continue to apply, including provisions concerning intellectual property, Submissions, confidentiality, responsibility, liability, dispute resolution and accrued rights.
       </p>
     </section>
 
     <!-- 18 -->
 
-    <section class="terms-section">
+    <section id="sec-18" class="terms-section">
       <div class="section-heading">
         <span class="section-number">18</span>
-        <h2>INDEMNITY</h2>
+        <h2>AVAILABILITY, ACCURACY AND DISCLAIMERS</h2>
       </div>
+      <div class="section-subtitle">Service Conditions. Informational Materials. Mandatory Rights.</div>
 
       <p>
-        To the extent permitted by applicable law,
-        a user or other party responsible for a breach
-        of these Terms may be responsible for losses,
-        claims, liabilities and reasonable costs directly
-        arising from that breach, unlawful conduct or
-        infringement of another person's rights.
+        PHRINUSOMYIS™ takes reasonable care in preparing official information and administering Official Channels. Availability, accuracy and completeness may nevertheless be affected by operational changes, technical conditions, third-party information and circumstances beyond the Organisation's reasonable control.
       </p>
 
       <p>
-        This provision applies only to the extent that
-        such responsibility is legally enforceable and
-        does not create an indemnity where applicable
-        law prohibits it.
+        Official information is provided for its stated informational or operational purpose. Users should consult the governing agreement, regulation, credential, confirmation or event-specific communication before relying on general information for a formal decision.
+      </p>
+
+      <p>
+        The Organisation does not warrant that every Official Channel will operate continuously, remain free from interruption or be compatible with every device, system or location.
+      </p>
+
+      <p>
+        PHRINUSOMYIS™ may maintain, modify, suspend, replace or discontinue an Official Channel or function in accordance with its operational requirements and applicable obligations.
+      </p>
+
+      <p>
+        To the fullest extent permitted by applicable law, warranties, representations and conditions not expressly stated in these Terms are excluded.
+      </p>
+
+      <p>
+        Nothing in this section excludes a warranty, condition, remedy or protection that cannot lawfully be excluded or limits an express obligation established under a separate agreement.
       </p>
     </section>
 
     <!-- 19 -->
 
-    <section class="terms-section">
+    <section id="sec-19" class="terms-section">
       <div class="section-heading">
         <span class="section-number">19</span>
-        <h2>PRIVACY AND PERSONAL INFORMATION</h2>
+        <h2>LIMITATION OF LIABILITY</h2>
       </div>
+      <div class="section-subtitle">Lawful Allocation of Responsibility.</div>
 
       <p>
-        Personal information collected through applicable
-        Official Channels or organizational communications
-        is handled in accordance with the organization's
-        Privacy Policy and applicable data protection laws.
+        Nothing in these Terms excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
       </p>
 
       <p>
-        These Terms should be read together with the
-        relevant Privacy Policy and any specific privacy
-        notice provided in connection with an event,
-        competition, application or other activity.
+        In particular, nothing in these Terms excludes liability for fraud, fraudulent misrepresentation, wilful misconduct or another matter for which liability cannot lawfully be excluded or restricted.
       </p>
 
       <p>
-        Further information concerning the handling
-        of personal information is available through
-        the <a class="inline-link" href="/policy">official Privacy Policy</a>.
+        Subject to those protections and to the fullest extent permitted by applicable law, PHRINUSOMYIS™ shall not be liable for indirect, incidental, special or consequential loss arising from access to or use of an Official Channel or Official Material.
+      </p>
+
+      <p>To the extent permitted by applicable law, the Organisation shall not be responsible for loss resulting from:</p>
+
+      <ul>
+        <li>an independent third-party service outside its control;</li>
+        <li>a User's unlawful, unauthorised or improper conduct;</li>
+        <li>inaccurate information provided by a User or third party;</li>
+        <li>a User's failure to protect account credentials;</li>
+        <li>interruption caused by maintenance, security measures or circumstances beyond reasonable control; or</li>
+        <li>reliance on general information where a specific governing document or confirmation was required.</li>
+      </ul>
+
+      <p>
+        These limitations apply only to the extent permitted by the law governing the relevant claim.
+      </p>
+
+      <p>
+        Nothing in this section limits responsibility expressly accepted by PHRINUSOMYIS™ under a separate agreement.
       </p>
     </section>
 
     <!-- 20 -->
 
-    <section class="terms-section">
+    <section id="sec-20" class="terms-section">
       <div class="section-heading">
         <span class="section-number">20</span>
-        <h2>CHANGES TO THESE TERMS</h2>
+        <h2>RESPONSIBILITY FOR BREACH</h2>
       </div>
+      <div class="section-subtitle">Losses Arising from Unlawful or Unauthorised Conduct.</div>
 
       <p>
-        PHRINUSOMYIS™ may revise these Terms to reflect
-        changes in its activities, organizational requirements,
-        applicable law, operational practices or the services
-        and materials made available through its Official Channels.
+        A User or other party remains responsible for their own breach of these Terms, unlawful conduct and infringement of another person's rights.
       </p>
 
       <p>
-        Revised Terms will be published through the relevant
-        official channel with an updated revision or effective date.
+        To the extent permitted by applicable law, a party legally responsible for such conduct may be required to compensate PHRINUSOMYIS™ or another affected party for losses, liabilities, claims and reasonable costs directly resulting from that conduct.
+      </p>
+
+      <p>Responsibility under this section applies only to the extent that:</p>
+
+      <ul>
+        <li>the loss is legally attributable to the relevant conduct;</li>
+        <li>the loss is recoverable under applicable law;</li>
+        <li>the person concerned is legally responsible; and</li>
+        <li>no mandatory protection prevents or limits recovery.</li>
+      </ul>
+
+      <p>
+        This section does not create a broader indemnity where such an indemnity has not been expressly agreed or is prohibited by applicable law.
       </p>
 
       <p>
-        Continued use after an updated version takes effect
-        constitutes acceptance where such acceptance is
-        legally recognized and required.
-      </p>
-
-      <p>
-        Where applicable law or a separate agreement
-        requires additional notice or express acceptance,
-        those requirements shall apply.
+        PHRINUSOMYIS™ retains the rights and remedies available under applicable law and governing agreements.
       </p>
     </section>
 
     <!-- 21 -->
 
-    <section class="terms-section">
+    <section id="sec-21" class="terms-section">
       <div class="section-heading">
         <span class="section-number">21</span>
-        <h2>GOVERNING LAW AND DISPUTE RESOLUTION</h2>
+        <h2>PRIVACY AND PERSONAL INFORMATION</h2>
       </div>
+      <div class="section-subtitle">Information Handling. Applicable Notices.</div>
 
       <p>
-        These Terms are subject to the laws applicable
-        to the relevant relationship, transaction or activity,
-        including any governing-law provision contained
-        in a separate written agreement.
+        Personal information collected through an Official Channel or organisational activity shall be handled in accordance with the PHRINUSOMYIS™ Privacy Policy, applicable activity-specific notices and governing data-protection law.
       </p>
 
       <p>
-        Where no separate governing-law provision applies,
-        the determination of applicable law and competent
-        jurisdiction shall be made in accordance with
-        the relevant conflict-of-law rules and mandatory
-        legal requirements.
+        The PHRINUSOMYIS™ Privacy Policy, document reference PP/01, explains the principles governing how personal information is collected, used, protected, retained and disclosed.
       </p>
 
       <p>
-        Nothing in this section removes any non-waivable
-        rights or protections available under applicable law.
+        Specific privacy notices may also apply to competitions, events, registrations, applications, accounts and other activities.
+      </p>
+
+      <p>
+        Use of an Official Channel does not reduce or remove privacy rights available under applicable law.
+      </p>
+
+      <p>
+        Where these Terms and a privacy notice address different matters, each shall operate within its proper scope. Mandatory privacy and data-protection law shall prevail to the extent required.
       </p>
     </section>
 
     <!-- 22 -->
 
-    <section class="terms-section">
+    <section id="sec-22" class="terms-section">
       <div class="section-heading">
         <span class="section-number">22</span>
-        <h2>GENERAL PROVISIONS</h2>
+        <h2>CHANGES TO THESE TERMS</h2>
       </div>
+      <div class="section-subtitle">Review. Publication. Acceptance of Changes.</div>
 
       <p>
-        If any provision of these Terms is held to be
-        invalid, unlawful or unenforceable, the remaining
-        provisions shall continue to apply to the fullest
-        extent permitted by law.
+        PHRINUSOMYIS™ may review, revise or replace these Terms to reflect changes in its activities, Digital Services, operational requirements or applicable law.
       </p>
 
       <p>
-        A failure or delay by PHRINUSOMYIS™ to enforce
-        a provision does not constitute a waiver of its rights.
+        A revised version shall identify its effective date and shall be published through the relevant Official Channel.
       </p>
 
       <p>
-        These Terms do not create an employment relationship,
-        partnership, joint venture, agency, fiduciary
-        relationship or other association between the
-        organization and a user unless such a relationship
-        is separately and expressly established.
+        Changes shall apply prospectively unless applicable law or a governing agreement permits or requires otherwise.
       </p>
 
       <p>
-        Where a separate agreement conflicts with these
-        Terms on a matter specifically addressed by that
-        agreement, the relevant agreement shall govern
-        that matter to the extent of the conflict.
+        Continued use after revised Terms take effect may constitute acceptance where that method is recognised by applicable law and is appropriate to the change concerned.
+      </p>
+
+      <p>
+        Where a material change, transaction, account or service requires additional notice or affirmative acceptance, the required process shall be followed.
+      </p>
+
+      <p>
+        A revision to these Terms does not automatically amend a separate contract unless that contract permits amendment in this manner or the parties otherwise agree.
+      </p>
+
+      <p>
+        The version in force at the relevant time shall govern the matter to which it applies.
       </p>
     </section>
 
     <!-- 23 -->
 
-    <section class="terms-section">
+    <section id="sec-23" class="terms-section">
       <div class="section-heading">
         <span class="section-number">23</span>
-        <h2>OFFICIAL CONTACT</h2>
+        <h2>GOVERNING LAW AND DISPUTE RESOLUTION</h2>
       </div>
+      <div class="section-subtitle">Applicable Law. Mandatory Protections. Specific Agreements.</div>
 
       <p>
-        Questions, formal notices or communications
-        concer these Terms may be directed to
-        PHRINUSOMYIS™ through its designated official
-        communication channels.
+        A relationship, transaction or activity governed by a separate written agreement or specific conditions shall be subject to the governing-law and dispute-resolution provisions of that instrument.
       </p>
 
       <p>
-        For organizational inquiries and formal correspondence,
-        consult the
-        <a class="inline-link" href="/contact">official Contact page</a>.
+        Where no separate provision applies, the governing law and competent forum shall be determined in accordance with applicable conflict-of-law rules, jurisdictional requirements and mandatory legal protections.
+      </p>
+
+      <p>
+        Where appropriate, the parties may seek to resolve a dispute through good-faith correspondence or another mutually accepted process before commencing formal proceedings.
+      </p>
+
+      <p>Nothing in these Terms:</p>
+
+      <ul>
+        <li>requires informal resolution where immediate legal relief is reasonably necessary;</li>
+        <li>prevents a person from contacting a competent court, regulator or public authority;</li>
+        <li>removes a non-waivable right or legal protection;</li>
+        <li>imposes arbitration unless arbitration has been separately and validly agreed; or</li>
+        <li>prevents PHRINUSOMYIS™ from seeking protective, interim or injunctive relief where legally available.</li>
+      </ul>
+
+      <p>
+        Consumer, employment, competition, privacy and other mandatory legal protections apply to the extent required by the relevant jurisdiction.
+      </p>
+    </section>
+
+    <!-- 24 -->
+
+    <section id="sec-24" class="terms-section">
+      <div class="section-heading">
+        <span class="section-number">24</span>
+        <h2>GENERAL PROVISIONS</h2>
+      </div>
+      <div class="section-subtitle">Interpretation. Severability. No Waiver.</div>
+
+      <p>
+        If a provision of these Terms is held to be invalid, unlawful or unenforceable, it shall be interpreted or limited to the extent necessary to address the defect where legally permitted.
+      </p>
+
+      <p>
+        The remaining provisions shall continue in effect to the fullest extent permitted by applicable law.
+      </p>
+
+      <p>
+        A failure or delay by PHRINUSOMYIS™ to exercise a right or remedy does not constitute a waiver of that right or remedy.
+      </p>
+
+      <p>
+        A waiver is effective only where validly given and only for the matter and circumstances to which it relates.
+      </p>
+
+      <p>
+        These Terms do not create an employment relationship, partnership, joint venture, agency, fiduciary relationship, sponsorship, licence, appointment or other association unless that relationship is separately and expressly established.
+      </p>
+
+      <p>
+        No person other than the User, PHRINUSOMYIS™ and a party expressly entitled under applicable law or a governing agreement may enforce these Terms solely by reason of an indirect interest in them.
+      </p>
+
+      <p>
+        Where a separate agreement conflicts with these Terms on a matter specifically addressed by that agreement, the separate agreement shall govern that matter to the extent of the conflict.
+      </p>
+
+      <p>
+        These Terms, together with the instruments expressly incorporated into a particular service or activity, govern the applicable use or relationship. They do not replace separate agreements governing distinct relationships.
+      </p>
+    </section>
+
+    <!-- 25 -->
+
+    <section id="sec-25" class="terms-section">
+      <div class="section-heading">
+        <span class="section-number">25</span>
+        <h2>OFFICIAL CONTACT</h2>
+      </div>
+      <div class="section-subtitle">Organisational Correspondence</div>
+
+      <p>
+        Questions, formal notices and communications concerning these Terms may be directed to PHRINUSOMYIS™ through its official organisational correspondence channel.
+      </p>
+
+      <p>Communications should identify:</p>
+
+      <ul>
+        <li>the person or organisation making the enquiry;</li>
+        <li>the relevant Official Channel, material, service or activity;</li>
+        <li>the nature of the question, notice or concern;</li>
+        <li>any applicable account, transaction, event or document reference; and</li>
+        <li>the sender's authority where the sender acts for another person or entity.</li>
+      </ul>
+
+      <p>
+        Confidential, privileged or sensitive information should not be included in an initial general enquiry unless it is necessary and appropriate for the matter concerned.
+      </p>
+
+      <p>
+        Formal notices governed by a separate agreement must be delivered using the method specified in that agreement.
+      </p>
+
+      <div class="correspondence-block">
+        <p><strong>Organisation:</strong> PHRINUSOMYIS™</p>
+        <p><strong>Official Correspondence:</strong> <a class="inline-link" href="mailto:info@phrinusomyis.com">info@phrinusomyis.com</a></p>
+        <p><strong>Document Reference:</strong> TU/01</p>
+      </div>
+    </section>
+
+    <!-- FINAL DECLARATION -->
+
+    <section class="final-declaration">
+      <div class="final-declaration-label">Final Declaration</div>
+      <h2>PHRINUSOMYIS™ · COMMANDING THE WORLD STAGE™</h2>
+      <div class="final-declaration-pillars">Organisational Authority. Responsible Use. Protected Properties. Defined Relationships. Legal Accountability.</div>
+
+      <p>
+        These Terms establish the conditions governing access to and use of applicable PHRINUSOMYIS™ channels, materials, services and Organisational Properties.
+      </p>
+
+      <p>
+        Access does not confer ownership, representation, participation, accreditation, licensing, partnership or commercial authority.
+      </p>
+
+      <p>
+        Users and participating parties remain responsible for acting within the permissions, conditions and legal rights applicable to their activities.
+      </p>
+
+      <p>
+        PHRINUSOMYIS™ reserves its authority to protect its Official Channels, Organisational Properties, sporting activities and lawful institutional interests in accordance with these Terms, applicable agreements and governing law.
       </p>
     </section>
 
