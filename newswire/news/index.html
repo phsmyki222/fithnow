@@ -806,21 +806,26 @@ img {
   transform: none;
 }
 
-/* PERFUME IMAGES: DISPLAY FULL IMAGE AT A REFINED SMALLER SCALE THAN OTHER IMAGES */
+/* PERFUME BOX: SHORTENED HEIGHT + FULL IMAGE FITTING THE BOX WIDTH WITHOUT CROPPING */
 #perfume .slideshow-panel {
-  padding: 14px 16px 6px;
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 100%;
+  padding: 0;
+  background: #0d0d0b;
+  overflow: hidden;
 }
 
-#perfume .slideshow-panel img {
-  width: 66%;
-  max-width: 240px;
-  margin: 0 auto;
+#perfume .slideshow-panel img.is-active {
+  display: block;
+  width: 100%;
   height: auto;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
   object-position: center;
+  margin: 0 auto;
 }
 
 /* MAGAZINE CAPTIONS */
@@ -1430,11 +1435,6 @@ html[dir="rtl"] .more-drawer-item {
     gap: 14px;
   }
 
-  #perfume .slideshow-panel img {
-    width: 68%;
-    max-width: 220px;
-  }
-
   .magazine-caption {
     min-height: 120px;
   }
@@ -1480,11 +1480,6 @@ html[dir="rtl"] .more-drawer-item {
 
   .dual-presentation {
     gap: 18px;
-  }
-
-  #perfume .slideshow-panel img {
-    width: 66%;
-    max-width: 260px;
   }
 
   .app-slide {
@@ -2861,12 +2856,51 @@ html[dir="rtl"] .more-drawer-item {
     });
   });
 
+  /* PERFUME MOBILE BOX HEIGHT & FULL-IMAGE FIT CONTROLLER */
+  function fitPerfumeBox(panel) {
+    if (!panel) return;
+    const isMobile = window.innerWidth <= 560;
+    const panelWidth = panel.clientWidth || 300;
+    const targetHeight = isMobile
+      ? Math.max(175, Math.min(235, Math.round(panelWidth * 0.62)))
+      : Math.max(210, Math.min(265, Math.round(panelWidth * 0.66)));
+
+    panel.style.height = targetHeight + "px";
+
+    const images = panel.querySelectorAll("img");
+    images.forEach(function (img) {
+      const natW = img.naturalWidth || 0;
+      const natH = img.naturalHeight || 0;
+
+      img.style.maxHeight = targetHeight + "px";
+      img.style.objectFit = "contain";
+      img.style.objectPosition = "center";
+
+      if (natW > 0 && natH > 0) {
+        const fittedWidth = Math.min(panelWidth, Math.round((natW / natH) * targetHeight));
+        img.style.width = fittedWidth + "px";
+        img.style.height = "auto";
+      } else {
+        img.style.width = "100%";
+        img.style.height = "auto";
+      }
+    });
+  }
+
+  function refreshAllPerfumeBoxes() {
+    document.querySelectorAll("#perfume [data-slideshow]").forEach(function (panel) {
+      fitPerfumeBox(panel);
+    });
+  }
+
   /* SLIDESHOW ENGINE */
   const slideshowInstances = [];
 
   document.querySelectorAll("[data-slideshow]").forEach(function (panel) {
     const images = Array.from(panel.querySelectorAll("img"));
     if (images.length < 2) return;
+
+    const isPerfumePanel = Boolean(panel.closest("#perfume"));
 
     let currentIndex = images.findIndex(function (image) {
       return image.classList.contains("is-active");
@@ -2916,6 +2950,17 @@ html[dir="rtl"] .more-drawer-item {
       });
 
       updateCaption();
+      if (isPerfumePanel) {
+        fitPerfumeBox(panel);
+      }
+    }
+
+    if (isPerfumePanel) {
+      images.forEach(function (img) {
+        img.addEventListener("load", function () {
+          fitPerfumeBox(panel);
+        });
+      });
     }
 
     function nextSlide() {
@@ -3039,6 +3084,10 @@ html[dir="rtl"] .more-drawer-item {
 
     refreshAutoplay();
   });
+
+  refreshAllPerfumeBoxes();
+  window.addEventListener("load", refreshAllPerfumeBoxes);
+  window.addEventListener("resize", refreshAllPerfumeBoxes);
 
   /* PAUSE WHEN THE APP IS HIDDEN */
   document.addEventListener("visibilitychange", function () {
