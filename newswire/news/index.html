@@ -8,7 +8,7 @@
   content="width=device-width, initial-scale=1, viewport-fit=cover"
 >
 
-<title>Accessibility &amp; Inclusive Participation | PHRINUSOMYIS™</title>
+<title>Privacy Policy | PHRINUSOMYIS™</title>
 
 <meta
   name="robots"
@@ -41,20 +41,41 @@
   --surface:#25241f;
   --surface-soft:#302e28;
   --surface-deep:#10100f;
+
   --ivory:#f2eee5;
+
   --gold:#c5a36b;
   --gold-light:#e4c58c;
   --bronze:#a9824d;
+
   --muted:#bcb5a9;
   --text-soft:#c9c2b6;
+
   --line:rgba(197,163,107,.24);
   --line-strong:rgba(197,163,107,.48);
+
   --radius:22px;
   --small-radius:17px;
+
   --shadow:0 14px 34px rgba(0,0,0,.28);
-  --heading-font:"Aptos Display","Segoe UI",Arial,sans-serif;
-  --body-font:"Aptos","Segoe UI",Arial,sans-serif;
-  --editorial-font:Georgia,"Times New Roman",serif;
+
+  --heading-font:
+    "Aptos Display",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  --body-font:
+    "Aptos",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  --editorial-font:
+    Georgia,
+    "Times New Roman",
+    serif;
+
   --page-gap:14px;
 }
 
@@ -66,148 +87,234 @@ html {
   width:100%;
   min-height:100%;
   margin:0;
-  background:var(--background);
+
+  background:
+    var(--background);
+
   color-scheme:dark;
+
   scroll-behavior:smooth;
   scroll-padding-top:12px;
+
   overflow-y:auto;
   overflow-x:clip;
   touch-action:pan-y pinch-zoom;
   -webkit-overflow-scrolling:touch;
+
   -webkit-text-size-adjust:100%;
   text-size-adjust:100%;
 }
 
 body {
   position:relative;
+
   width:100%;
   min-width:0;
   min-height:100vh;
+
   margin:0;
+
   padding:
     env(safe-area-inset-top)
     0
     calc(76px + env(safe-area-inset-bottom));
+
   overflow-x:clip;
   overflow-y:visible;
   touch-action:pan-y pinch-zoom;
   -webkit-overflow-scrolling:touch;
-  background:var(--background);
-  color:var(--ivory);
-  font-family:var(--body-font);
+
+  background:
+    var(--background);
+
+  color:
+    var(--ivory);
+
+  font-family:
+    var(--body-font);
+
   font-size:16px;
   line-height:1.55;
-  -webkit-font-smoothing:antialiased;
-  text-rendering:optimizeLegibility;
+
+  -webkit-font-smoothing:
+    antialiased;
+
+  text-rendering:
+    optimizeLegibility;
 }
 
 a {
   color:inherit;
   text-decoration:none;
-  -webkit-tap-highlight-color:transparent;
+
+  -webkit-tap-highlight-color:
+    transparent;
 }
 
 button {
   font:inherit;
-  -webkit-tap-highlight-color:transparent;
+
+  -webkit-tap-highlight-color:
+    transparent;
 }
 
 button:focus-visible,
 a:focus-visible {
-  outline:2px solid var(--gold);
-  outline-offset:4px;
+  outline:
+    2px solid var(--gold);
+
+  outline-offset:
+    4px;
 }
 
 img {
   display:block;
+
   width:100%;
   max-width:100%;
+
   height:auto;
-  object-fit:contain;
-  object-position:center;
 }
 
-/* PHRINUSOMYIS™ SPECTRUM */
+/* =========================================
+   PHRINUSOMYIS™ SPECTRUM
+========================================= */
 
 .phrinusomyis-spectrum {
   display:inline-block;
+
   font-weight:850;
-  background-image:linear-gradient(
-    90deg,
-    #ff1e1e 0%,
-    #ff7a00 10%,
-    #ffd700 20%,
-    #1be845 30%,
-    #00e5ff 40%,
-    #1e5eff 50%,
-    #8b2eff 60%,
-    #ff5ec4 70%,
-    #ff1476 78%,
-    #00d4c8 86%,
-    #b678ff 93%,
-    #ffd700 100%,
-    #ff1e1e 110%
-  );
-  background-size:240% 100%;
-  background-position:0 50%;
-  -webkit-background-clip:text;
-  background-clip:text;
-  color:transparent;
-  -webkit-text-fill-color:transparent;
-  animation:phrinusomyisBreathing 7s ease-in-out infinite;
-  will-change:background-position,filter;
+
+  background-image:
+    linear-gradient(
+      90deg,
+
+      #ff1e1e 0%,
+      #ff7a00 10%,
+      #ffd700 20%,
+      #1be845 30%,
+      #00e5ff 40%,
+      #1e5eff 50%,
+      #8b2eff 60%,
+      #ff5ec4 70%,
+      #ff1476 78%,
+      #00d4c8 86%,
+      #b678ff 93%,
+      #ffd700 100%,
+      #ff1e1e 110%
+    );
+
+  background-size:
+    240% 100%;
+
+  background-position:
+    0 50%;
+
+  -webkit-background-clip:
+    text;
+
+  background-clip:
+    text;
+
+  color:
+    transparent;
+
+  -webkit-text-fill-color:
+    transparent;
+
+  animation:
+    phrinusomyisSpectrum
+    7s
+    ease-in-out
+    infinite;
 }
 
-@keyframes phrinusomyisBreathing {
+@keyframes phrinusomyisSpectrum {
+
   0%,
   100% {
-    background-position:0 50%;
+    background-position:
+      0 50%;
+
     filter:
-      brightness(.95)
-      drop-shadow(0 0 0 rgba(255,215,0,0));
+      brightness(.95);
   }
 
   50% {
-    background-position:100% 50%;
+    background-position:
+      100% 50%;
+
     filter:
       brightness(1.18)
-      drop-shadow(0 0 6px rgba(197,163,107,.32));
+      drop-shadow(
+        0 0 6px
+        rgba(197,163,107,.32)
+      );
   }
 }
 
-/* MOBILE WEBVIEW */
+/* =========================================
+   APP LAYOUT
+========================================= */
 
 .app-view {
   width:100%;
+
   margin:0;
+
   padding:
     10px
-    max(12px,env(safe-area-inset-right))
-    max(30px,env(safe-area-inset-bottom))
-    max(12px,env(safe-area-inset-left));
+    max(
+      12px,
+      env(safe-area-inset-right)
+    )
+    max(
+      30px,
+      env(safe-area-inset-bottom)
+    )
+    max(
+      12px,
+      env(safe-area-inset-left)
+    );
+
   display:grid;
-  grid-template-columns:minmax(0,1fr);
-  gap:var(--page-gap);
+
+  grid-template-columns:
+    minmax(0,1fr);
+
+  gap:
+    var(--page-gap);
+
   touch-action:pan-y pinch-zoom;
 }
 
-/* CARDS */
-
-.app-card,
-.app-statement {
-  position:relative;
-  width:100%;
-  min-width:0;
-  margin:0;
-  overflow:hidden;
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  background:var(--surface);
-  box-shadow:var(--shadow);
-}
+/* =========================================
+   APP CARDS
+========================================= */
 
 .app-card {
+  position:relative;
+
+  width:100%;
+  min-width:0;
+
+  margin:0;
+
   padding:18px;
+
+  overflow:hidden;
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    var(--radius);
+
+  background:
+    var(--surface);
+
+  box-shadow:
+    var(--shadow);
 }
 
 .app-card-dark {
@@ -220,124 +327,212 @@ img {
     var(--surface);
 }
 
-/* TYPOGRAPHY */
+/* =========================================
+   TYPOGRAPHY
+========================================= */
 
 .section-label,
 .eyebrow {
-  margin:0 0 9px;
-  color:var(--gold);
-  font-size:10px;
-  font-weight:850;
-  line-height:1.35;
-  letter-spacing:2.2px;
-  text-transform:uppercase;
+  display:block;
+
+  margin:
+    0 0 9px;
+
+  color:
+    var(--gold);
+
+  font-size:
+    10px;
+
+  font-weight:
+    850;
+
+  line-height:
+    1.35;
+
+  letter-spacing:
+    2.1px;
+
+  text-transform:
+    uppercase;
 }
 
 .section-heading {
   margin:0;
-  color:var(--ivory);
-  font-family:var(--heading-font);
-  font-size:clamp(28px,8.5vw,39px);
-  font-weight:800;
-  line-height:1.08;
-  letter-spacing:-1px;
-  overflow-wrap:anywhere;
+
+  color:
+    var(--ivory);
+
+  font-family:
+    var(--heading-font);
+
+  font-size:
+    clamp(
+      28px,
+      8.5vw,
+      39px
+    );
+
+  font-weight:
+    800;
+
+  line-height:
+    1.08;
+
+  letter-spacing:
+    -1px;
+
+  overflow-wrap:
+    anywhere;
 }
 
 .section-intro {
-  margin:14px 0 0;
-  color:var(--muted);
-  font-size:15px;
-  line-height:1.65;
+  margin:
+    14px 0 0;
+
+  color:
+    var(--muted);
+
+  font-size:
+    15px;
+
+  line-height:
+    1.7;
 }
 
-/* BUTTONS */
+/* =========================================
+   BUTTON
+========================================= */
 
 .app-button {
   min-height:50px;
+
   display:inline-flex;
+
   align-items:center;
   justify-content:center;
-  gap:9px;
+
+  gap:8px;
+
   margin-top:18px;
-  padding:13px 19px;
-  border:1px solid var(--gold);
-  border-radius:999px;
-  background:var(--gold);
-  color:var(--background);
-  font-size:11px;
-  font-weight:850;
-  line-height:1.15;
-  letter-spacing:1.1px;
+
+  padding:
+    13px 19px;
+
+  border:
+    1px solid var(--gold);
+
+  border-radius:
+    999px;
+
+  background:
+    var(--gold);
+
+  color:
+    var(--background);
+
+  font-size:
+    11px;
+
+  font-weight:
+    850;
+
+  line-height:
+    1.15;
+
+  letter-spacing:
+    1px;
+
   text-align:center;
-  text-transform:uppercase;
+
+  text-transform:
+    uppercase;
+
   cursor:pointer;
-  touch-action:manipulation;
+
+  touch-action:
+    manipulation;
 }
 
 .app-button:active {
-  transform:scale(.97);
-  background:var(--bronze);
+  transform:
+    scale(.97);
 }
 
-.app-button svg {
-  width:18px;
-  height:18px;
-  fill:none;
-  stroke:currentColor;
-  stroke-width:1.8;
-}
+/* =========================================
+   HERO
+========================================= */
 
-/* HERO */
-
-.accessibility-hero {
+.privacy-hero {
   position:relative;
-  min-height:min(640px,86svh);
+
+  min-height:
+    min(625px,84svh);
+
   padding:0;
+
   isolation:isolate;
+
   background:
     radial-gradient(
-      circle at 86% 12%,
-      rgba(197,163,107,.22),
-      transparent 34%
+      circle at 88% 10%,
+      rgba(197,163,107,.20),
+      transparent 35%
     ),
     linear-gradient(
       145deg,
       #302e28,
-      #171715 67%
+      #171715 68%
     );
 }
 
-.accessibility-hero::before,
-.accessibility-hero::after {
+.privacy-hero::before,
+.privacy-hero::after {
   content:"";
+
   position:absolute;
+
   z-index:-1;
-  border:1px solid rgba(197,163,107,.20);
-  border-radius:50%;
+
+  border:
+    1px solid
+    rgba(197,163,107,.20);
+
+  border-radius:
+    50%;
+
   pointer-events:none;
 }
 
-.accessibility-hero::before {
+.privacy-hero::before {
   width:390px;
   height:390px;
-  top:-90px;
+
+  top:-100px;
   right:-175px;
 }
 
-.accessibility-hero::after {
+.privacy-hero::after {
   width:255px;
   height:255px;
-  top:-16px;
-  right:-108px;
+
+  top:-20px;
+  right:-105px;
 }
 
 .hero-content {
-  min-height:min(640px,86svh);
+  min-height:
+    min(625px,84svh);
+
   display:flex;
+
   flex-direction:column;
-  justify-content:flex-end;
-  padding:28px 20px 25px;
+
+  justify-content:
+    flex-end;
+
+  padding:
+    28px 20px 25px;
 }
 
 .hero-logo-wrap {
@@ -349,144 +544,339 @@ img {
 
 .hero-logo {
   width:140px;
-  height:auto;
-  margin:0 0 18px;
+
+  margin:
+    0 0 18px;
+
   padding:7px;
-  border-radius:10px;
-  background:var(--ivory);
+
+  border-radius:
+    10px;
+
+  background:
+    var(--ivory);
 }
 
 .hero-kicker {
-  margin:0 0 11px;
-  color:var(--gold);
-  font-size:10px;
-  font-weight:850;
-  letter-spacing:2.2px;
-  text-transform:uppercase;
+  margin:
+    0 0 11px;
+
+  color:
+    var(--gold);
+
+  font-size:
+    10px;
+
+  font-weight:
+    850;
+
+  letter-spacing:
+    2.2px;
+
+  text-transform:
+    uppercase;
 }
 
-.accessibility-hero h1 {
+.privacy-hero h1 {
   margin:0;
-  color:var(--ivory);
-  font-family:var(--heading-font);
-  font-size:clamp(38px,11vw,61px);
-  font-weight:850;
-  line-height:.97;
-  letter-spacing:-1.7px;
-  overflow-wrap:anywhere;
+
+  color:
+    var(--ivory);
+
+  font-family:
+    var(--heading-font);
+
+  font-size:
+    clamp(
+      43px,
+      12vw,
+      64px
+    );
+
+  font-weight:
+    850;
+
+  line-height:
+    .97;
+
+  letter-spacing:
+    -1.7px;
 }
 
-.accessibility-hero h1 span {
+.privacy-hero h1 span {
   display:block;
-  color:var(--gold-light);
+
+  color:
+    var(--gold-light);
 }
 
 .hero-tagline {
-  margin:16px 0 0;
-  color:var(--gold-light);
-  font-family:var(--editorial-font);
-  font-size:21px;
-  font-style:italic;
-  line-height:1.35;
-}
+  margin:
+    16px 0 0;
 
-.hero-meta {
-  margin:14px 0 0;
-  padding:12px 14px;
-  border:1px solid var(--line);
-  border-inline-start:3px solid var(--gold);
-  border-radius:12px;
-  background:rgba(16,16,15,.55);
-  color:var(--text-soft);
-  font-size:12px;
-  line-height:1.65;
-}
+  color:
+    var(--gold-light);
 
-.hero-meta strong {
-  color:var(--gold-light);
-  font-weight:800;
+  font-family:
+    var(--editorial-font);
+
+  font-size:
+    20px;
+
+  font-style:
+    italic;
+
+  line-height:
+    1.4;
 }
 
 .hero-description {
-  margin:13px 0 0;
-  color:#ddd6ca;
-  font-size:14px;
-  line-height:1.65;
+  margin:
+    13px 0 0;
+
+  color:
+    #ddd6ca;
+
+  font-size:
+    14px;
+
+  line-height:
+    1.65;
 }
 
 .hero-index {
   position:absolute;
+
   right:18px;
   bottom:18px;
-  color:rgba(197,163,107,.15);
-  font-family:var(--editorial-font);
-  font-size:70px;
-  line-height:1;
-  pointer-events:none;
+
+  color:
+    rgba(197,163,107,.15);
+
+  font-family:
+    var(--editorial-font);
+
+  font-size:
+    70px;
+
+  line-height:
+    1;
+
+  pointer-events:
+    none;
 }
 
-/* OVERVIEW */
+/* =========================================
+   POLICY META
+========================================= */
 
-.overview-grid {
+.policy-meta {
   display:grid;
-  grid-template-columns:1fr;
-  gap:10px;
-  margin-top:18px;
+
+  grid-template-columns:
+    1fr;
+
+  gap:9px;
+
+  margin-top:
+    17px;
 }
 
-.overview-item {
-  padding:16px;
-  border:1px solid var(--line);
-  border-inline-start:3px solid var(--gold);
-  border-radius:13px;
-  background:var(--background);
+.meta-item {
+  padding:
+    13px 14px;
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    12px;
+
+  background:
+    var(--background);
 }
 
-.overview-item span {
+.meta-item span {
   display:block;
-  margin-bottom:7px;
-  color:var(--gold);
-  font-size:9px;
-  font-weight:850;
-  letter-spacing:1.6px;
-  text-transform:uppercase;
+
+  color:
+    var(--gold);
+
+  font-size:
+    8px;
+
+  font-weight:
+    850;
+
+  letter-spacing:
+    1.5px;
+
+  text-transform:
+    uppercase;
 }
 
-.overview-item p {
-  margin:0;
-  color:var(--text-soft);
-  font-size:13px;
-  line-height:1.65;
+.meta-item strong {
+  display:block;
+
+  margin-top:
+    5px;
+
+  color:
+    var(--text-soft);
+
+  font-size:
+    12px;
+
+  line-height:
+    1.45;
 }
 
-/* PAGE NAVIGATION */
+/* =========================================
+   INTRO
+========================================= */
+
+.policy-intro {
+  padding:
+    18px;
+
+  border:
+    1px solid var(--line);
+
+  border-inline-start:
+    3px solid var(--gold);
+
+  border-radius:
+    var(--small-radius);
+
+  background:
+    var(--background);
+}
+
+.policy-intro h2 {
+  margin:
+    10px 0 0;
+
+  color:
+    var(--ivory);
+
+  font-family:
+    var(--heading-font);
+
+  font-size:
+    29px;
+
+  font-weight:
+    800;
+
+  line-height:
+    1.12;
+}
+
+.policy-intro p {
+  margin:
+    15px 0 0;
+
+  color:
+    var(--text-soft);
+
+  font-size:
+    14px;
+
+  line-height:
+    1.82;
+}
+
+.policy-intro ul {
+  margin:
+    15px 0;
+
+  padding-left:
+    21px;
+
+  color:
+    var(--text-soft);
+}
+
+.policy-intro li {
+  margin-bottom:
+    9px;
+
+  padding-left:
+    3px;
+
+  font-size:
+    14px;
+
+  line-height:
+    1.72;
+}
+
+.policy-intro li::marker {
+  color:
+    var(--gold);
+}
+
+/* =========================================
+   PAGE NAVIGATION
+========================================= */
 
 .page-navigation {
   padding:18px;
-  border:1px solid var(--line);
-  border-radius:var(--small-radius);
-  background:var(--background);
+
+  border:
+    1px solid var(--line);
+
+  border-radius:
+    var(--small-radius);
+
+  background:
+    var(--background);
 }
 
 .page-navigation h3 {
-  margin:0 0 9px;
-  color:var(--gold);
-  font-size:10px;
-  font-weight:850;
-  letter-spacing:1.8px;
-  text-transform:uppercase;
+  margin:
+    0 0 9px;
+
+  color:
+    var(--gold);
+
+  font-size:
+    10px;
+
+  font-weight:
+    850;
+
+  letter-spacing:
+    1.8px;
+
+  text-transform:
+    uppercase;
 }
 
 .page-navigation a {
   min-height:44px;
+
   display:flex;
+
   align-items:center;
+
   gap:10px;
-  padding:10px 0;
-  border-bottom:1px solid rgba(197,163,107,.15);
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.4;
+
+  padding:
+    10px 0;
+
+  border-bottom:
+    1px solid
+    rgba(197,163,107,.15);
+
+  color:
+    var(--muted);
+
+  font-size:
+    13px;
+
+  line-height:
+    1.4;
 }
 
 .page-navigation a:last-child {
@@ -495,66 +885,166 @@ img {
 
 .page-navigation a::after {
   content:"›";
-  margin-inline-start:auto;
-  color:var(--gold);
-  font-size:20px;
+
+  margin-inline-start:
+    auto;
+
+  color:
+    var(--gold);
+
+  font-size:
+    20px;
 }
 
-/* CONTENT SECTIONS */
+/* =========================================
+   POLICY SECTIONS
+========================================= */
 
-.content-section {
-  scroll-margin-top:12px;
+.policy-section {
+  scroll-margin-top:
+    12px;
 }
 
-.content-section + .content-section {
-  margin-top:38px;
+.policy-section +
+.policy-section {
+  margin-top:
+    38px;
 }
 
-.section-number {
+.policy-number {
   display:block;
-  margin-bottom:10px;
-  color:var(--gold);
-  font-size:9px;
-  font-weight:850;
-  letter-spacing:1.7px;
-  text-transform:uppercase;
+
+  margin-bottom:
+    10px;
+
+  color:
+    var(--gold);
+
+  font-size:
+    9px;
+
+  font-weight:
+    850;
+
+  letter-spacing:
+    1.7px;
+
+  text-transform:
+    uppercase;
 }
 
-.content-section h2 {
-  margin:0 0 15px;
-  color:var(--gold-light);
-  font-family:var(--heading-font);
-  font-size:27px;
-  font-weight:800;
-  line-height:1.17;
+.policy-section h2 {
+  margin:
+    0 0 15px;
+
+  color:
+    var(--gold-light);
+
+  font-family:
+    var(--heading-font);
+
+  font-size:
+    25px;
+
+  font-weight:
+    800;
+
+  line-height:
+    1.18;
 }
 
-.content-section p {
-  margin:0 0 17px;
-  color:var(--text-soft);
-  font-size:15px;
-  line-height:1.82;
+.policy-section h3 {
+  margin:
+    22px 0 9px;
+
+  color:
+    var(--ivory);
+
+  font-family:
+    var(--heading-font);
+
+  font-size:
+    17px;
+
+  font-weight:
+    750;
+
+  line-height:
+    1.3;
 }
 
-.content-section p:last-child {
+.policy-section p {
+  margin:
+    0 0 17px;
+
+  color:
+    var(--text-soft);
+
+  font-size:
+    14px;
+
+  line-height:
+    1.82;
+}
+
+.policy-section p:last-child {
   margin-bottom:0;
 }
 
-.content-section strong {
-  color:var(--ivory);
-  font-weight:750;
+.policy-section ul {
+  margin:
+    17px 0;
+
+  padding-left:
+    21px;
+
+  color:
+    var(--text-soft);
 }
 
-.content-section-dark,
-.content-section-gold {
+.policy-section li {
+  margin-bottom:
+    11px;
+
+  padding-left:
+    3px;
+
+  font-size:
+    14px;
+
+  line-height:
+    1.72;
+}
+
+.policy-section li::marker {
+  color:
+    var(--gold);
+}
+
+.policy-section strong {
+  color:
+    var(--ivory);
+
+  font-weight:
+    750;
+}
+
+.policy-section-dark,
+.policy-section-gold {
   margin-right:-18px;
   margin-left:-18px;
-  padding:25px 18px;
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
+
+  padding:
+    25px 18px;
+
+  border-top:
+    1px solid var(--line);
+
+  border-bottom:
+    1px solid var(--line);
 }
 
-.content-section-dark {
+.policy-section-dark {
   background:
     radial-gradient(
       circle at 88% 7%,
@@ -568,216 +1058,63 @@ img {
     );
 }
 
-.content-section-gold {
-  background:linear-gradient(
-    145deg,
-    rgba(197,163,107,.12),
-    rgba(197,163,107,.03)
-  );
-  border-color:var(--line-strong);
-}
-
-/* IMAGE FEATURE */
-
-.image-feature {
-  padding:0;
+.policy-section-gold {
   background:
-    radial-gradient(
-      circle at 90% 4%,
-      rgba(197,163,107,.13),
-      transparent 38%
-    ),
-    var(--surface-deep);
+    linear-gradient(
+      145deg,
+      rgba(197,163,107,.12),
+      rgba(197,163,107,.03)
+    );
+
+  border-color:
+    var(--line-strong);
 }
 
-.image-feature-header {
-  padding:20px 18px 0;
-}
+/* =========================================
+   NOTICE
+========================================= */
 
-.image-feature-header h2 {
-  margin:8px 0 0;
-  color:var(--ivory);
-  font-family:var(--heading-font);
-  font-size:28px;
-  font-weight:800;
-  line-height:1.12;
-}
+.policy-note {
+  margin-top:20px;
 
-.image-grid {
-  display:grid;
-  grid-template-columns:1fr;
-  gap:12px;
   padding:18px;
+
+  border:
+    1px solid var(--line);
+
+  border-inline-start:
+    4px solid var(--gold);
+
+  border-radius:
+    13px;
+
+  background:
+    rgba(197,163,107,.08);
 }
 
-.image-card {
+.policy-note p {
   margin:0;
-  overflow:hidden;
-  border:1px solid var(--line);
-  border-radius:var(--small-radius);
-  background:var(--surface);
+
+  color:
+    var(--text-soft);
+
+  font-size:
+    13px;
+
+  line-height:
+    1.75;
 }
 
-.image-frame {
-  position:relative;
-  overflow:hidden;
-  background:var(--surface-soft);
-}
-
-.image-frame::after {
-  content:"";
-  position:absolute;
-  inset:0;
-  background:linear-gradient(
-    to top,
-    rgba(23,23,21,.28),
-    transparent 45%
-  );
-  pointer-events:none;
-}
-
-.image-card img {
-  width:100%;
-  height:260px;
-  object-fit:cover;
-  filter:saturate(.82) contrast(1.04);
-}
-
-.image-card figcaption {
-  padding:18px;
-  color:var(--text-soft);
-  font-size:13px;
-  line-height:1.7;
-}
-
-.image-card figcaption strong {
-  display:block;
-  margin-bottom:8px;
-  color:var(--gold-light);
-  font-size:10px;
-  letter-spacing:1.5px;
-  text-transform:uppercase;
-}
-
-.image-disclaimer {
-  margin:0;
-  padding:0 18px 21px;
-  color:var(--muted);
-  font-size:11px;
-  line-height:1.7;
-}
-
-/* SPECIFICATION GRID */
-
-.spec-grid {
-  display:grid;
-  grid-template-columns:1fr;
-  gap:10px;
-  margin-top:22px;
-}
-
-.spec-box {
-  padding:18px;
-  border:1px solid var(--line);
-  border-radius:13px;
-  background:var(--background);
-}
-
-.spec-box::before {
-  content:"";
-  display:block;
-  width:30px;
-  height:2px;
-  margin-bottom:16px;
-  background:var(--gold);
-}
-
-.spec-box h3 {
-  margin:0 0 9px;
-  color:var(--gold-light);
-  font-size:12px;
-  font-weight:850;
-  letter-spacing:1.2px;
-  text-transform:uppercase;
-}
-
-.spec-box p {
-  margin:0;
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.75;
-}
-
-/* NOTICE */
-
-.notice {
-  margin-top:22px;
-  padding:18px;
-  border:1px solid var(--line);
-  border-inline-start:4px solid var(--gold);
-  border-radius:13px;
-  background:rgba(197,163,107,.08);
-}
-
-.notice h3 {
-  margin:0 0 9px;
-  color:var(--gold);
-  font-size:10px;
-  font-weight:850;
-  letter-spacing:1.7px;
-  text-transform:uppercase;
-}
-
-.notice p {
-  margin:0;
-  color:var(--text-soft);
-  font-size:13px;
-  line-height:1.75;
-}
-
-/* VIEWING LIST */
-
-.viewing-list {
-  list-style:none;
-  margin:22px 0;
-  padding:0;
-  border-top:1px solid var(--line);
-}
-
-.viewing-list li {
-  position:relative;
-  margin:0;
-  padding:14px 0 14px 34px;
-  border-bottom:1px solid var(--line);
-  color:var(--text-soft);
-  font-size:13px;
-  line-height:1.6;
-}
-
-.viewing-list li::before {
-  content:"✓";
-  position:absolute;
-  top:14px;
-  left:4px;
-  color:var(--gold);
-  font-weight:850;
-}
-
-html[dir="rtl"] .viewing-list li {
-  padding-right:34px;
-  padding-left:0;
-}
-
-html[dir="rtl"] .viewing-list li::before {
-  right:4px;
-  left:auto;
-}
-
-/* CONTACT */
+/* =========================================
+   CONTACT
+========================================= */
 
 .contact-card {
-  padding:30px 20px;
+  padding:
+    30px 20px;
+
   text-align:center;
+
   background:
     radial-gradient(
       circle at 50% 110%,
@@ -792,49 +1129,121 @@ html[dir="rtl"] .viewing-list li::before {
 }
 
 .contact-card h2 {
-  margin:10px 0 0;
-  color:var(--ivory);
-  font-family:var(--heading-font);
-  font-size:30px;
-  font-weight:800;
-  line-height:1.12;
+  margin:
+    10px 0 0;
+
+  color:
+    var(--ivory);
+
+  font-family:
+    var(--heading-font);
+
+  font-size:
+    29px;
+
+  font-weight:
+    800;
+
+  line-height:
+    1.12;
 }
 
 .contact-card p {
-  margin:16px auto 0;
-  color:var(--text-soft);
-  font-size:14px;
-  line-height:1.75;
+  margin:
+    16px auto 0;
+
+  color:
+    var(--text-soft);
+
+  font-size:
+    14px;
+
+  line-height:
+    1.75;
 }
 
 .contact-card .app-button {
   width:100%;
 }
 
-/* APP INFORMATION */
+/* =========================================
+   CLOSING
+========================================= */
 
-.app-information {
+.closing-card {
+  padding:
+    28px 20px;
+
   text-align:center;
+
+  background:
+    radial-gradient(
+      circle at 50% 110%,
+      rgba(197,163,107,.16),
+      transparent 55%
+    ),
+    var(--surface);
 }
 
-.app-information p {
-  margin:14px 0 0;
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.75;
+.closing-card h2 {
+  margin:
+    9px 0 0;
+
+  color:
+    var(--ivory);
+
+  font-family:
+    var(--editorial-font);
+
+  font-size:
+    25px;
+
+  font-weight:
+    500;
+
+  line-height:
+    1.4;
+}
+
+.closing-card p {
+  margin:
+    15px 0 0;
+
+  color:
+    var(--muted);
+
+  font-size:
+    13px;
+
+  line-height:
+    1.75;
 }
 
 .app-motto {
   display:block;
-  margin-top:18px;
-  color:var(--gold);
-  font-size:9px;
-  font-weight:850;
-  letter-spacing:2px;
-  text-transform:uppercase;
+
+  margin-top:
+    18px;
+
+  color:
+    var(--gold);
+
+  font-size:
+    9px;
+
+  font-weight:
+    850;
+
+  letter-spacing:
+    2px;
+
+  text-transform:
+    uppercase;
 }
 
-/* BOTTOM MOBILE TAP MENU */
+/* =========================================
+   BOTTOM MOBILE TAP MENU (MATCHING IMAGE)
+========================================= */
 
 .bottom-tab-bar {
   position:fixed;
@@ -843,12 +1252,12 @@ html[dir="rtl"] .viewing-list li::before {
   bottom:0;
   z-index:950;
   width:100%;
-  background:rgba(18, 18, 16, 0.97);
+  background:rgba(17, 17, 15, 0.97);
   border-top:1px solid rgba(197, 163, 107, 0.22);
   backdrop-filter:blur(14px);
   -webkit-backdrop-filter:blur(14px);
   padding-bottom:env(safe-area-inset-bottom);
-  box-shadow:0 -8px 28px rgba(0, 0, 0, 0.55);
+  box-shadow:0 -8px 28px rgba(0, 0, 0, 0.6);
 }
 
 .bottom-tab-inner {
@@ -856,7 +1265,7 @@ html[dir="rtl"] .viewing-list li::before {
   max-width:760px;
   margin:0 auto;
   display:grid;
-  grid-template-columns:repeat(6, minmax(0, 1fr));
+  grid-template-columns:repeat(5, minmax(0, 1fr)) auto;
   align-items:center;
   gap:4px;
   padding:6px 8px;
@@ -865,7 +1274,7 @@ html[dir="rtl"] .viewing-list li::before {
 .bottom-tab-btn {
   position:relative;
   min-width:0;
-  min-height:54px;
+  min-height:56px;
   display:flex;
   flex-direction:column;
   align-items:center;
@@ -873,7 +1282,7 @@ html[dir="rtl"] .viewing-list li::before {
   gap:4px;
   padding:6px 4px;
   border:1px solid transparent;
-  border-radius:13px;
+  border-radius:15px;
   background:transparent;
   color:var(--ivory);
   cursor:pointer;
@@ -886,40 +1295,9 @@ html[dir="rtl"] .viewing-list li::before {
 }
 
 .bottom-tab-btn.is-active {
-  background:rgba(197, 163, 107, 0.20);
+  background:rgba(197, 163, 107, 0.18);
   border-color:rgba(197, 163, 107, 0.34);
-  color:var(--gold);
-}
-
-.bottom-tab-btn.back-tab-btn {
-  width:52px;
-  height:52px;
-  min-width:52px;
-  min-height:52px;
-  margin:0 auto;
-  padding:0;
-  border-radius:50%;
-  border:1px solid var(--gold);
-  background:radial-gradient(circle at 35% 30%, rgba(197, 163, 107, 0.22), rgba(16, 16, 15, 0.95));
-  color:var(--gold);
-  box-shadow:0 4px 14px rgba(0, 0, 0, 0.45);
-  gap:2px;
-}
-
-.bottom-tab-btn.back-tab-btn .bottom-tab-icon {
-  width:18px;
-  height:18px;
-}
-
-.bottom-tab-btn.back-tab-btn .bottom-tab-icon svg {
-  width:17px;
-  height:17px;
-}
-
-.bottom-tab-btn.back-tab-btn .bottom-tab-label {
-  font-size:9.5px;
-  font-weight:800;
-  color:var(--muted);
+  color:var(--gold-light);
 }
 
 .bottom-tab-icon {
@@ -951,7 +1329,41 @@ html[dir="rtl"] .viewing-list li::before {
   color:inherit;
 }
 
-/* DRAWER SHEET (SECTIONS + 21 LANGUAGES) */
+.bottom-tab-back-btn {
+  width:46px;
+  height:46px;
+  margin-left:4px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border:1.5px solid var(--gold);
+  border-radius:999px;
+  background:rgba(24, 30, 42, 0.9);
+  color:var(--gold);
+  cursor:pointer;
+  flex-shrink:0;
+  touch-action:manipulation;
+  transition:background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.bottom-tab-back-btn:active {
+  transform:scale(0.94);
+  background:rgba(197, 163, 107, 0.22);
+}
+
+.bottom-tab-back-btn svg {
+  width:20px;
+  height:20px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2.2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+/* =========================================
+   DRAWER SHEET (SECTIONS + 21 LANGUAGES)
+========================================= */
 
 .more-drawer-backdrop {
   position:fixed;
@@ -974,7 +1386,7 @@ html[dir="rtl"] .viewing-list li::before {
   position:fixed;
   left:0;
   right:0;
-  bottom:calc(66px + env(safe-area-inset-bottom));
+  bottom:calc(68px + env(safe-area-inset-bottom));
   z-index:945;
   width:100%;
   max-width:760px;
@@ -1130,7 +1542,9 @@ html[dir="rtl"] .viewing-list li::before {
   color:var(--gold);
 }
 
-/* CHRISTMAS CAP, WRAPPED LIGHTS, MULTI-SIZE TREES & 2PX SNOWDROPS */
+/* =========================================
+   CHRISTMAS CAP, WRAPPED LIGHTS, MULTI-SIZE TREES & 2PX SNOWDROPS
+========================================= */
 
 .xmas-cap-svg {
   position:absolute;
@@ -1307,194 +1721,81 @@ html[dir="rtl"] .viewing-list li::before {
   100% { margin-left:var(--drift, 18px); }
 }
 
-/* FULL GOOGLE TRANSLATE CSS */
-
-html, body {
-  top: 0 !important;
-  left: 0 !important;
-  right: 0 !important;
-  margin-top: 0 !important;
-  transform: none !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  overflow-x: clip !important;
-}
+/* =========================================
+   GOOGLE TRANSLATE (OFF-SCREEN & CLEAN)
+========================================= */
 
 #google_translate_element {
-  display: block !important;
-  position: fixed !important;
-  left: -10000px !important;
-  top: 0 !important;
-  width: 1px !important;
-  height: 1px !important;
-  max-width: 1px !important;
-  max-height: 1px !important;
-  overflow: hidden !important;
-  opacity: 0 !important;
-  visibility: hidden !important;
-  pointer-events: none !important;
-  z-index: -1 !important;
-}
-
-.goog-te-banner-frame,
-.goog-te-banner-frame.skiptranslate,
-iframe.goog-te-banner-frame,
-.goog-te-gadget,
-.goog-te-gadget-icon,
-.goog-te-gadget-simple,
-.goog-te-menu-value,
-.goog-logo-link,
-.goog-te-balloon-frame,
-#goog-gt-tt,
-.goog-tooltip,
-.goog-tooltip:hover,
-.goog-te-spinner-pos,
-.goog-te-menu-frame,
-.goog-te-menu2,
-.goog-te-menu2-item,
-iframe[src*="translate.google"],
-iframe[src*="translate.googleapis"] {
-  display: none !important;
-  visibility: hidden !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-  height: 0 !important;
-  max-height: 0 !important;
-  border: 0 !important;
+  display:block !important;
+  position:fixed !important;
+  top:0 !important;
+  left:-10000px !important;
+  width:1px !important;
+  height:1px !important;
+  max-width:1px !important;
+  max-height:1px !important;
+  overflow:hidden !important;
+  opacity:0.001 !important;
+  pointer-events:none !important;
+  z-index:-1 !important;
 }
 
 .goog-te-banner-frame,
 iframe.goog-te-banner-frame,
-.goog-te-menu-frame,
-.goog-te-balloon-frame,
-#goog-gt-tt {
-  position: fixed !important;
-  top: -10000px !important;
-  left: -10000px !important;
-  width: 1px !important;
-  overflow: hidden !important;
-}
-
-.goog-text-highlight {
-  background: transparent !important;
-  background-color: transparent !important;
-  box-shadow: none !important;
-  border: none !important;
-  color: inherit !important;
-}
-
-body > .skiptranslate {
-  display: none !important;
-  position: fixed !important;
-  top: -10000px !important;
-  left: -10000px !important;
-  width: 1px !important;
-  height: 1px !important;
-  overflow: hidden !important;
-  visibility: hidden !important;
-  pointer-events: none !important;
-}
-
-html.translated-ltr,
-html.translated-rtl,
-html body,
-body.translated-ltr,
-body.translated-rtl {
-  top: 0 !important;
-  margin-top: 0 !important;
-  padding-top: 0 !important;
-}
-
-#google_translate_element .goog-te-gadget {
-  display: block !important;
-  color: transparent !important;
-  font-size: 0 !important;
-  line-height: 0 !important;
-}
-
-#google_translate_element .goog-te-gadget .goog-te-combo {
-  display: block !important;
-  font-size: 14px !important;
-  line-height: normal !important;
-}
-
 .goog-te-menu-frame,
 iframe.goog-te-menu-frame,
 .goog-te-balloon-frame,
 iframe.goog-te-balloon-frame,
+#goog-gt-tt,
+.goog-te-tooltip-container,
+.goog-tooltip,
 .VIpgJd-ZVi9od-ORHb-OEVmcd,
 .VIpgJd-ZVi9od-ORHb,
 .VIpgJd-ZVi9od-ORHb-KE6vqe,
 .VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
-.VIpgJd-ZVi9od-l4eHX,
-.VIpgJd-yAWNEb-L7lbkb,
-.VIpgJd-ZVi9od-vH1Gmf,
-.VIpgJd-ZVi9od-xl07Ob,
-.VIpgJd-ZVi9od-SmfZ {
-  display: none !important;
-  visibility: hidden !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-  position: fixed !important;
-  left: -10000px !important;
-  top: -10000px !important;
-  width: 0 !important;
-  height: 0 !important;
-  max-width: 0 !important;
-  max-height: 0 !important;
-  z-index: -9999 !important;
+body > .skiptranslate {
+  display:none !important;
+
+  visibility:hidden !important;
+
+  opacity:0 !important;
+
+  pointer-events:none !important;
 }
 
-.goog-logo-link,
-.goog-te-gadget-icon,
-.goog-te-spinner-pos,
-.goog-te-ftab,
-.goog-te-ftab-link,
-.goog-te-menu2,
-.goog-te-menu2-item {
-  display: none !important;
-  visibility: hidden !important;
-}
+.goog-text-highlight {
+  background:transparent !important;
 
-.goog-te-gadget {
-  color: transparent !important;
-  font-size: 0 !important;
-  line-height: 0 !important;
+  border:0 !important;
+
+  box-shadow:none !important;
+
+  color:inherit !important;
 }
 
 html,
+html.translated-ltr,
+html.translated-rtl,
 body,
 body.translated-ltr,
 body.translated-rtl {
-  top: 0 !important;
-  margin-top: 0 !important;
-  padding-top: 0 !important;
+  top:0 !important;
+
+  margin-top:0 !important;
+
+  padding-top:0 !important;
 }
 
-body {
-  position: relative !important;
-}
-
-body.translated-ltr,
-body.translated-rtl {
-  top: 0 !important;
-  position: relative !important;
-}
-
-/* RTL */
+/* =========================================
+   RTL
+========================================= */
 
 html[dir="rtl"] body {
   direction:rtl;
-  text-align:right;
-  line-height:1.68;
-}
 
-html[dir="rtl"] .section-heading,
-html[dir="rtl"] .section-intro,
-html[dir="rtl"] .hero-description,
-html[dir="rtl"] .content-section,
-html[dir="rtl"] .notice {
   text-align:right;
+
+  line-height:1.68;
 }
 
 html[dir="rtl"] .hero-content {
@@ -1503,6 +1804,7 @@ html[dir="rtl"] .hero-content {
 
 html[dir="rtl"] .hero-logo {
   margin-right:0;
+
   margin-left:auto;
 }
 
@@ -1510,28 +1812,35 @@ html[dir="rtl"] .page-navigation a::after {
   transform:scaleX(-1);
 }
 
+html[dir="rtl"] .policy-section ul,
+html[dir="rtl"] .policy-intro ul {
+  padding-right:21px;
+  padding-left:0;
+}
+
 html[dir="rtl"] .more-section-btn,
 html[dir="rtl"] .more-drawer-item {
   text-align:right;
 }
 
-html[dir="rtl"] .section-label,
-html[dir="rtl"] .eyebrow,
 html[dir="rtl"] .hero-kicker,
-html[dir="rtl"] .section-number {
+html[dir="rtl"] .section-label,
+html[dir="rtl"] .policy-number {
   letter-spacing:.8px;
 }
 
-html[dir="rtl"] .accessibility-hero h1,
+html[dir="rtl"] .privacy-hero h1,
 html[dir="rtl"] .section-heading,
-html[dir="rtl"] .content-section h2 {
+html[dir="rtl"] .policy-section h2 {
   letter-spacing:0;
   line-height:1.18;
 }
 
-/* SMALL PHONES */
+/* =========================================
+   SMALL MOBILE
+========================================= */
 
-@media (max-width:350px) {
+@media(max-width:350px) {
   :root {
     --page-gap:11px;
   }
@@ -1545,45 +1854,43 @@ html[dir="rtl"] .content-section h2 {
     padding:15px;
   }
 
+  .privacy-hero,
   .hero-content {
-    min-height:min(570px,84svh);
+    min-height:min(555px,83svh);
+  }
+
+  .hero-content {
     padding:22px 16px 20px;
   }
 
   .hero-logo {
     width:118px;
-    margin-bottom:13px;
   }
 
-  .accessibility-hero h1 {
-    font-size:35px;
+  .privacy-hero h1 {
+    font-size:36px;
   }
 
   .hero-tagline {
     font-size:18px;
   }
 
-  .content-section h2 {
-    font-size:23px;
+  .policy-section h2 {
+    font-size:22px;
   }
 
-  .content-section p {
-    font-size:14px;
-  }
-
-  .image-card img {
-    height:220px;
+  .policy-section p,
+  .policy-section li {
+    font-size:13px;
   }
 
   .bottom-tab-label {
-    font-size:9.5px;
+    font-size:10px;
   }
 
-  .bottom-tab-btn.back-tab-btn {
-    width:46px;
-    height:46px;
-    min-width:46px;
-    min-height:46px;
+  .bottom-tab-back-btn {
+    width:40px;
+    height:40px;
   }
 
   .more-drawer-sections-grid,
@@ -1599,10 +1906,12 @@ html[dir="rtl"] .content-section h2 {
   }
 }
 
-/* LANDSCAPE */
+/* =========================================
+   LANDSCAPE
+========================================= */
 
-@media (orientation:landscape) and (max-height:600px) {
-  .accessibility-hero,
+@media(orientation:landscape) and (max-height:600px) {
+  .privacy-hero,
   .hero-content {
     min-height:470px;
   }
@@ -1616,7 +1925,7 @@ html[dir="rtl"] .content-section h2 {
     margin-bottom:11px;
   }
 
-  .accessibility-hero h1 {
+  .privacy-hero h1 {
     font-size:clamp(38px,7vw,56px);
   }
 
@@ -1625,9 +1934,11 @@ html[dir="rtl"] .content-section h2 {
   }
 }
 
-/* REDUCED MOTION */
+/* =========================================
+   REDUCED MOTION
+========================================= */
 
-@media (prefers-reduced-motion:reduce) {
+@media(prefers-reduced-motion:reduce) {
   *,
   *::before,
   *::after {
@@ -1649,14 +1960,18 @@ html[dir="rtl"] .content-section h2 {
 
 <div
   id="google_translate_element"
+  class="notranslate"
+  translate="no"
   aria-hidden="true"
 ></div>
 
 <main class="app-view">
 
-<!-- HERO -->
+<!-- ========================================
+     HERO
+========================================= -->
 
-<header class="app-card accessibility-hero" id="home">
+<header class="app-card privacy-hero" id="home">
 
   <div class="hero-content">
 
@@ -1671,271 +1986,362 @@ html[dir="rtl"] .content-section h2 {
     </div>
 
     <p class="hero-kicker">
-      <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>
-      Official Organisational Policy
+      <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+      · Official Organisational Policy
     </p>
 
     <h1>
-      Accessibility &amp; Inclusive
-      <span>Participation</span>
+      Privacy
+      <span>Policy.</span>
     </h1>
 
     <p class="hero-tagline">
-      Access. Dignity. Participation.
-    </p>
-
-    <div class="hero-meta">
-      <div><strong>DOCUMENT REFERENCE:</strong> AIP/01</div>
-      <div><strong>ISSUING ORGANISATION:</strong> PHRINUSOMYIS™</div>
-      <div><strong>DOCUMENT STATUS:</strong> Official Organisational Policy</div>
-      <div><strong>EFFECTIVE DATE:</strong> 6 December 2026</div>
-    </div>
-
-    <p class="hero-description">
-      Accessibility forms part of the responsible planning, administration and presentation of activities conducted by PHRINUSOMYIS™.
+      Privacy. Information. Institutional Responsibility.
     </p>
 
     <p class="hero-description">
-      The Organisation recognises that individuals may have different mobility, sensory, communication and other access requirements. These requirements shall receive appropriate consideration in the planning and delivery of activities within the Organisation's authority, having regard to individual circumstances, the nature of the activity, safety, operational requirements and applicable law.
-    </p>
-
-    <p class="hero-description">
-      Accessibility extends beyond physical entry. It concerns the ability of individuals to receive information, navigate environments, participate in activities and experience organisational properties with dignity and appropriate consideration.
-    </p>
-
-    <p class="hero-description">
-      PHRINUSOMYIS™ applies these principles across sporting activities, competitions, events, spectator experiences, communications, publications, audiovisual productions and other activities for which the Organisation has relevant responsibility.
-    </p>
-
-    <p class="hero-description">
-      This policy establishes the principles governing the Organisation's approach to accessibility and inclusive participation. Its application shall be determined according to the circumstances of each activity, the authority of the Organisation, the facilities and arrangements available, the responsibilities of other parties and applicable legal requirements.
+      Official organisational policy of PHRINUSOMYIS™ establishing
+      the principles governing how personal information is
+      collected, received, used, recorded, stored, protected,
+      shared, retained and otherwise processed across its
+      activities.
     </p>
 
     <button
       class="app-button"
       type="button"
-      data-scroll-target="accessibility-content"
+      data-scroll-target="sec-01"
     >
-      Explore Policy
+      Read Privacy Policy
     </button>
 
   </div>
 
-  <div class="hero-index" aria-hidden="true">
-    AIP/01
+  <div
+    class="hero-index notranslate"
+    translate="no"
+    aria-hidden="true"
+  >
+    PP/01
   </div>
 
 </header>
 
-<!-- OVERVIEW -->
+<!-- ========================================
+     POLICY INFORMATION
+========================================= -->
 
-<section class="app-card app-card-dark" id="overview">
+<section class="app-card app-card-dark" id="meta-section">
 
   <p class="section-label">
-    Policy Overview
+    Document Control
   </p>
 
   <h2 class="section-heading">
-    Access. Dignity. Participation.
+    Official organisational policy reference.
   </h2>
 
-  <div class="overview-grid">
+  <div class="policy-meta">
 
-    <div class="overview-item">
-      <span>01 · Principles &amp; Participation</span>
-      <p>
-        Equal consideration, dignity and responsible accessibility across sporting activities, athletes, officials and events.
-      </p>
+    <div class="meta-item">
+      <span>Document Reference</span>
+      <strong>PP/01</strong>
     </div>
 
-    <div class="overview-item">
-      <span>02 · Audiovisual &amp; Language Access</span>
-      <p>
-        Captions, subtitles, transcripts and multilingual communication across publications, broadcasts and productions.
-      </p>
+    <div class="meta-item">
+      <span>Issuing Organisation</span>
+      <strong class="notranslate" translate="no">PHRINUSOMYIS™</strong>
     </div>
 
-    <div class="overview-item">
-      <span>03 · Venues, Safety &amp; Correspondence</span>
-      <p>
-        Reasonable adjustments, venue coordination, emergency access and official organisational enquiries.
-      </p>
+    <div class="meta-item">
+      <span>Document Status</span>
+      <strong>Official Organisational Policy</strong>
+    </div>
+
+    <div class="meta-item">
+      <span>Effective Date</span>
+      <strong>7 December 2026</strong>
     </div>
 
   </div>
 
 </section>
 
-<!-- PAGE NAVIGATION -->
+<!-- ========================================
+     01 · PRIVACY FRAMEWORK AND ORGANISATIONAL SCOPE
+========================================= -->
 
 <section
   class="app-card"
-  id="accessibility-content"
+  id="sec-01"
 >
 
+  <div class="policy-intro">
+
+    <span class="section-label">
+      01 · Privacy Framework and Organisational Scope
+    </span>
+
+    <h2>
+      Institutional Responsibility. Respect for Personal Information.
+    </h2>
+
+    <p>
+      PHRINUSOMYIS™ is an international sports organisation engaged
+      in the establishment, development, ownership and
+      administration of sports competitions and original sporting
+      properties, together with related institutional, commercial,
+      editorial, media and digital operations.
+    </p>
+
+    <p>
+      The Organisation handles personal information through its
+      relationships with athletes, officials, sporting personnel,
+      spectators, supporters, employees, applicants, professional
+      representatives, commercial partners, suppliers, service
+      providers and other individuals who engage with its
+      activities.
+    </p>
+
+    <p>
+      This Privacy Policy establishes the principles governing how
+      PHRINUSOMYIS™ collects, receives, uses, records, stores,
+      protects, shares, retains and otherwise processes personal
+      information.
+    </p>
+
+    <p>
+      It applies to personal information handled in connection with:
+    </p>
+
+    <ul>
+      <li>sports competitions and related sporting activities;</li>
+      <li>events, attendance, registration and accreditation;</li>
+      <li>employment, recruitment and professional engagements;</li>
+      <li>commercial and contractual relationships;</li>
+      <li>publications, editorial operations and media productions;</li>
+      <li>official organisational communications;</li>
+      <li>the official PHRINUSOMYIS™ website and mobile application;</li>
+      <li>authorised electronic services and digital platforms; and</li>
+      <li>other activities conducted or administered by PHRINUSOMYIS™.</li>
+    </ul>
+
+    <p>
+      Specific activities may be governed by additional privacy
+      notices, registration documents, competition regulations,
+      participation conditions, employment notices, contractual
+      terms or event-specific provisions. Those documents shall be
+      read together with this Policy where applicable.
+    </p>
+
+    <p>
+      Where a specific notice, agreement or legally controlling
+      instrument governs a processing activity, its provisions
+      shall apply to that activity to the extent required by law.
+    </p>
+
+    <p>
+      PHRINUSOMYIS™ regards the responsible handling of personal
+      information as an institutional responsibility. Personal
+      information shall be processed for identified and legitimate
+      purposes with appropriate regard for individual rights,
+      confidentiality, security, transparency and accountability.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- ========================================
+     POLICY NAVIGATION
+========================================= -->
+
+<section class="app-card app-card-dark" id="contents-section">
+
   <p class="section-label">
-    Inside Accessibility &amp; Inclusive Participation
+    Contents
   </p>
 
   <h2 class="section-heading">
-    Explore policy sections and enquiries.
+    Privacy and information provisions.
   </h2>
 
   <div class="page-navigation">
 
     <h3>
-      On This Page
+      Policy Contents
     </h3>
 
-    <a href="#sec-01">
-      01 · Organisational Principles
-    </a>
-
-    <a href="#sec-02">
-      02 · Sporting Participation
-    </a>
-
-    <a href="#sec-03">
-      03 · Competitions and Events
-    </a>
-
-    <a href="#sec-04">
-      04 · Accessible Spectator Experience
-    </a>
-
-    <a href="#sec-05">
-      05 · Communication and Information
-    </a>
-
-    <a href="#sec-06">
-      06 · Audiovisual Accessibility
-    </a>
-
-    <a href="#sec-07">
-      07 · International and Language Access
-    </a>
-
-    <a href="#sec-08">
-      08 · Accessibility in Productions and Publications
-    </a>
-
-    <a href="#sec-09">
-      09 · Reasonable Adjustments and Individual Requirements
-    </a>
-
-    <a href="#sec-10">
-      10 · Host Venues and External Partners
-    </a>
-
-    <a href="#sec-11">
-      11 · Safety, Emergency and Operational Access
-    </a>
-
-    <a href="#sec-12">
-      12 · Accessibility Enquiries, Requests and Feedback
-    </a>
-
-    <a href="#sec-13">
-      13 · Administration, Application and Review
-    </a>
-
-    <a href="#final-declaration">
-      Final Declaration
-    </a>
-
-    <a href="#contact">
-      Official Organisational Enquiries
-    </a>
+    <a href="#sec-01">01 · Privacy Framework &amp; Scope</a>
+    <a href="#sec-02">02 · Personal Information We Handle</a>
+    <a href="#sec-03">03 · Collection of Personal Information</a>
+    <a href="#sec-04">04 · Purposes for Which Information Is Used</a>
+    <a href="#sec-05">05 · Legal Grounds for Processing</a>
+    <a href="#sec-06">06 · Information Sharing and Disclosure</a>
+    <a href="#sec-07">07 · International Information Transfers</a>
+    <a href="#sec-08">08 · Information Retention &amp; Records</a>
+    <a href="#sec-09">09 · Information Security &amp; Protection</a>
+    <a href="#sec-10">10 · Cookies and Similar Technologies</a>
+    <a href="#sec-11">11 · Digital Services &amp; Communications</a>
+    <a href="#sec-12">12 · Publications, Editorial &amp; Media</a>
+    <a href="#sec-13">13 · Sports Competitions &amp; Events</a>
+    <a href="#sec-14">14 · Children's Privacy &amp; Protection</a>
+    <a href="#sec-15">15 · Individual Privacy Rights &amp; Requests</a>
+    <a href="#sec-16">16 · Personnel, Professional &amp; Commercial</a>
+    <a href="#sec-17">17 · External Organisations &amp; Services</a>
+    <a href="#sec-18">18 · Administration, Amendments &amp; Application</a>
+    <a href="#sec-19">19 · Privacy Enquiries &amp; Correspondence</a>
+    <a href="#final-declaration">Final Declaration</a>
 
   </div>
 
 </section>
 
-<!-- SECTIONS 01 TO 05 -->
+<!-- ========================================
+     COMPLETE POLICY (SECTIONS 02 - 19 & FINAL DECLARATION)
+========================================= -->
 
-<article class="app-card" id="commitment-article">
-
-<!-- 01 -->
-
-<section
-  class="content-section"
-  id="sec-01"
->
-
-  <span class="section-number">
-    01 · Organisational Principles
-  </span>
-
-  <h2>
-    Access, Dignity and Equal Consideration
-  </h2>
-
-  <p>
-    PHRINUSOMYIS™ recognises dignity, independence, equal consideration and meaningful access as central principles in its approach to accessibility.
-  </p>
-
-  <p>
-    The Organisation's approach shall be guided by:
-  </p>
-
-  <ul class="viewing-list">
-    <li>Respect for individual dignity and independence.</li>
-    <li>Equal consideration in access to organisational activities.</li>
-    <li>Recognition of different mobility, sensory and communication requirements.</li>
-    <li>Appropriate consideration of reasonable adjustments.</li>
-    <li>Identification and reduction of avoidable barriers.</li>
-    <li>Clear communication concerning established accessibility arrangements.</li>
-    <li>Responsible consideration of individual accessibility requirements.</li>
-    <li>Compliance with applicable accessibility, equality and non-discrimination requirements.</li>
-  </ul>
-
-  <p>
-    Equal consideration does not require every person, activity or environment to be treated or operated identically. Accessibility measures may differ according to individual circumstances, the nature of the activity, available facilities, safety requirements and the legal and operational conditions governing delivery.
-  </p>
-
-  <p>
-    PHRINUSOMYIS™ shall administer accessibility matters within its authority in a manner consistent with these principles.
-  </p>
-
-</section>
+<article class="app-card" id="policy-article">
 
 <!-- 02 -->
 
 <section
-  class="content-section content-section-dark"
+  class="policy-section"
   id="sec-02"
 >
 
-  <span class="section-number">
-    02 · Sporting Participation
+  <span class="policy-number">
+    Section 02
   </span>
 
   <h2>
-    Athletes, Officials and Sporting Personnel
+    Personal Information We Handle
   </h2>
 
   <p>
-    Accessibility considerations extend to athletes, officials and other sporting personnel participating in activities administered by PHRINUSOMYIS™.
+    <strong>Information Relevant to the Relationship and Activity.</strong>
   </p>
 
   <p>
-    Relevant considerations may include access to sporting and operational areas, movement within designated facilities, communication, supporting personnel, equipment requirements and reasonable adjustments directly related to participation.
+    The personal information handled by PHRINUSOMYIS™ depends on
+    an individual's relationship with the Organisation and the
+    activity concerned.
   </p>
 
   <p>
-    The Organisation recognises that sporting activities may involve distinct physical, sensory, functional, technical and safety requirements.
+    The Organisation may handle the following categories of personal
+    information.
+  </p>
+
+  <h3>Identity and Identification Information</h3>
+  <p>
+    Names, titles, dates of birth, nationality, identification
+    details, photographs and other information reasonably required
+    to establish, confirm or verify identity.
+  </p>
+
+  <h3>Contact and Correspondence Information</h3>
+  <p>
+    Email addresses, telephone numbers, postal addresses, business
+    addresses, communication preferences and records of
+    correspondence.
+  </p>
+
+  <h3>Account and Registration Information</h3>
+  <p>
+    Account identifiers, registration details, authentication
+    information, user preferences and records associated with
+    access to an official organisational service.
+  </p>
+
+  <h3>Professional and Organisational Information</h3>
+  <p>
+    Professional titles, organisational affiliations, roles,
+    qualifications, experience, credentials and information
+    supplied in connection with employment, representation,
+    partnership, appointment or professional engagement.
+  </p>
+
+  <h3>Sporting and Participation Information</h3>
+  <p>
+    Athlete and participant details, team or club affiliations,
+    sporting credentials, registrations, eligibility information,
+    competition entries, accreditation, official appointments,
+    results and records required for sporting administration.
+  </p>
+
+  <h3>Event and Attendance Information</h3>
+  <p>
+    Ticketing information, attendance records, accreditation,
+    access arrangements, seating requirements and information
+    necessary for event administration and safety.
+  </p>
+
+  <h3>Financial and Transactional Information</h3>
+  <p>
+    Purchase records, payment confirmations, transaction
+    information, billing details and information associated with
+    an authorised registration, purchase, commercial engagement
+    or service.
+  </p>
+  <p>
+    Payment card or banking information may be processed by an
+    authorised payment provider under the arrangements applicable
+    to the transaction.
+  </p>
+
+  <h3>Communication and Enquiry Records</h3>
+  <p>
+    Enquiries, requests, applications, complaints, feedback,
+    submissions, supporting documents and other communications
+    sent to the Organisation or its authorised representatives.
+  </p>
+
+  <h3>Photographic, Audiovisual and Media Information</h3>
+  <p>
+    Photographs, images, video recordings, audio recordings,
+    interviews, statements, quotations, likenesses and other
+    material created, received or supplied in connection with an
+    authorised competition, event, publication, production or
+    organisational activity.
+  </p>
+
+  <h3>Technical and Digital Information</h3>
+  <p>
+    Internet protocol addresses, online identifiers, device
+    characteristics, operating-system information, access records,
+    service interactions, diagnostic information and data generated
+    through the use of digital services.
+  </p>
+
+  <h3>Location Information</h3>
+  <p>
+    General location information derived from technical data and,
+    where a relevant service requires it and an appropriate legal
+    basis exists, more precise location information.
+  </p>
+
+  <h3>Sensitive or Specially Protected Information</h3>
+  <p>
+    Where relevant and lawfully permitted, PHRINUSOMYIS™ may
+    handle information receiving additional protection under
+    applicable law. This may include health information,
+    disability or accessibility requirements, biometric information
+    and other legally protected categories required for a defined
+    sporting, participation, safety, safeguarding, employment or
+    administrative purpose.
   </p>
 
   <p>
-    Participation remains governed by the rules applicable to the relevant sporting property or competition, including eligibility provisions, technical regulations, competition requirements and safety standards.
+    PHRINUSOMYIS™ limits its handling of personal information to
+    information relevant and reasonably necessary for the
+    applicable purpose.
   </p>
 
   <p>
-    Where an accessibility requirement affects participation, the matter shall be considered in accordance with the circumstances concerned, the applicable sporting rules, the Organisation's authority and applicable law.
-  </p>
-
-  <p>
-    Accessibility shall be administered consistently with legitimate competition, technical and safety requirements and shall not, by itself, alter sporting eligibility or the rules governing a competition.
+    Where information is required for registration, participation,
+    accreditation, employment or professional engagement, the
+    requirement shall be communicated in the relevant context.
   </p>
 
 </section>
@@ -1943,47 +2349,88 @@ html[dir="rtl"] .content-section h2 {
 <!-- 03 -->
 
 <section
-  class="content-section"
+  class="policy-section policy-section-dark"
   id="sec-03"
 >
 
-  <span class="section-number">
-    03 · Competitions and Events
+  <span class="policy-number">
+    Section 03
   </span>
 
   <h2>
-    Accessibility in Event Planning and Operations
+    Collection of Personal Information
   </h2>
 
   <p>
-    Accessibility shall be considered in the planning and administration of competitions, flagship events and other organised activities for which PHRINUSOMYIS™ holds relevant responsibility.
+    <strong>Direct Submissions. Organisational Activities. Authorised Sources.</strong>
   </p>
 
   <p>
-    Depending on the nature and location of an activity, event planning may address:
+    PHRINUSOMYIS™ may collect or receive personal information
+    directly from an individual, automatically through an
+    authorised service or from another lawful source.
   </p>
 
-  <ul class="viewing-list">
-    <li>Routes to and through designated event areas.</li>
-    <li>Entrances and access points.</li>
-    <li>Movement within event facilities.</li>
-    <li>Accessible sanitary facilities.</li>
-    <li>Directional information and signage.</li>
-    <li>Communication of confirmed accessibility arrangements.</li>
-    <li>Assistance procedures within the authority of the organiser.</li>
-    <li>Coordination with venues and service providers responsible for accessible facilities.</li>
+  <h3>Information Provided Directly</h3>
+  <p>
+    Personal information may be provided when an individual:
+  </p>
+
+  <ul>
+    <li>submits an enquiry, request, application, complaint or other correspondence;</li>
+    <li>creates an account or uses an official digital service;</li>
+    <li>registers for or participates in a competition, event or sporting activity;</li>
+    <li>applies for accreditation, recognition, appointment or another organisational role;</li>
+    <li>applies for employment or professional engagement;</li>
+    <li>enters into a contractual, commercial or professional relationship with the Organisation;</li>
+    <li>purchases or registers an interest in an authorised ticket, product, publication or service;</li>
+    <li>submits editorial material, photographs, recordings or other content;</li>
+    <li>participates in an interview, publication, media production or authorised communication;</li>
+    <li>responds to a survey or provides feedback; or</li>
+    <li>communicates with an employee, official or authorised representative of <strong>PHRINUSOMYIS™</strong>.</li>
   </ul>
 
+  <h3>Information Received from Other Parties</h3>
   <p>
-    The accessibility arrangements for an event shall reflect the venue, physical infrastructure, event design, safety requirements, local conditions and responsibilities of the parties involved.
+    Information may be received from authorised representatives,
+    teams, clubs, competition administrators, event organisers,
+    venue operators, professional advisers, commercial partners,
+    service providers, publicly available sources or other parties
+    involved in a relevant activity.
   </p>
 
   <p>
-    Where PHRINUSOMYIS™ does not own or operate a venue, facilities and services under the control of the venue remain subject to the responsibilities of the relevant operator as established by law, contract or other governing arrangements.
+    Such information shall be handled according to the purpose
+    for which it was obtained, the authority under which it was
+    provided and applicable legal requirements.
+  </p>
+
+  <h3>Information Generated Through Organisational Activities</h3>
+  <p>
+    PHRINUSOMYIS™ may create or receive records through the
+    administration of competitions, events, professional
+    relationships, transactions, communications, publications and
+    other organisational activities.
   </p>
 
   <p>
-    Confirmed event-specific accessibility information should be communicated through the appropriate official event channels before attendance wherever practicable.
+    These records may include competition results, accreditation
+    records, correspondence, appointment information,
+    participation records, transaction confirmations and authorised
+    media materials.
+  </p>
+
+  <h3>Information Collected Through Digital Services</h3>
+  <p>
+    When an individual accesses the official website, mobile
+    application or another authorised digital service, technical
+    information may be generated automatically through the
+    operation, security and administration of that service.
+  </p>
+
+  <p>
+    Information collected specifically through cookies and similar
+    technologies is addressed in Section 10.
   </p>
 
 </section>
@@ -1991,47 +2438,66 @@ html[dir="rtl"] .content-section h2 {
 <!-- 04 -->
 
 <section
-  class="content-section content-section-gold"
+  class="policy-section"
   id="sec-04"
 >
 
-  <span class="section-number">
-    04 · Accessible Spectator Experience
+  <span class="policy-number">
+    Section 04
   </span>
 
   <h2>
-    Attendance, Viewing and Engagement
+    Purposes for Which Information Is Used
   </h2>
 
   <p>
-    PHRINUSOMYIS™ recognises that spectators may have different requirements when attending, navigating and experiencing a competition or organised event.
+    <strong>Legitimate Operations. Responsible Administration.</strong>
   </p>
 
   <p>
-    Depending on the event and venue, spectator accessibility arrangements may include:
+    PHRINUSOMYIS™ processes personal information for purposes
+    connected with its institutional responsibilities, activities
+    and relationships.
   </p>
 
-  <ul class="viewing-list">
-    <li>Wheelchair-accessible spectator positions.</li>
-    <li>Seating with reduced physical access barriers.</li>
-    <li>Companion or support arrangements.</li>
-    <li>Accessible routes connecting entrances, seating and essential facilities.</li>
-    <li>Appropriate viewing arrangements.</li>
-    <li>Assistance arrangements.</li>
-    <li>Consideration of sensory access requirements.</li>
-    <li>Accessible information concerning attendance and venue arrangements.</li>
+  <p>
+    Depending on the circumstances, information may be used to:
+  </p>
+
+  <ul>
+    <li>establish and administer organisational, professional and commercial relationships;</li>
+    <li>operate and manage sports competitions and related sporting activities;</li>
+    <li>process registrations, competition entries and participation records;</li>
+    <li>assess eligibility, credentials, accreditation and appointment requirements;</li>
+    <li>administer events, ticketing, attendance, access and operational arrangements;</li>
+    <li>communicate with athletes, officials, spectators, supporters, representatives, partners and other parties;</li>
+    <li>manage recruitment, employment, professional appointments and organisational engagements;</li>
+    <li>create and administer accounts and provide access to digital services;</li>
+    <li>operate, secure, maintain and improve digital services;</li>
+    <li>produce and distribute official communications, publications and media material;</li>
+    <li>create, verify and preserve sporting, competition, event and organisational records;</li>
+    <li>administer purchases, registrations, payments and transactions;</li>
+    <li>fulfil contractual, financial, regulatory, legal and recordkeeping responsibilities;</li>
+    <li>protect the rights, property, personnel and participants of the Organisation and other relevant parties;</li>
+    <li>prevent, identify and address fraud, misuse, unauthorised access, security incidents and unlawful conduct;</li>
+    <li>administer safeguarding, safety, accessibility and emergency arrangements;</li>
+    <li>evaluate and improve organisational procedures, activities and services;</li>
+    <li>provide information about relevant competitions, events, publications, products and activities where permitted by law;</li>
+    <li>manage communication preferences and direct-marketing choices;</li>
+    <li>establish, exercise or defend legal rights and claims; and</li>
+    <li>respond to legal proceedings, regulatory enquiries and lawful requests from competent authorities.</li>
   </ul>
 
   <p>
-    The specific facilities, ticketing arrangements, eligibility requirements and support provisions available at an event shall be determined by the arrangements established for that event and venue.
+    Personal information shall not be used for a materially
+    incompatible purpose unless an appropriate legal basis
+    exists or applicable law otherwise permits the processing.
   </p>
 
   <p>
-    Accessibility information should identify confirmed facilities and applicable conditions with sufficient clarity to support informed attendance.
-  </p>
-
-  <p>
-    No facility, service or accommodation shall be represented as available unless its provision has been established or confirmed by the responsible party.
+    Where a new purpose requires additional notice,
+    authorisation or consent, PHRINUSOMYIS™ shall address the
+    applicable requirement before undertaking the processing.
   </p>
 
 </section>
@@ -2039,260 +2505,241 @@ html[dir="rtl"] .content-section h2 {
 <!-- 05 -->
 
 <section
-  class="content-section"
+  class="policy-section policy-section-gold"
   id="sec-05"
 >
 
-  <span class="section-number">
-    05 · Communication and Information
+  <span class="policy-number">
+    Section 05
   </span>
 
   <h2>
-    Accessible Organisational Communication
+    Legal Grounds for Processing
   </h2>
 
   <p>
-    PHRINUSOMYIS™ recognises accessible communication as an important part of enabling people to understand and engage with its activities.
+    <strong>Lawful Processing. Defined Authority.</strong>
   </p>
 
   <p>
-    Organisational communication may include official publications, announcements, competition materials, event information, safety information, audiovisual productions and other authorised communications.
+    Where applicable law requires a recognised legal basis for
+    processing personal information, PHRINUSOMYIS™ shall rely
+    on the basis appropriate to the activity and circumstances.
   </p>
 
   <p>
-    The Organisation shall give appropriate consideration to:
+    Applicable grounds may include:
   </p>
 
-  <ul class="viewing-list">
-    <li>Clear and understandable written information.</li>
-    <li>Consistent presentation of essential information.</li>
-    <li>Accessible presentation of important announcements.</li>
-    <li>Alternative formats where appropriate and available.</li>
-    <li>Appropriate terminology.</li>
-    <li>Different communication requirements among intended audiences.</li>
-    <li>Accurate description of established accessibility arrangements.</li>
-  </ul>
-
+  <h3>Consent</h3>
   <p>
-    Information concerning an activity shall distinguish, where necessary, between confirmed provisions, arrangements subject to specific conditions or availability, and facilities that are not provided.
+    Processing may be based on an individual's consent where
+    consent is appropriate and legally recognised for the defined
+    purpose.
+  </p>
+  <p>
+    Where processing relies on consent, the individual may
+    withdraw that consent in accordance with applicable law.
+    Withdrawal does not invalidate processing lawfully undertaken
+    before consent was withdrawn.
+  </p>
+
+  <h3>Contractual Necessity</h3>
+  <p>
+    Processing may be necessary to enter into, administer or
+    perform an agreement with an individual or to take requested
+    steps before entering into an agreement.
+  </p>
+
+  <h3>Legal Obligation</h3>
+  <p>
+    Processing may be necessary to comply with legislation,
+    regulatory requirements, court orders or other binding legal
+    obligations.
+  </p>
+
+  <h3>Legitimate Interests</h3>
+  <p>
+    Processing may be necessary for a legitimate interest pursued
+    by <strong>PHRINUSOMYIS™</strong> or another party, provided
+    that the interest is not overridden by rights and protections
+    recognised under applicable law.
+  </p>
+  <p>
+    Such interests may include administering competitions and
+    events, maintaining organisational records, protecting systems
+    and services, preventing misuse, managing professional
+    relationships and supporting legitimate institutional
+    operations.
+  </p>
+
+  <h3>Vital Interests</h3>
+  <p>
+    Processing may be necessary to protect the life, health or
+    physical safety of an individual or another person where
+    recognised by applicable law.
+  </p>
+
+  <h3>Public Interest or Lawful Authority</h3>
+  <p>
+    Processing may be undertaken where permitted or required by
+    a public-interest provision or authority recognised under
+    applicable law.
   </p>
 
   <p>
-    PHRINUSOMYIS™ shall seek to ensure that official information concerning accessibility accurately reflects the arrangements established for the relevant activity.
+    The legal basis applicable to a particular activity may
+    differ according to the jurisdiction, purpose, relationship
+    and category of information involved.
+  </p>
+
+  <p>
+    Where sensitive or specially protected information is
+    processed, <strong>PHRINUSOMYIS™</strong> shall also consider
+    any additional legal condition, authorisation or safeguard
+    required.
   </p>
 
 </section>
-
-</article>
-
-<!-- IMAGE FEATURE -->
-
-<section
-  class="app-card image-feature"
-  id="media-feature"
-  aria-label="Accessible viewing examples"
->
-
-  <div class="image-feature-header">
-
-    <span class="section-label">
-      Communication &amp; Participation
-    </span>
-
-    <h2>
-      Accessible Viewing Experiences
-    </h2>
-
-  </div>
-
-  <div class="image-grid">
-
-    <figure class="image-card">
-
-      <div class="image-frame">
-
-        <img
-          src="https://www.phrinusomyis.com/PHRINUSOMYIS-Inclusive-Communication.jpg"
-          alt="PHRINUSOMYIS inclusive communication"
-          loading="lazy"
-        >
-
-      </div>
-
-      <figcaption>
-
-        <strong>
-          Accessible Digital Experiences
-        </strong>
-
-        Information and media should be presented with
-        different audience needs in mind.
-
-      </figcaption>
-
-    </figure>
-
-    <figure class="image-card">
-
-      <div class="image-frame">
-
-        <img
-          src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-BIG-STORY-Edition001.jpg"
-          alt="PHRINUSOMYIS The Big Story Magazine Edition 001"
-          loading="lazy"
-        >
-
-      </div>
-
-      <figcaption>
-
-        <strong>
-          Inclusive Communication
-        </strong>
-
-        Clear communication helps audiences engage with
-        information across different environments.
-
-      </figcaption>
-
-    </figure>
-
-  </div>
-
-  <p class="image-disclaimer">
-    These photographs illustrate human-centred communication.
-    They are illustrative images and do not represent a
-    specific PHRINUSOMYIS™ event or production.
-  </p>
-
-</section>
-
-<!-- SECTIONS 06 TO 13 & FINAL DECLARATION -->
-
-<article class="app-card" id="details-article">
 
 <!-- 06 -->
 
 <section
-  class="content-section content-section-dark"
+  class="policy-section policy-section-dark"
   id="sec-06"
 >
 
-  <span class="section-number">
-    06 · Audiovisual Accessibility
+  <span class="policy-number">
+    Section 06
   </span>
 
   <h2>
-    Captions, Subtitles, Transcripts and Related Access
+    Information Sharing and Disclosure
   </h2>
 
   <p>
-    PHRINUSOMYIS™ recognises the importance of accessible presentation in audiovisual and audio communications.
+    <strong>Recipients. Defined Purposes. Controlled Disclosure.</strong>
   </p>
 
   <p>
-    According to the nature of the production, intended audience, distribution arrangements and available resources, accessibility measures may include captions, subtitles, transcripts, translation and other suitable means of presenting spoken or relevant audio information.
+    <strong>PHRINUSOMYIS™</strong> does not treat personal
+    information as unrestricted public information.
   </p>
 
-  <div class="spec-grid">
+  <p>
+    Personal information may be disclosed or made available to
+    another party where the disclosure is connected with a
+    legitimate organisational purpose, authorised instruction,
+    contractual arrangement, legal requirement or other lawful
+    basis.
+  </p>
 
-    <div class="spec-box">
+  <p>
+    Depending on the activity, recipients may include:
+  </p>
 
-      <h3>
-        Captions
-      </h3>
+  <ul>
+    <li>authorised employees, officers, officials, representatives and personnel;</li>
+    <li>competition administrators, sporting officials and event personnel;</li>
+    <li>teams, clubs and authorised sporting organisations;</li>
+    <li>venue operators, event contractors and accreditation providers;</li>
+    <li>ticketing, transport and operational service providers;</li>
+    <li>professional advisers, legal representatives, auditors and insurers;</li>
+    <li>payment processors, financial institutions and transaction providers;</li>
+    <li>technology, hosting, communications, analytics, security and administrative service providers;</li>
+    <li>publishers, broadcasters, distributors and production partners;</li>
+    <li>sponsors, suppliers and commercial counterparties where disclosure is authorised and relevant;</li>
+    <li>safeguarding, medical, safety and emergency personnel where appropriate;</li>
+    <li>courts, regulators, public authorities and law-enforcement bodies where disclosure is required or permitted by law;</li>
+    <li>a successor or relevant party involved in a lawful organisational restructuring or transfer; and</li>
+    <li>other recipients where the individual has authorised disclosure or another lawful basis applies.</li>
+  </ul>
 
-      <p>
-        Captions provide a written representation of dialogue and may also identify speakers and relevant non-speech sounds, including music and sound effects.
-      </p>
+  <p>
+    A recipient may act on behalf of <strong>PHRINUSOMYIS™</strong>,
+    independently determine its own processing purposes, or
+    jointly determine relevant purposes and means with
+    <strong>PHRINUSOMYIS™</strong>. The applicable roles and
+    responsibilities are addressed in Section 17.
+  </p>
 
-    </div>
+  <p>
+    Information sharing shall be limited to what is relevant and
+    reasonably necessary for the applicable purpose, subject to
+    legal and operational requirements.
+  </p>
 
-    <div class="spec-box">
-
-      <h3>
-        Subtitles
-      </h3>
-
-      <p>
-        Subtitles present spoken dialogue in written form. They may include translated dialogue where an appropriate translation is available.
-      </p>
-
-    </div>
-
-    <div class="spec-box">
-
-      <h3>
-        Transcripts
-      </h3>
-
-      <p>
-        Transcripts provide a written version of spoken material and may be made available for suitable audio or audiovisual productions.
-      </p>
-
-    </div>
-
-    <div class="spec-box">
-
-      <h3>
-        Language Availability
-      </h3>
-
-      <p>
-        The accessibility features available for an individual production shall be determined by the production and distribution arrangements applicable to that material.
-      </p>
-
-    </div>
-
-  </div>
-
-  <div class="notice">
-
-    <h3>
-      Third-Party Distribution &amp; Availability
-    </h3>
-
-    <p>
-      Where content is distributed through an independent broadcaster, media platform, production partner or other third-party service, accessibility features controlled by that provider remain subject to its facilities, technical capabilities and responsibilities. Information concerning available accessibility features should accurately reflect what has been established for the relevant production.
-    </p>
-
-  </div>
+  <p>
+    Where disclosure requires notice, authorisation, an agreement
+    or a safeguard, the applicable requirement shall be observed.
+  </p>
 
 </section>
 
 <!-- 07 -->
 
 <section
-  class="content-section"
+  class="policy-section"
   id="sec-07"
 >
 
-  <span class="section-number">
-    07 · International and Language Access
+  <span class="policy-number">
+    Section 07
   </span>
 
   <h2>
-    Communication Across Language Communities
+    International Information Transfers
   </h2>
 
   <p>
-    PHRINUSOMYIS™ operates with an international outlook and recognises that its audiences may engage with organisational activities through different languages and communication environments.
+    <strong>Cross-Border Operations. Protection Across Jurisdictions.</strong>
   </p>
 
   <p>
-    Where relevant to an activity, the Organisation may provide or arrange translated information, multilingual materials, subtitles, interpretation or other language-support measures.
+    PHRINUSOMYIS™ conducts activities involving individuals,
+    organisations and service providers in different
+    jurisdictions. These activities may require personal
+    information to be accessed, transferred, stored or processed
+    outside the jurisdiction in which it was collected.
   </p>
 
   <p>
-    Language availability shall be determined according to the activity concerned, the intended audience, the nature and importance of the information and the translation or interpretation arrangements established for that activity.
+    International processing may arise through competition
+    administration, events, professional relationships,
+    communications, media operations, digital infrastructure,
+    service providers and other authorised activities.
   </p>
 
   <p>
-    A translation, subtitle track, multilingual publication or interpretation service shall be represented as available only where it has been provided or confirmed.
+    Where personal information is transferred internationally,
+    PHRINUSOMYIS™ shall apply safeguards appropriate to the
+    circumstances and the law governing the transfer.
   </p>
 
   <p>
-    Where translated material concerns official competition rules, legal information, safety instructions or another governing document, the authoritative version shall be identified or determined according to the applicable official arrangement.
+    These safeguards may include:
+  </p>
+
+  <ul>
+    <li>contractual protections governing the recipient's handling of personal information;</li>
+    <li>recognised international transfer mechanisms;</li>
+    <li>adequacy decisions or equivalent lawful arrangements;</li>
+    <li>security and confidentiality requirements;</li>
+    <li>restrictions on access, use and onward disclosure;</li>
+    <li>assessment of relevant transfer risks; and</li>
+    <li>additional measures required by applicable law.</li>
+  </ul>
+
+  <p>
+    The safeguards applicable to a transfer depend on the
+    originating jurisdiction, receiving jurisdiction, information
+    involved, recipient and governing legal framework.
+  </p>
+
+  <p>
+    International access or processing does not remove the
+    responsibility to handle personal information lawfully and
+    with appropriate protection.
   </p>
 
 </section>
@@ -2300,41 +2747,76 @@ html[dir="rtl"] .content-section h2 {
 <!-- 08 -->
 
 <section
-  class="content-section content-section-dark"
+  class="policy-section policy-section-dark"
   id="sec-08"
 >
 
-  <span class="section-number">
-    08 · Accessibility in Productions and Publications
+  <span class="policy-number">
+    Section 08
   </span>
 
   <h2>
-    Creative and Editorial Consideration
+    Information Retention and Records Management
   </h2>
 
   <p>
-    Accessibility shall be considered, as appropriate to the format and intended use, in the development and presentation of PHRINUSOMYIS™ publications, films, documentaries, programmes, recordings and other creative works.
+    <strong>Purpose-Based Retention. Responsible Recordkeeping.</strong>
+  </p>
+
+  <p>
+    PHRINUSOMYIS™ retains personal information only for as long
+    as reasonably necessary for the purposes for which it was
+    obtained and for any additional period supported by an
+    appropriate legal, regulatory, contractual or other lawful
+    basis.
+  </p>
+
+  <p>
+    Retention periods may differ according to the information and
+    activity concerned.
   </p>
 
   <p>
     Relevant considerations may include:
   </p>
 
-  <ul class="viewing-list">
-    <li>Caption and subtitle provision.</li>
-    <li>Readable presentation of essential information.</li>
-    <li>Appropriate treatment of relevant visual and audio information.</li>
-    <li>Alternative textual information where suitable.</li>
-    <li>Accessibility considerations during production and editorial planning.</li>
-    <li>Accurate communication of available accessibility features.</li>
+  <ul>
+    <li>the purpose for which the information was collected;</li>
+    <li>the duration of the relevant relationship or engagement;</li>
+    <li>competition, event, participation and accreditation requirements;</li>
+    <li>contractual, financial, employment and administrative obligations;</li>
+    <li>applicable limitation periods;</li>
+    <li>safeguarding, safety and accountability requirements;</li>
+    <li>regulatory and recordkeeping obligations;</li>
+    <li>the need to establish, exercise or defend legal claims; and</li>
+    <li>the preservation of official or historical sporting records where continued retention has an appropriate legal basis, legitimate archival purpose or other lawful justification.</li>
   </ul>
 
   <p>
-    The measures appropriate to an individual work shall reflect its format, purpose, audience, production requirements and method of distribution.
+    The designation of information as an official, historical or
+    archival record does not, by itself, authorise indefinite
+    retention of identifiable personal information.
   </p>
 
   <p>
-    Where a production or publication involves independent broadcasters, publishers, distributors, production companies or other rights holders, accessibility responsibilities shall be determined according to the authority of the parties, applicable agreements and governing requirements.
+    Where personal information is no longer required and no
+    lawful basis for continued retention applies, it may be
+    deleted, anonymised, securely destroyed or otherwise disposed
+    of according to appropriate records-management procedures.
+  </p>
+
+  <p>
+    Certain records may remain necessary after an event,
+    competition, transaction or relationship has ended. Continued
+    retention shall be assessed according to the purpose of the
+    record and the justification supporting it.
+  </p>
+
+  <p>
+    Information lawfully anonymised so that it no longer
+    identifies or is reasonably linkable to an individual may be
+    retained for statistical, analytical, historical or
+    administrative purposes, subject to applicable law.
   </p>
 
 </section>
@@ -2342,40 +2824,68 @@ html[dir="rtl"] .content-section h2 {
 <!-- 09 -->
 
 <section
-  class="content-section"
+  class="policy-section"
   id="sec-09"
 >
 
-  <span class="section-number">
-    09 · Reasonable Adjustments and Individual Requirements
+  <span class="policy-number">
+    Section 09
   </span>
 
   <h2>
-    Individual Consideration
+    Information Security and Protection
   </h2>
 
   <p>
-    PHRINUSOMYIS™ recognises that general accessibility arrangements may not address the circumstances of every individual.
+    <strong>Confidentiality. Integrity. Appropriate Access.</strong>
   </p>
 
   <p>
-    Requests for reasonable adjustments relating to an activity within the Organisation's responsibility shall be considered according to the circumstances concerned, the nature of the request, available facilities, operational requirements, safety considerations and applicable law.
+    PHRINUSOMYIS™ protects personal information against
+    unauthorised access, acquisition, disclosure, alteration,
+    destruction, loss and misuse through safeguards appropriate to
+    the information, systems and associated risks.
   </p>
 
   <p>
-    A request may concern sporting participation, event attendance, communication, physical access or another matter directly connected with an organisational activity.
+    Safeguards may include:
+  </p>
+
+  <ul>
+    <li>access controls based on legitimate organisational responsibilities;</li>
+    <li>confidentiality and information-handling requirements;</li>
+    <li>security controls for systems, devices and information repositories;</li>
+    <li>protections for information during transmission and storage;</li>
+    <li>authentication and account-security measures;</li>
+    <li>assessment and review of security arrangements;</li>
+    <li>monitoring intended to identify misuse, attacks or system failures;</li>
+    <li>incident-identification and response procedures;</li>
+    <li>personnel awareness and information-security responsibilities;</li>
+    <li>secure retention and disposal procedures; and</li>
+    <li>appropriate security requirements for service providers.</li>
+  </ul>
+
+  <p>
+    Personnel and authorised service providers with access to
+    personal information are expected to handle it in accordance
+    with their responsibilities, applicable agreements and
+    governing law.
   </p>
 
   <p>
-    Consideration of an individual request shall take account of both the requirement identified and the authority of PHRINUSOMYIS™ over the activity, facility, service or arrangement concerned.
+    Where a personal-data breach or security incident occurs,
+    PHRINUSOMYIS™ shall assess the incident and take the
+    measures required by applicable law. These may include
+    mitigation, investigation, documentation and notification to
+    affected individuals, regulators or other appropriate parties
+    where required.
   </p>
 
   <p>
-    Where responsibility rests with a venue operator, broadcaster, ticketing provider, event partner or other independent party, the matter may need to be directed to the party responsible.
-  </p>
-
-  <p>
-    Submission of a request does not, by itself, establish entitlement to a particular arrangement or confirm that the requested measure can be provided. Each request shall be considered according to the applicable circumstances and requirements.
+    No method of storage, transmission or security protection can
+    eliminate every risk. The Organisation therefore maintains
+    safeguards designed to provide protection appropriate to the
+    information and circumstances.
   </p>
 
 </section>
@@ -2383,40 +2893,81 @@ html[dir="rtl"] .content-section h2 {
 <!-- 10 -->
 
 <section
-  class="content-section content-section-gold"
+  class="policy-section policy-section-gold"
   id="sec-10"
 >
 
-  <span class="section-number">
-    10 · Host Venues and External Partners
+  <span class="policy-number">
+    Section 10
   </span>
 
   <h2>
-    Responsibility and Coordination
+    Cookies and Similar Technologies
   </h2>
 
   <p>
-    PHRINUSOMYIS™ recognises that the accessibility of an organisational activity may depend in part on facilities, services and operational arrangements controlled by independent parties.
+    <strong>Digital Technologies. Transparency. User Choice.</strong>
   </p>
 
   <p>
-    These parties may include host venues, stadium operators, event contractors, transport providers, broadcasters, ticketing providers, production partners and other service providers.
+    This section concerns cookies and comparable technologies used
+    in connection with <strong>PHRINUSOMYIS™</strong> digital
+    services. Other processing arising from the use of digital
+    services is addressed in Section 11.
   </p>
 
   <p>
-    Each party remains responsible for accessibility matters falling within its authority and for obligations imposed upon it by applicable law, contract or other governing arrangements.
+    The official <strong>PHRINUSOMYIS™</strong> website, mobile
+    application and related services may use cookies, software
+    development kits, pixels, tags, scripts, local storage and
+    similar technologies.
   </p>
 
   <p>
-    PHRINUSOMYIS™ shall address accessibility matters falling within its own authority and, where appropriate, coordinate with relevant parties concerning arrangements affecting the delivery of an organisational activity.
+    Depending on their function, these technologies may be used to:
+  </p>
+
+  <ul>
+    <li>maintain essential service functions;</li>
+    <li>support authentication, security and fraud prevention;</li>
+    <li>remember settings and preferences;</li>
+    <li>maintain sessions and account functionality;</li>
+    <li>measure performance and diagnose technical problems;</li>
+    <li>understand interaction with digital services;</li>
+    <li>support analytics and content delivery;</li>
+    <li>administer communications and user preferences; and</li>
+    <li>support advertising or related functions where used and lawfully permitted.</li>
+  </ul>
+
+  <p>
+    Some technologies may be necessary for the operation or
+    security of a service. Others may require consent or provide
+    an opt-out right under applicable law.
   </p>
 
   <p>
-    The involvement of PHRINUSOMYIS™ in an activity does not transfer to the Organisation the independent legal or operational responsibilities of a venue, provider, partner or other third party.
+    Where consent is legally required, the relevant technologies
+    shall be managed in accordance with applicable consent
+    requirements. Where applicable law provides an opt-out or
+    similar choice, an appropriate mechanism shall be made
+    available.
   </p>
 
   <p>
-    Equally, the involvement of an external party does not remove responsibilities that properly remain with PHRINUSOMYIS™.
+    Individuals may also be able to manage particular technologies
+    through their browser, device, application or service
+    settings.
+  </p>
+
+  <p>
+    Restricting or disabling a technology may affect functions
+    that depend on it.
+  </p>
+
+  <p>
+    Additional information concerning technologies used by a
+    particular service may be provided through a separate Cookie
+    Policy, consent interface or service-specific notice.
   </p>
 
 </section>
@@ -2424,46 +2975,89 @@ html[dir="rtl"] .content-section h2 {
 <!-- 11 -->
 
 <section
-  class="content-section"
+  class="policy-section"
   id="sec-11"
 >
 
-  <span class="section-number">
-    11 · Safety, Emergency and Operational Access
+  <span class="policy-number">
+    Section 11
   </span>
 
   <h2>
-    Safe and Appropriate Arrangements
+    Digital Services and Electronic Communications
   </h2>
 
   <p>
-    Accessibility and safety shall be considered together in the planning and administration of organisational activities.
+    <strong>Official Digital Channels. Service Administration.</strong>
   </p>
 
   <p>
-    According to the activity concerned, planning may address:
+    PHRINUSOMYIS™ operates digital channels through which
+    individuals may access organisational information, communicate
+    with the Organisation and use authorised services.
   </p>
 
-  <ul class="viewing-list">
-    <li>Accessible emergency information.</li>
-    <li>Emergency routes and evacuation arrangements.</li>
-    <li>Movement through designated areas.</li>
-    <li>Assistance procedures.</li>
-    <li>Clear emergency announcements.</li>
-    <li>Venue-specific requirements.</li>
-    <li>Coordination with responsible venue, safety and emergency personnel.</li>
+  <p>
+    These services may include:
+  </p>
+
+  <ul>
+    <li>the official PHRINUSOMYIS™ website;</li>
+    <li>the official PHRINUSOMYIS™ mobile application;</li>
+    <li>account and registration services;</li>
+    <li>electronic forms and correspondence;</li>
+    <li>ticketing and event-related services;</li>
+    <li>official social-media channels;</li>
+    <li>audiovisual and publication services; and</li>
+    <li>other authorised digital platforms.</li>
   </ul>
 
   <p>
-    Safety arrangements shall be determined by the nature and location of the activity, applicable requirements, responsible authorities and operational arrangements in force.
+    When an individual uses a digital service, PHRINUSOMYIS™ or
+    an authorised provider may process information necessary for
+    its provision, administration, security and maintenance.
   </p>
 
   <p>
-    Accessibility measures shall be implemented consistently with legitimate safety requirements.
+    Depending on the service, this information may include:
+  </p>
+
+  <ul>
+    <li>internet protocol addresses and connection information;</li>
+    <li>browser, operating-system and device information;</li>
+    <li>device and service identifiers;</li>
+    <li>pages, content and services requested;</li>
+    <li>dates, times and records of access;</li>
+    <li>account, registration and authentication information;</li>
+    <li>application interactions and technical events;</li>
+    <li>diagnostic, performance and error information;</li>
+    <li>security and fraud-prevention records; and</li>
+    <li>information supplied through forms, messages and other interactions.</li>
+  </ul>
+
+  <p>
+    Electronic communications may be retained where reasonably
+    necessary for correspondence management, organisational
+    administration, contractual responsibilities, legal compliance
+    or recordkeeping.
   </p>
 
   <p>
-    No emergency or accessibility arrangement shall be represented as available unless its provision has been established or confirmed by the party responsible for it.
+    Digital services may rely on external infrastructure and
+    service providers. Their roles and responsibilities depend
+    on the processing they perform, the authority under which
+    they act, their contractual arrangements and applicable law.
+  </p>
+
+  <p>
+    Information submitted directly to an independent digital
+    platform may also be governed by that platform's own terms
+    and privacy practices.
+  </p>
+
+  <p>
+    Processing performed through cookies and similar technologies
+    is addressed in Section 10.
   </p>
 
 </section>
@@ -2471,50 +3065,84 @@ html[dir="rtl"] .content-section h2 {
 <!-- 12 -->
 
 <section
-  class="content-section content-section-dark"
+  class="policy-section policy-section-dark"
   id="sec-12"
 >
 
-  <span class="section-number">
-    12 · Accessibility Enquiries, Requests and Feedback
+  <span class="policy-number">
+    Section 12
   </span>
 
   <h2>
-    Organisational Correspondence
+    Publications, Editorial and Media Activities
   </h2>
 
   <p>
-    Accessibility-related enquiries, requests and feedback concerning activities within the responsibility of <strong>PHRINUSOMYIS™</strong> may be directed to the Organisation through its official correspondence channels.
+    <strong>Editorial Responsibility. Media Records. Authorised Publication.</strong>
   </p>
 
   <p>
-    Correspondence may concern:
+    PHRINUSOMYIS™ produces and distributes official
+    communications, editorial material, publications and
+    audiovisual works connected with its sporting and
+    institutional activities.
   </p>
 
-  <ul class="viewing-list">
-    <li>Confirmed accessibility arrangements.</li>
-    <li>Event and spectator access.</li>
-    <li>Participation requirements.</li>
-    <li>Captions, subtitles and language resources.</li>
-    <li>Reasonable adjustments.</li>
-    <li>Barriers affecting access or participation.</li>
-    <li>Accessibility arrangements associated with an organisational activity.</li>
+  <p>
+    These activities may include PHRINUSOMYIS™ Magazine, official
+    news services, reports, interviews, event coverage,
+    photography, recordings, features, documentaries, programmes
+    and other authorised productions.
+  </p>
+
+  <p>
+    For these purposes, the Organisation may collect, create,
+    receive, record, retain, use or publish:
+  </p>
+
+  <ul>
+    <li>names, professional titles and relevant biographical information;</li>
+    <li>photographs, images, likenesses and video recordings;</li>
+    <li>interviews, statements, quotations and recorded contributions;</li>
+    <li>audio recordings and other audiovisual material;</li>
+    <li>editorial submissions, correspondence and supporting documents;</li>
+    <li>competition, event and sporting information relevant to publication; and</li>
+    <li>other material supplied or created for an authorised editorial or media purpose.</li>
   </ul>
 
   <p>
-    Correspondence should identify the competition, event, production, publication or other activity concerned and provide sufficient information for the matter to be understood and directed appropriately.
+    Personal information may be used or published where an
+    appropriate legal basis, valid authorisation, contractual
+    arrangement or other lawful justification exists.
   </p>
 
   <p>
-    Where a matter falls within the responsibility of a venue, service provider, broadcaster, platform or other independent party, PHRINUSOMYIS™ may identify or direct the matter to the appropriate responsible party where practicable.
+    Editorial and media activities shall take account of
+    applicable privacy and publicity rights, safeguarding
+    considerations, editorial responsibilities and other legal
+    requirements.
   </p>
 
   <p>
-    The Organisation shall consider matters within its authority according to their circumstances, applicable arrangements and legal requirements.
+    Submitting material does not guarantee its acceptance,
+    selection or publication. PHRINUSOMYIS™ may evaluate
+    submissions according to editorial standards, relevance,
+    suitability, authorisation and production requirements.
   </p>
 
   <p>
-    Feedback concerning accessibility may also inform the Organisation's review of future policies, planning and operational arrangements.
+    Where broadcasters, publishers, photographers, production
+    companies, distributors or other media partners participate
+    in an activity, their respective responsibilities shall be
+    determined by their roles, authority, agreements and
+    applicable law.
+  </p>
+
+  <p>
+    Requests concerning published personal information shall be
+    assessed in light of applicable privacy rights, freedom of
+    expression, editorial responsibilities, recordkeeping
+    obligations and other relevant legal considerations.
   </p>
 
 </section>
@@ -2522,44 +3150,575 @@ html[dir="rtl"] .content-section h2 {
 <!-- 13 -->
 
 <section
-  class="content-section"
+  class="policy-section"
   id="sec-13"
 >
 
-  <span class="section-number">
-    13 · Administration, Application and Review
+  <span class="policy-number">
+    Section 13
   </span>
 
   <h2>
-    Organisational Responsibility
+    Sports Competitions, Events and Participation
   </h2>
 
   <p>
-    This policy establishes the general institutional position of PHRINUSOMYIS™ concerning accessibility and inclusive participation across its organisational activities.
+    <strong>Sporting Administration. Participation Records. Event Responsibility.</strong>
   </p>
 
   <p>
-    Its implementation may be supported by competition regulations, event-specific accessibility arrangements, operational procedures, venue requirements, production agreements and other governing documents.
+    The administration of sports competitions, events and
+    related activities may require PHRINUSOMYIS™ to process
+    information concerning athletes, teams, officials, coaches,
+    technical personnel, representatives, spectators and other
+    participants.
   </p>
 
   <p>
-    Individual activities may require separate or additional accessibility provisions according to their nature, location, scale, facilities, audience and operational requirements.
+    Depending on the activity, this information may include:
+  </p>
+
+  <ul>
+    <li>identity and contact information;</li>
+    <li>sporting registration and eligibility information;</li>
+    <li>team, club and representative affiliations;</li>
+    <li>professional qualifications and sporting credentials;</li>
+    <li>accreditation, appointment and participation records;</li>
+    <li>competition entries, results and official sporting records;</li>
+    <li>ticketing, event attendance and access information;</li>
+    <li>photographs, interviews and authorised recordings;</li>
+    <li>accessibility and participation requirements; and</li>
+    <li>information required for safety, safeguarding and operational administration.</li>
+  </ul>
+
+  <p>
+    Personal information may be used to process competition
+    entries, verify participation requirements, coordinate sporting
+    operations, maintain official records, communicate relevant
+    information and meet applicable safety, regulatory and legal
+    responsibilities.
   </p>
 
   <p>
-    Where a specific regulation, agreement or legally controlling instrument establishes particular accessibility responsibilities or requirements, that instrument shall govern the relevant matter.
+    Competition regulations, registration documents,
+    participation conditions, event notices and other governing
+    instruments may contain additional privacy information
+    relevant to a particular activity.
   </p>
 
   <p>
-    PHRINUSOMYIS™ may review, revise or replace this policy as its activities, operations, responsibilities and applicable requirements develop.
+    Where an independent venue, ticketing provider, event
+    contractor, governing body or other external organisation
+    participates in a competition or event, that party may handle
+    personal information according to its respective role and
+    lawful authority.
   </p>
 
   <p>
-    Amendments shall take effect in accordance with the effective date established for the revised policy and any applicable legal requirements.
+    Registration, attendance or participation does not make
+    personal information available for unrestricted use.
+  </p>
+
+</section>
+
+<!-- 14 -->
+
+<section
+  class="policy-section policy-section-gold"
+  id="sec-14"
+>
+
+  <span class="policy-number">
+    Section 14
+  </span>
+
+  <h2>
+    Children's Privacy and Protection
+  </h2>
+
+  <p>
+    <strong>Additional Care. Appropriate Authorisation. Safeguarding.</strong>
   </p>
 
   <p>
-    The official version in force constitutes the Organisation's current published position on the matters addressed by this policy.
+    PHRINUSOMYIS™ recognises that children's personal
+    information requires particular care.
+  </p>
+
+  <p>
+    Where an activity involves a child, personal information
+    shall be handled in accordance with applicable age
+    requirements, parental or guardian authorisation requirements,
+    safeguarding provisions and other protections established by
+    governing law.
+  </p>
+
+  <p>
+    Depending on the jurisdiction, service and activity,
+    parental or legal-guardian authorisation may be required
+    before specified personal information is collected, used or
+    disclosed.
+  </p>
+
+  <p>
+    Where authorisation is required, PHRINUSOMYIS™ shall address
+    that requirement before undertaking the relevant processing,
+    subject to any exception recognised by law.
+  </p>
+
+  <p>
+    Information concerning a child shall be limited to what is
+    reasonably necessary for the relevant participation, service,
+    safeguarding, safety, communication or administrative purpose.
+  </p>
+
+  <p>
+    Where PHRINUSOMYIS™ operates an online service directed to
+    children, or knowingly processes children's personal
+    information in circumstances governed by children's privacy
+    legislation, the Organisation shall apply the notices,
+    authorisations, security measures, retention requirements
+    and individual or parental rights required by applicable law.
+  </p>
+
+  <p>
+    A parent, legal guardian or other authorised person who
+    believes that a child's personal information has been
+    handled improperly may contact PHRINUSOMYIS™ through its
+    official privacy correspondence channel.
+  </p>
+
+</section>
+
+<!-- 15 -->
+
+<section
+  class="policy-section"
+  id="sec-15"
+>
+
+  <span class="policy-number">
+    Section 15
+  </span>
+
+  <h2>
+    Individual Privacy Rights and Requests
+  </h2>
+
+  <p>
+    <strong>Jurisdiction-Specific Rights. Proper Consideration. Lawful Response.</strong>
+  </p>
+
+  <p>
+    Privacy rights differ between jurisdictions. Depending on the
+    law applicable to the individual, the processing activity and
+    PHRINUSOMYIS™, one or more of the following rights may be
+    available.
+  </p>
+
+  <p>
+    An individual may have the right to:
+  </p>
+
+  <ul>
+    <li>receive information about relevant processing activities;</li>
+    <li>request confirmation that personal information concerning them is being processed;</li>
+    <li>request access to eligible personal information;</li>
+    <li>request correction of inaccurate or incomplete information;</li>
+    <li>request deletion where applicable law provides that right;</li>
+    <li>request restriction of particular processing;</li>
+    <li>object to processing in circumstances recognised by law;</li>
+    <li>request a portable copy of eligible information;</li>
+    <li>withdraw consent where consent is the applicable legal basis;</li>
+    <li>object to or opt out of direct marketing;</li>
+    <li>opt out of certain sales, sharing, targeted advertising or profiling where applicable;</li>
+    <li>limit particular uses or disclosures of sensitive information where applicable;</li>
+    <li>request information concerning specified recipients, disclosures or processing activities where provided by law;</li>
+    <li>request review or appeal of a decision concerning a privacy request where such a right exists;</li>
+    <li>receive information about qualifying automated decision-making or profiling where required; and</li>
+    <li>lodge a complaint with a competent privacy or data-protection authority.</li>
+  </ul>
+
+  <p>
+    The inclusion of a right in this Policy does not mean that it
+    applies in every jurisdiction or to every processing
+    activity. Its availability, scope, conditions and exercise
+    shall be determined by applicable law.
+  </p>
+
+  <p>
+    PHRINUSOMYIS™ may request information reasonably necessary
+    to verify identity, establish authority and protect personal
+    information against unauthorised access or disclosure.
+  </p>
+
+  <p>
+    An authorised representative may submit a request on an
+    individual's behalf where permitted by law. Evidence of
+    authority may be required.
+  </p>
+
+  <p>
+    Eligible requests shall be assessed according to the
+    request, information involved, applicable legal requirements
+    and recognised exceptions.
+  </p>
+
+  <p>
+    PHRINUSOMYIS™ shall respond within the period required by
+    applicable law.
+  </p>
+
+  <p>
+    Where a request is refused or restricted in whole or in part,
+    the Organisation shall provide any explanation, information
+    or review procedure required by governing law.
+  </p>
+
+  <p>
+    The lawful exercise of a privacy right shall not, by itself,
+    result in unlawful discrimination or retaliation.
+  </p>
+
+</section>
+
+<!-- 16 -->
+
+<section
+  class="policy-section policy-section-dark"
+  id="sec-16"
+>
+
+  <span class="policy-number">
+    Section 16
+  </span>
+
+  <h2>
+    Personnel, Professional and Commercial Relationships
+  </h2>
+
+  <p>
+    <strong>Organisational Engagement. Professional Information. Commercial Administration.</strong>
+  </p>
+
+  <p>
+    PHRINUSOMYIS™ may process personal information concerning
+    individuals involved in its employment, professional,
+    administrative and commercial activities.
+  </p>
+
+  <p>
+    These individuals may include employees, applicants,
+    officials, consultants, contractors, advisers,
+    representatives, suppliers, sponsors, commercial partners
+    and service providers.
+  </p>
+
+  <p>
+    Information handled in these relationships may include:
+  </p>
+
+  <ul>
+    <li>identity and contact information;</li>
+    <li>professional history, qualifications and experience;</li>
+    <li>employment, application and appointment records;</li>
+    <li>organisational affiliations and responsibilities;</li>
+    <li>contractual and transaction records;</li>
+    <li>payment and financial-administration information;</li>
+    <li>correspondence and engagement history;</li>
+    <li>compliance, verification and due-diligence information; and</li>
+    <li>other information relevant to the relationship.</li>
+  </ul>
+
+  <p>
+    Information may be used for recruitment, appointment,
+    employment administration, contract management, supplier
+    administration, professional communication, payment
+    processing, legal compliance, financial recordkeeping and
+    the administration of organisational relationships.
+  </p>
+
+  <p>
+    Where a relationship is governed by a recruitment notice,
+    employment notice, contract, confidentiality agreement or
+    separate privacy notice, that instrument may establish
+    additional requirements.
+  </p>
+
+  <p>
+    PHRINUSOMYIS™ shall process information in these
+    relationships according to the defined purpose,
+    responsibilities of the parties and applicable law.
+  </p>
+
+</section>
+
+<!-- 17 -->
+
+<section
+  class="policy-section"
+  id="sec-17"
+>
+
+  <span class="policy-number">
+    Section 17
+  </span>
+
+  <h2>
+    External Organisations and Independent Services
+  </h2>
+
+  <p>
+    <strong>Processing Roles. Defined Responsibilities. External Relationships.</strong>
+  </p>
+
+  <p>
+    Activities connected with PHRINUSOMYIS™ may involve external
+    organisations whose responsibilities differ according to the
+    processing they undertake.
+  </p>
+
+  <p>
+    A party's description as a provider, partner, contractor or
+    commercial participant does not, by itself, determine its
+    legal role. That role depends on the processing performed,
+    the purposes and means determined by the parties, their
+    authority and applicable law.
+  </p>
+
+  <h3>Service Providers and Processors</h3>
+  <p>
+    An external organisation may process personal information on
+    behalf of PHRINUSOMYIS™ and under the Organisation's
+    applicable instructions.
+  </p>
+  <p>
+    These organisations may provide hosting, technology,
+    communications, security, administrative, payment,
+    registration, production, event or other operational services.
+  </p>
+  <p>
+    Where an external organisation acts as a processor, service
+    provider or equivalent under applicable law, its processing
+    shall be governed by the requirements applicable to that
+    role. These may include contractual obligations, documented
+    processing instructions, confidentiality, security
+    requirements, restrictions on use and obligations concerning
+    the return or deletion of information.
+  </p>
+
+  <h3>Independent Controllers and Independent Organisations</h3>
+  <p>
+    An external organisation may determine its own purposes and
+    means for processing personal information in connection with
+    an activity involving PHRINUSOMYIS™.
+  </p>
+  <p>
+    Such organisations may include venue operators, ticketing
+    providers, broadcasters, publishers, payment providers or
+    other parties processing information under their own authority.
+  </p>
+  <p>
+    Where an organisation acts independently, it remains
+    responsible for processing within its authority and for
+    complying with the privacy and data-protection obligations
+    applicable to that processing.
+  </p>
+
+  <h3>Joint Controllers and Joint Processing Arrangements</h3>
+  <p>
+    In some circumstances, PHRINUSOMYIS™ and another
+    organisation may jointly determine relevant purposes and
+    means of processing.
+  </p>
+  <p>
+    Where applicable law recognises the parties as joint
+    controllers or an equivalent relationship, their
+    responsibilities shall be established in accordance with
+    the governing legal requirements and the nature of the joint
+    processing.
+  </p>
+  <p>
+    Any required arrangement concerning individual rights,
+    transparency, security or other responsibilities shall be
+    established as required by applicable law.
+  </p>
+  <p>
+    Joint involvement in an activity does not mean that every
+    processing operation undertaken by the parties is joint.
+  </p>
+
+  <h3>External Websites, Platforms and Services</h3>
+  <p>
+    Official PHRINUSOMYIS™ channels may contain references or
+    links to independent websites, platforms and services.
+  </p>
+  <p>
+    Information submitted directly to an independent service is
+    subject to that service's own processing practices and
+    privacy terms to the extent that it acts independently.
+  </p>
+  <p>
+    The involvement of an external organisation does not remove
+    responsibilities that remain with PHRINUSOMYIS™. Equally,
+    the Organisation does not assume responsibility for
+    processing independently determined and conducted by another
+    organisation merely because that organisation participates in
+    or supports a PHRINUSOMYIS™ activity.
+  </p>
+
+</section>
+
+<!-- 18 -->
+
+<section
+  class="policy-section policy-section-gold"
+  id="sec-18"
+>
+
+  <span class="policy-number">
+    Section 18
+  </span>
+
+  <h2>
+    Administration, Amendments and Application
+  </h2>
+
+  <p>
+    <strong>Policy Administration. Institutional Accountability.</strong>
+  </p>
+
+  <p>
+    This Privacy Policy establishes the general institutional
+    position of PHRINUSOMYIS™ concerning the handling and
+    protection of personal information.
+  </p>
+
+  <p>
+    Its application may be supported by specific privacy
+    notices, competition regulations, registration documents,
+    event conditions, employment notices, contractual provisions,
+    records-management procedures and information-security
+    measures.
+  </p>
+
+  <p>
+    Requirements may differ according to the activity,
+    individuals and information involved, the parties
+    responsible and governing law.
+  </p>
+
+  <p>
+    Where a specific legal requirement, privacy notice, contract
+    or legally controlling instrument applies to a processing
+    activity, it shall govern that activity to the extent of its
+    application.
+  </p>
+
+  <p>
+    PHRINUSOMYIS™ may review, amend, replace or withdraw this
+    Policy to reflect changes in applicable law, organisational
+    operations, technology and information-handling practices.
+  </p>
+
+  <p>
+    Where an amendment requires notice, consultation,
+    authorisation or consent, the applicable requirements shall
+    be observed.
+  </p>
+
+  <p>
+    Material changes may be communicated through appropriate
+    organisational channels. The effective date displayed at the
+    beginning of this Policy identifies the date from which the
+    published version applies.
+  </p>
+
+  <p>
+    Nothing in this Policy removes or restricts a right or
+    obligation arising under mandatory privacy or
+    data-protection law.
+  </p>
+
+</section>
+
+<!-- 19 -->
+
+<section
+  class="policy-section"
+  id="sec-19"
+>
+
+  <span class="policy-number">
+    Section 19
+  </span>
+
+  <h2>
+    Privacy Enquiries and Official Correspondence
+  </h2>
+
+  <p>
+    <strong>Privacy Matters. Organisational Correspondence.</strong>
+  </p>
+
+  <p>
+    Questions, requests, complaints and concerns relating to
+    this Policy or the handling of personal information may be
+    submitted through the official <strong>PHRINUSOMYIS™</strong>
+    privacy correspondence channel.
+  </p>
+
+  <p>
+    A privacy communication should, where possible:
+  </p>
+
+  <ul>
+    <li>identify the person making the enquiry;</li>
+    <li>explain the nature of the request or concern;</li>
+    <li>identify the relevant activity, service or relationship;</li>
+    <li>provide sufficient information for the matter to be located and assessed; and</li>
+    <li>include evidence of authority where submitted by a representative.</li>
+  </ul>
+
+  <p>
+    Individuals should avoid including unnecessary sensitive
+    information in an initial enquiry.
+  </p>
+
+  <p>
+    Where identity verification or additional information is
+    reasonably necessary, <strong>PHRINUSOMYIS™</strong> may
+    request it through an appropriate communication channel.
+  </p>
+
+  <p>
+    Privacy enquiries and requests shall be considered according
+    to their subject matter, the information involved, the
+    Organisation's responsibilities and applicable legal
+    requirements.
+  </p>
+
+  <h3>Official Correspondence</h3>
+  <p>
+    Privacy enquiries, individual-rights requests and other
+    matters concerning this Policy may be submitted to:
+  </p>
+
+  <div class="policy-note">
+
+    <p>
+      <strong>Organisation:</strong> PHRINUSOMYIS™<br>
+      <strong>Privacy Correspondence:</strong> info@phrinusomyis.com<br>
+      <strong>Document Reference:</strong> PP/01
+    </p>
+
+  </div>
+
+  <p>
+    Where applicable law provides a right to complain to a
+    competent privacy or data-protection authority, an
+    individual may exercise that right independently of contacting
+    PHRINUSOMYIS™.
   </p>
 
 </section>
@@ -2567,92 +3726,100 @@ html[dir="rtl"] .content-section h2 {
 <!-- FINAL DECLARATION -->
 
 <section
-  class="content-section content-section-gold"
+  class="policy-section policy-section-dark"
   id="final-declaration"
 >
 
-  <span class="section-number">
+  <span class="policy-number">
     Final Declaration
   </span>
 
   <h2>
-    Access. Dignity. Equal Consideration. Sporting Participation. Inclusive Events. Responsible Communication.
+    Final Declaration
   </h2>
 
   <p>
-    PHRINUSOMYIS™ regards accessibility as an <strong>integral consideration</strong> in the planning, administration and presentation of its sporting, institutional, creative and commercial activities.
+    <strong>Privacy. Confidentiality. Security. Accountability. Institutional Responsibility.</strong>
   </p>
 
   <p>
-    Accessibility extends beyond physical entry. It concerns the ability of individuals to receive information, navigate environments, participate in activities and experience organisational properties with dignity and appropriate consideration.
+    PHRINUSOMYIS™ regards the responsible handling and
+    protection of personal information as an integral part of
+    its sporting, institutional, professional, commercial,
+    editorial and digital activities.
   </p>
 
   <p>
-    The Organisation's approach is guided by respect for individual dignity and independence, recognition of different access requirements, responsible consideration of reasonable adjustments and the reduction of avoidable barriers within its authority.
+    The Organisation's approach is guided by lawful and
+    transparent processing, defined purposes, appropriate
+    security, respect for individual privacy rights and
+    accountability for processing within its authority.
   </p>
 
   <p>
-    Accessibility arrangements shall be administered according to the nature and circumstances of each activity, the responsibilities of the parties involved, applicable safety and operational requirements and governing law.
-  </p>
-
-  <p>
-    PHRINUSOMYIS™ shall continue to consider accessibility as its activities, events, productions and organisational responsibilities develop.
+    Personal information entrusted to PHRINUSOMYIS™ shall be
+    handled according to the purpose for which it is required,
+    the nature of the relationship, the responsibilities of the
+    parties and the legal requirements governing the relevant
+    activity.
   </p>
 
 </section>
 
 </article>
 
-<!-- OFFICIAL ORGANISATIONAL ENQUIRIES -->
+<!-- ========================================
+     CONTACT
+========================================= -->
 
-<section
-  class="app-card contact-card"
-  id="contact"
->
+<section class="app-card contact-card" id="contact-card">
 
   <span class="section-label">
-    OFFICIAL ORGANISATIONAL ENQUIRIES
+    <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+    Official Correspondence
   </span>
 
   <h2>
-    Accessibility and Inclusive Participation
+    COMMANDING THE WORLD STAGE™
   </h2>
 
   <p>
-    Matters concerning accessibility arrangements, inclusive participation, event access, spectator requirements, reasonable adjustments, captions, subtitles, language resources and other accessibility matters may be directed to PHRINUSOMYIS™ through its official organisational correspondence channels.
+    For privacy enquiries, individual-rights requests or matters
+    concerning the handling of personal information, contact
+    PHRINUSOMYIS™ through its official correspondence channel.
   </p>
 
   <a
     class="app-button"
-    href="mailto:info@phrinusomyis.com?subject=Accessibility%20and%20Inclusive%20Participation"
-    aria-label="Send an official organisational enquiry regarding Accessibility and Inclusive Participation"
+    href="mailto:info@phrinusomyis.com?subject=Privacy%20Policy%20Enquiry%20(PP/01)"
+    data-app-link="internal"
   >
-
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-      <rect x="2.5" y="4.5" width="19" height="15" rx="1"></rect>
-      <path d="m3 6 9 7 9-7"></path>
-    </svg>
-
-    Official Organisational Enquiries
-
+    info@phrinusomyis.com
   </a>
 
 </section>
 
-<!-- ORGANISATION INFORMATION -->
+<!-- ========================================
+     CLOSING
+========================================= -->
 
-<section class="app-card app-information" id="org-info">
+<section class="app-card closing-card" id="closing-section">
 
-  <p class="section-label">
-    <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>
-  </p>
+  <span class="section-label">
+    <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+    Privacy
+  </span>
 
-  <h2 class="section-heading">
-    PHRINUSOMYIS™
+  <h2>
+    Privacy. Confidentiality. Security. Accountability. Institutional Responsibility.
   </h2>
 
+  <p>
+    Official organisational policy of PHRINUSOMYIS™ · Document Reference PP/01 · Effective 7 December 2026.
+  </p>
+
   <span class="app-motto">
-    COMMANDING THE WORLD STAGE™
+    Commanding the World Stage™
   </span>
 
 </section>
@@ -2669,68 +3836,36 @@ html[dir="rtl"] .content-section h2 {
     </div>
 
     <div class="more-drawer-sections-grid" id="drawerSectionsGrid">
-      <button type="button" class="more-section-btn" data-drawer-target="overview">
-        <span>Overview</span>
-        <span class="more-section-chevron">›</span>
-      </button>
       <button type="button" class="more-section-btn" data-drawer-target="sec-01">
-        <span>01 · Principles</span>
+        <span>01 · Framework</span>
         <span class="more-section-chevron">›</span>
       </button>
       <button type="button" class="more-section-btn" data-drawer-target="sec-02">
-        <span>02 · Sporting</span>
-        <span class="more-section-chevron">›</span>
-      </button>
-      <button type="button" class="more-section-btn" data-drawer-target="sec-03">
-        <span>03 · Competitions</span>
+        <span>02 · Information</span>
         <span class="more-section-chevron">›</span>
       </button>
       <button type="button" class="more-section-btn" data-drawer-target="sec-04">
-        <span>04 · Spectators</span>
-        <span class="more-section-chevron">›</span>
-      </button>
-      <button type="button" class="more-section-btn" data-drawer-target="sec-05">
-        <span>05 · Communication</span>
+        <span>04 · Use</span>
         <span class="more-section-chevron">›</span>
       </button>
       <button type="button" class="more-section-btn" data-drawer-target="sec-06">
-        <span>06 · Audiovisual</span>
-        <span class="more-section-chevron">›</span>
-      </button>
-      <button type="button" class="more-section-btn" data-drawer-target="sec-07">
-        <span>07 · Languages</span>
-        <span class="more-section-chevron">›</span>
-      </button>
-      <button type="button" class="more-section-btn" data-drawer-target="sec-08">
-        <span>08 · Productions</span>
+        <span>06 · Sharing</span>
         <span class="more-section-chevron">›</span>
       </button>
       <button type="button" class="more-section-btn" data-drawer-target="sec-09">
-        <span>09 · Adjustments</span>
-        <span class="more-section-chevron">›</span>
-      </button>
-      <button type="button" class="more-section-btn" data-drawer-target="sec-10">
-        <span>10 · Host Venues</span>
-        <span class="more-section-chevron">›</span>
-      </button>
-      <button type="button" class="more-section-btn" data-drawer-target="sec-11">
-        <span>11 · Safety</span>
-        <span class="more-section-chevron">›</span>
-      </button>
-      <button type="button" class="more-section-btn" data-drawer-target="sec-12">
-        <span>12 · Enquiries</span>
+        <span>09 · Security</span>
         <span class="more-section-chevron">›</span>
       </button>
       <button type="button" class="more-section-btn" data-drawer-target="sec-13">
-        <span>13 · Administration</span>
+        <span>13 · Competitions</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="final-declaration">
-        <span>Final Declaration</span>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-15">
+        <span>15 · Privacy Rights</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="contact">
-        <span>Official Enquiries</span>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-19">
+        <span>19 · Contact</span>
         <span class="more-section-chevron">›</span>
       </button>
     </div>
@@ -2740,7 +3875,7 @@ html[dir="rtl"] .content-section h2 {
   </div>
 </aside>
 
-<!-- MOBILE BOTTOM TAP NAVIGATION BAR -->
+<!-- MOBILE BOTTOM TAP NAVIGATION BAR (MATCHING IMAGE) -->
 <nav class="bottom-tab-bar" aria-label="Mobile app navigation">
   <div class="bottom-tab-inner">
 
@@ -2753,34 +3888,39 @@ html[dir="rtl"] .content-section h2 {
       <span class="bottom-tab-label">Home</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="sec-01" aria-label="Principles">
+    <button type="button" class="bottom-tab-btn" data-tab-target="sec-13" aria-label="Sports">
+      <span class="bottom-tab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M6 4h12v5a6 6 0 0 1-12 0V4Z"/>
+          <path d="M6 6H3v2a3 3 0 0 0 3 3"/>
+          <path d="M18 6h3v2a3 3 0 0 1-3 3"/>
+          <path d="M12 15v5"/>
+          <path d="M8 20h8"/>
+        </svg>
+      </span>
+      <span class="bottom-tab-label">Sports</span>
+    </button>
+
+    <button type="button" class="bottom-tab-btn" data-tab-target="sec-15" aria-label="Competitions">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
           <path d="M12 3 4 6.5V12c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6.5L12 3Z"/>
           <path d="m9.5 12 1.8 1.8 3.4-3.6"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Principles</span>
+      <span class="bottom-tab-label">Competitions</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="sec-06" aria-label="Audiovisual">
+    <button type="button" class="bottom-tab-btn" data-tab-target="sec-12" aria-label="Magazine">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
-          <rect x="3" y="5" width="18" height="14" rx="2"/>
-          <path d="M7 13h4M13 13h4M7 16h10"/>
+          <rect x="4" y="3" width="16" height="18" rx="2"/>
+          <path d="M8 7h8"/>
+          <path d="M8 11h8"/>
+          <path d="M8 15h5"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Audiovisual</span>
-    </button>
-
-    <button type="button" class="bottom-tab-btn" data-tab-target="contact" aria-label="Enquiries">
-      <span class="bottom-tab-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24">
-          <rect x="2.5" y="4.5" width="19" height="15" rx="2"/>
-          <path d="m3 6 9 7 9-7"/>
-        </svg>
-      </span>
-      <span class="bottom-tab-label">Enquiries</span>
+      <span class="bottom-tab-label">Magazine</span>
     </button>
 
     <button type="button" class="bottom-tab-btn" id="moreTabBtn" data-tab-more="true" aria-label="More" aria-expanded="false">
@@ -2794,14 +3934,11 @@ html[dir="rtl"] .content-section h2 {
       <span class="bottom-tab-label" id="moreTabLabel">More</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn back-tab-btn" id="backTabBtn" aria-label="Back">
-      <span class="bottom-tab-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24">
-          <path d="M19 12H5"/>
-          <path d="m12 19-7-7 7-7"/>
-        </svg>
-      </span>
-      <span class="bottom-tab-label">Back</span>
+    <button type="button" class="bottom-tab-back-btn" id="bottomBackBtn" aria-label="Back">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M19 12H5"/>
+        <path d="m11 18-6-6 6-6"/>
+      </svg>
     </button>
 
   </div>
@@ -2816,14 +3953,20 @@ html[dir="rtl"] .content-section h2 {
       "(prefers-reduced-motion: reduce)"
     );
 
-  /* WITHIN-PAGE SCROLLING */
+  /* ======================================
+     WITHIN-PAGE SCROLLING
+  ====================================== */
 
   document
-    .querySelectorAll("[data-scroll-target]")
+    .querySelectorAll(
+      "[data-scroll-target]"
+    )
     .forEach(function (control) {
+
       control.addEventListener(
         "click",
         function () {
+
           const target =
             document.getElementById(
               control.dataset.scrollTarget
@@ -2841,11 +3984,45 @@ html[dir="rtl"] .content-section h2 {
 
             block:"start"
           });
+
         }
       );
+
     });
 
-  /* 21 LANGUAGES DATA */
+  /* ======================================
+     INTERNAL LINKS
+  ====================================== */
+
+  document
+    .querySelectorAll(
+      'a[data-app-link="internal"]'
+    )
+    .forEach(function (link) {
+
+      link.addEventListener(
+        "click",
+        function () {
+
+          try {
+
+            sessionStorage.setItem(
+              "phrinusomyis_last_internal_page",
+              link.href
+            );
+
+          } catch (error) {
+            /* Storage is optional. */
+          }
+
+        }
+      );
+
+    });
+
+  /* ======================================
+     21 LANGUAGES DATA
+  ====================================== */
 
   const TWENTY_ONE_LANGUAGES = [
     { code: "en", name: "English", native: "English", menuTitle: "21 LANGUAGES", moreLabel: "More" },
@@ -2896,27 +4073,18 @@ html[dir="rtl"] .content-section h2 {
     }
   }
 
-  /* MOBILE BOTTOM TAP NAVIGATION & DRAWER (SECTIONS + 21 LANGUAGES) */
+  /* ======================================
+     MOBILE BOTTOM TAP NAVIGATION & DRAWER
+  ====================================== */
 
   (function initBottomTapMenu() {
     const tabButtons = Array.from(document.querySelectorAll(".bottom-tab-btn[data-tab-target]"));
     const moreBtn = document.getElementById("moreTabBtn");
-    const backBtn = document.getElementById("backTabBtn");
+    const backBtn = document.getElementById("bottomBackBtn");
     const backdrop = document.getElementById("moreDrawerBackdrop");
     const drawer = document.getElementById("moreDrawerSheet");
     const closeBtn = document.getElementById("closeMoreDrawer");
     const gridEl = document.getElementById("languageMenuGrid");
-
-    if (backBtn) {
-      backBtn.addEventListener("click", function () {
-        closeMoreDrawer();
-        if (window.history.length > 1) {
-          window.history.back();
-        } else {
-          window.location.href = "https://www.phrinusomyis.com/";
-        }
-      });
-    }
 
     if (gridEl && !gridEl.children.length) {
       TWENTY_ONE_LANGUAGES.forEach(function (lang) {
@@ -3030,6 +4198,23 @@ html[dir="rtl"] .content-section h2 {
       });
     }
 
+    if (backBtn) {
+      backBtn.addEventListener("click", function () {
+        if (drawer && drawer.classList.contains("is-open")) {
+          closeMoreDrawer();
+          return;
+        }
+        if (window.history.length > 1) {
+          window.history.back();
+        } else {
+          window.scrollTo({
+            top:0,
+            behavior:reducedMotion.matches ? "auto" : "smooth"
+          });
+        }
+      });
+    }
+
     if (closeBtn) {
       closeBtn.addEventListener("click", closeMoreDrawer);
     }
@@ -3044,7 +4229,7 @@ html[dir="rtl"] .content-section h2 {
       }
     });
 
-    const trackedSections = ["home", "sec-01", "sec-06", "contact"];
+    const trackedSections = ["home", "sec-13", "sec-15", "sec-12"];
     if ("IntersectionObserver" in window) {
       const tabObserver = new IntersectionObserver(function (entries) {
         if (drawer && drawer.classList.contains("is-open")) return;
@@ -3064,7 +4249,9 @@ html[dir="rtl"] .content-section h2 {
     }
   })();
 
-  /* CHRISTMAS TREES, WRAPPED LIGHTS, CAPS & 2PX SNOWDROPS */
+  /* ======================================
+     CHRISTMAS TREES, WRAPPED LIGHTS, CAPS & 2PX SNOWDROPS
+  ====================================== */
 
   (function initChristmasDecorations() {
     const SVG_NS = "http://www.w3.org/2000/svg";
@@ -3232,13 +4419,12 @@ html[dir="rtl"] .content-section h2 {
     }
 
     const cardConfigs = [
-      { id:"overview", trees:[["medium", "phase-a", true, 0.2], ["small", "phase-b", false, 0.8]], left:false },
-      { id:"accessibility-content", trees:[["small", "phase-c", false, 0.5], ["big", "phase-a", true, 0.1]], left:true },
-      { id:"commitment-article", trees:[["big", "phase-b", false, 0.4], ["small", "phase-a", true, 1.1]], left:false },
-      { id:"media-feature", trees:[["medium", "phase-c", true, 0.6], ["small", "phase-b", false, 0.2]], left:false },
-      { id:"details-article", trees:[["big", "phase-a", true, 0.1], ["medium", "phase-c", false, 0.9]], left:false },
-      { id:"contact", trees:[["medium", "phase-b", true, 0.4], ["small", "phase-a", false, 1.0]], left:true },
-      { id:"org-info", trees:[["small", "phase-c", false, 0.7], ["big", "phase-a", true, 0.3]], left:false }
+      { id:"meta-section", trees:[["medium", "phase-a", true, 0.2], ["small", "phase-b", false, 0.8]], left:false },
+      { id:"sec-01", trees:[["small", "phase-c", false, 0.5], ["big", "phase-a", true, 0.1]], left:true },
+      { id:"contents-section", trees:[["big", "phase-b", false, 0.4], ["small", "phase-a", true, 1.1]], left:false },
+      { id:"policy-article", trees:[["big", "phase-a", true, 0.1], ["medium", "phase-c", false, 0.9]], left:false },
+      { id:"contact-card", trees:[["medium", "phase-b", true, 0.4], ["small", "phase-a", false, 1.0]], left:false },
+      { id:"closing-section", trees:[["small", "phase-c", false, 0.7], ["big", "phase-a", true, 0.3]], left:true }
     ];
 
     cardConfigs.forEach(function (cfg) {
@@ -3275,40 +4461,90 @@ html[dir="rtl"] .content-section h2 {
     }
   })();
 
-  /* FULL GOOGLE TRANSLATE & LANGUAGE SYNCHRONISATION JAVASCRIPT */
+  /* ======================================
+     LANGUAGE SYNCHRONISATION & GOOGLE TRANSLATE
+  ====================================== */
 
-  const parameters = new URLSearchParams(window.location.search);
-  const DEFAULT_LANGUAGE = "en";
-  const LANGUAGE_COOKIE = "phrinusomyis_lang";
+  const parameters =
+    new URLSearchParams(
+      window.location.search
+    );
+
+  const DEFAULT_LANGUAGE =
+    "en";
+
+  const LANGUAGE_COOKIE =
+    "phrinusomyis_lang";
 
   const INCLUDED_LANGUAGES =
-    "fr,es,de,ar,zh-CN,ru,pt,ja,ko,it,nl,tr,hi,id,vi,th,pl,sv,fi,da";
+    "en,fr,es,de,ar,zh-CN,ru,pt,ja,ko,it,nl,tr,hi,id,vi,th,pl,sv,fi,da";
 
-  const SUPPORTED_LANGUAGES = new Set([
-    "en","fr","es","de","ar","zh","zh-cn",
-    "ru","pt","ja","ko","it","nl","tr","hi",
-    "id","vi","th","pl","sv","fi","da"
-  ]);
+  const SUPPORTED_LANGUAGES =
+    new Set([
+      "en",
+      "fr",
+      "es",
+      "de",
+      "ar",
+      "zh",
+      "zh-cn",
+      "ru",
+      "pt",
+      "ja",
+      "ko",
+      "it",
+      "nl",
+      "tr",
+      "hi",
+      "id",
+      "vi",
+      "th",
+      "pl",
+      "sv",
+      "fi",
+      "da"
+    ]);
 
-  const RTL_LANGUAGES = new Set(["ar","fa","he","ur"]);
+  const RTL_LANGUAGES =
+    new Set([
+      "ar",
+      "fa",
+      "he",
+      "ur"
+    ]);
 
   let selectedLanguage = DEFAULT_LANGUAGE;
-  let translateWaitTimer = null;
   let translateAttempts = 0;
+  let translateTimer = null;
 
   function readCookie(name) {
-    const prefix = name + "=";
-    const entry = document.cookie.split("; ").find(function (item) {
-      return item.indexOf(prefix) === 0;
-    });
 
-    if (!entry) return "";
+    const prefix =
+      name + "=";
 
-    try {
-      return decodeURIComponent(entry.substring(prefix.length));
-    } catch (error) {
+    const entry =
+      document.cookie
+        .split("; ")
+        .find(function (item) {
+          return item.indexOf(prefix) === 0;
+        });
+
+    if (!entry) {
       return "";
     }
+
+    try {
+
+      return decodeURIComponent(
+        entry.substring(prefix.length)
+      );
+
+    } catch (error) {
+
+      return "";
+
+    }
+
   }
 
   function readGoogTransCookie() {
@@ -3319,250 +4555,330 @@ html[dir="rtl"] .content-section h2 {
   }
 
   function normaliseLanguage(language) {
-    const value = String(language || "").trim().toLowerCase();
+
+    const value =
+      String(language || "")
+        .trim()
+        .toLowerCase();
 
     if (!SUPPORTED_LANGUAGES.has(value)) {
       return DEFAULT_LANGUAGE;
     }
 
-    if (value === "zh" || value === "zh-cn") return "zh-CN";
+    if (
+      value === "zh" ||
+      value === "zh-cn"
+    ) {
+      return "zh-CN";
+    }
+
     return value;
   }
 
-  function clearGoogleTranslateCookies() {
-    const hostname = window.location.hostname || "";
-    const hostnameParts = hostname ? hostname.split(".") : [];
-    const domains = hostname ? [hostname] : [];
-
-    if (hostnameParts.length > 1) {
-      domains.push("." + hostnameParts.slice(-2).join("."));
-    }
-
-    const cookieNames = ["googtrans", LANGUAGE_COOKIE];
-    const expiry = "expires=Thu, 01 Jan 1970 00:00:00 GMT";
-
-    cookieNames.forEach(function (cookieName) {
-      try {
-        document.cookie = cookieName + "=; " + expiry + "; path=/";
-      } catch (e) {}
-
-      domains.forEach(function (domain) {
-        try {
-          document.cookie = cookieName + "=; " + expiry + "; path=/; domain=" + domain;
-        } catch (e) {}
-      });
-    });
-  }
-
-  function saveLanguageCookies(language) {
-    const maxAge = "; Max-Age=31536000; SameSite=Lax";
+  function getCookieDomains() {
+    const domains = [""];
     const host = window.location.hostname || "";
+    if (!host) return domains;
+
+    domains.push(host);
+    const parts = host.split(".");
+    if (parts.length > 1) {
+      domains.push("." + parts.slice(-2).join("."));
+    }
+    if (host.indexOf("phrinusomyis.com") !== -1) {
+      domains.push(".phrinusomyis.com");
+    }
+    return Array.from(new Set(domains));
+  }
+
+  function setCookieAcrossDomains(name, value, maxAgeSeconds) {
     const isSecure = window.location.protocol === "https:" ? "; Secure" : "";
-    const domainAttr =
-      host && host.indexOf("phrinusomyis.com") !== -1
-        ? "; Domain=.phrinusomyis.com"
-        : "";
+    const ageClause = typeof maxAgeSeconds === "number"
+      ? "; Max-Age=" + maxAgeSeconds
+      : "; expires=Thu, 01 Jan 1970 00:00:00 GMT";
 
-    try {
-      document.cookie =
-        LANGUAGE_COOKIE + "=" + encodeURIComponent(language) + "; Path=/" + domainAttr + maxAge + isSecure;
-    } catch (e) {}
+    getCookieDomains().forEach(function (domain) {
+      const domainClause = domain ? "; Domain=" + domain : "";
+      try {
+        document.cookie =
+          name + "=" + encodeURIComponent(value) + "; Path=/" + domainClause + ageClause + "; SameSite=Lax" + isSecure;
+      } catch (e) {}
+    });
+  }
 
-    try {
-      document.cookie =
-        LANGUAGE_COOKIE + "=" + encodeURIComponent(language) + "; Path=/" + maxAge + isSecure;
-    } catch (e) {}
-
+  function saveLanguage(language) {
+    setCookieAcrossDomains(LANGUAGE_COOKIE, language, 31536000);
     if (language !== DEFAULT_LANGUAGE) {
-      const gtVal = "/en/" + language;
-      try {
-        document.cookie = "googtrans=" + gtVal + "; Path=/" + domainAttr + maxAge + isSecure;
-      } catch (e) {}
-      try {
-        document.cookie = "googtrans=" + gtVal + "; Path=/" + maxAge + isSecure;
-      } catch (e) {}
+      setCookieAcrossDomains("googtrans", "/en/" + language, 31536000);
+    } else {
+      setCookieAcrossDomains("googtrans", "", null);
     }
   }
 
-  function restorePagePosition() {
-    const htmlEl = document.documentElement;
-    const bodyEl = document.body;
+  function applyDirection(lang) {
+    const baseLanguage =
+      String(lang || DEFAULT_LANGUAGE)
+        .toLowerCase()
+        .split("-")[0];
 
-    if (!htmlEl || !bodyEl) return;
+    document.documentElement.lang =
+      lang;
 
-    if (htmlEl.style.top !== "0px") {
-      htmlEl.style.setProperty("top", "0px", "important");
-    }
-    if (htmlEl.style.marginTop !== "0px") {
-      htmlEl.style.setProperty("margin-top", "0px", "important");
-    }
-    if (htmlEl.style.paddingTop !== "0px") {
-      htmlEl.style.setProperty("padding-top", "0px", "important");
-    }
-    if (bodyEl.style.top !== "0px") {
-      bodyEl.style.setProperty("top", "0px", "important");
-    }
-    if (bodyEl.style.marginTop !== "0px") {
-      bodyEl.style.setProperty("margin-top", "0px", "important");
-    }
-    if (bodyEl.style.paddingTop !== "0px") {
-      bodyEl.style.setProperty("padding-top", "0px", "important");
-    }
+    document.documentElement.dir =
+      RTL_LANGUAGES.has(
+        baseLanguage
+      )
+        ? "rtl"
+        : "ltr";
   }
 
-  function removeGooglePopouts() {
-    const unwantedSelectors = [
-      "iframe.goog-te-banner-frame",
-      ".goog-te-banner-frame",
-      ".goog-te-balloon-frame",
-      "#goog-gt-tt",
-      ".goog-tooltip"
-    ];
+  function applyGoogleLanguage(lang) {
 
-    unwantedSelectors.forEach(function (selector) {
-      document.querySelectorAll(selector).forEach(function (element) {
-        if (!element.closest("#google_translate_element")) {
-          element.remove();
+    const googleSelect =
+      document.querySelector(
+        "#google_translate_element select.goog-te-combo"
+      );
+
+    if (!googleSelect) {
+      return false;
+    }
+
+    const targetValue = lang === DEFAULT_LANGUAGE ? "en" : lang;
+    const optionExists = Array.from(googleSelect.options || []).some(function (opt) {
+      return opt.value === targetValue;
+    });
+
+    if (!optionExists) {
+      return false;
+    }
+
+    googleSelect.value = targetValue;
+
+    googleSelect.dispatchEvent(
+      new Event(
+        "change",
+        {
+          bubbles:true,
+          cancelable:true
         }
-      });
-    });
+      )
+    );
 
-    restorePagePosition();
-  }
-
-  removeGooglePopouts();
-
-  if ("MutationObserver" in window) {
-    const googleInterfaceObserver = new MutationObserver(function () {
-      removeGooglePopouts();
-    });
-
-    googleInterfaceObserver.observe(document.documentElement, {
-      childList: true,
-      subtree: true,
-      attributes: true,
-      attributeFilter: ["style", "class"]
-    });
-  }
-
-  window.addEventListener("load", removeGooglePopouts);
-  window.addEventListener("resize", removeGooglePopouts);
-  window.addEventListener("scroll", restorePagePosition);
-
-  function getGoogleSelect() {
-    return document.querySelector("#google_translate_element select.goog-te-combo");
-  }
-
-  function setGoogleLanguage(language) {
-    const googleSelect = getGoogleSelect();
-    if (!googleSelect) return false;
-
-    googleSelect.value = language;
-    if (googleSelect.value !== language) return false;
-
-    googleSelect.dispatchEvent(new Event("change", { bubbles: true }));
-    window.setTimeout(removeGooglePopouts, 150);
+    window.setTimeout(restoreWebViewPosition, 120);
     return true;
   }
 
-  function waitForGoogleTranslate(language) {
-    if (translateWaitTimer) {
-      window.clearInterval(translateWaitTimer);
+  function waitForGoogleTranslate(lang) {
+
+    if (
+      translateTimer !== null
+    ) {
+
+      window.clearInterval(
+        translateTimer
+      );
+
     }
 
-    translateAttempts = 0;
+    translateAttempts =
+      0;
 
-    translateWaitTimer = window.setInterval(function () {
-      translateAttempts++;
+    translateTimer =
+      window.setInterval(
+        function () {
 
-      if (setGoogleLanguage(language)) {
-        window.clearInterval(translateWaitTimer);
-        translateWaitTimer = null;
-        return;
-      }
+          translateAttempts++;
 
-      if (translateAttempts >= 40) {
-        window.clearInterval(translateWaitTimer);
-        translateWaitTimer = null;
-      }
-    }, 500);
-  }
+          if (
+            applyGoogleLanguage(lang) ||
+            translateAttempts >= 40
+          ) {
 
-  function applyDirectionForLang(language) {
-    const baseLang = String(language || DEFAULT_LANGUAGE).toLowerCase().split("-")[0];
-    document.documentElement.lang = language;
-    document.documentElement.dir = RTL_LANGUAGES.has(baseLang) ? "rtl" : "ltr";
+            window.clearInterval(
+              translateTimer
+            );
+
+            translateTimer =
+              null;
+
+          }
+
+        },
+        250
+      );
+
   }
 
   function changeWebsiteLanguage(language) {
     const norm = normaliseLanguage(language);
     selectedLanguage = norm;
-    applyDirectionForLang(norm);
+    applyDirection(norm);
     updateLanguageMenuUI(norm);
+    saveLanguage(norm);
 
     if (norm === DEFAULT_LANGUAGE) {
-      const wasTranslated =
-        document.cookie.indexOf("googtrans=") !== -1 ||
-        document.body.classList.contains("translated-ltr") ||
-        document.body.classList.contains("translated-rtl") ||
-        document.documentElement.classList.contains("translated-ltr") ||
-        document.documentElement.classList.contains("translated-rtl");
-
-      clearGoogleTranslateCookies();
-
-      if (wasTranslated) {
+      const switched = applyGoogleLanguage(DEFAULT_LANGUAGE);
+      if (
+        !switched &&
+        (document.body.classList.contains("translated-ltr") ||
+          document.body.classList.contains("translated-rtl") ||
+          document.documentElement.classList.contains("translated-ltr") ||
+          document.documentElement.classList.contains("translated-rtl"))
+      ) {
         window.location.reload();
       }
+      window.setTimeout(restoreWebViewPosition, 120);
       return;
     }
 
-    saveLanguageCookies(norm);
-
-    if (!setGoogleLanguage(norm)) {
+    if (!applyGoogleLanguage(norm)) {
       waitForGoogleTranslate(norm);
     }
   }
 
   window.changeWebsiteLanguage = changeWebsiteLanguage;
 
-  window.googleTranslateElementInit = function () {
-    if (
-      !window.google ||
-      !window.google.translate ||
-      !window.google.translate.TranslateElement
-    ) {
-      return;
-    }
+  const URL_LANGUAGE =
+    parameters.get("lang");
 
-    new window.google.translate.TranslateElement({
-      pageLanguage: DEFAULT_LANGUAGE,
-      includedLanguages: INCLUDED_LANGUAGES,
-      autoDisplay: false
-    }, "google_translate_element");
+  const storedLanguage =
+    readCookie(
+      LANGUAGE_COOKIE
+    );
 
-    if (selectedLanguage !== DEFAULT_LANGUAGE) {
-      waitForGoogleTranslate(selectedLanguage);
-    } else {
-      removeGooglePopouts();
-    }
-  };
+  const googTransLanguage =
+    readGoogTransCookie();
 
-  const URL_LANGUAGE = parameters.get("lang");
-  const storedLanguage = readCookie(LANGUAGE_COOKIE);
-  const googTransLanguage = readGoogTransCookie();
+  const requestedLanguage =
+    normaliseLanguage(
+      URL_LANGUAGE ||
+      storedLanguage ||
+      googTransLanguage ||
+      DEFAULT_LANGUAGE
+    );
 
-  const initialLanguage = normaliseLanguage(
-    URL_LANGUAGE || storedLanguage || googTransLanguage || DEFAULT_LANGUAGE
+  selectedLanguage = requestedLanguage;
+
+  saveLanguage(
+    requestedLanguage
   );
 
-  selectedLanguage = initialLanguage;
-  applyDirectionForLang(initialLanguage);
-  updateLanguageMenuUI(initialLanguage);
+  applyDirection(requestedLanguage);
+  updateLanguageMenuUI(requestedLanguage);
 
-  if (initialLanguage !== DEFAULT_LANGUAGE) {
-    saveLanguageCookies(initialLanguage);
-    waitForGoogleTranslate(initialLanguage);
+  window.googleTranslateElementInit =
+    function () {
+
+      if (
+        !window.google ||
+        !window.google.translate ||
+        !window.google.translate.TranslateElement
+      ) {
+        return;
+      }
+
+      new window.google.translate.TranslateElement(
+        {
+          pageLanguage:
+            DEFAULT_LANGUAGE,
+
+          includedLanguages:
+            INCLUDED_LANGUAGES,
+
+          autoDisplay:
+            false
+        },
+
+        "google_translate_element"
+      );
+
+      if (
+        selectedLanguage !==
+        DEFAULT_LANGUAGE
+      ) {
+
+        waitForGoogleTranslate(selectedLanguage);
+
+      } else {
+        restoreWebViewPosition();
+      }
+
+    };
+
+  /* ======================================
+     GOOGLE LAYOUT PROTECTION
+  ====================================== */
+
+  function restoreWebViewPosition() {
+
+    document.documentElement.style.setProperty(
+      "top",
+      "0",
+      "important"
+    );
+
+    document.documentElement.style.setProperty(
+      "margin-top",
+      "0",
+      "important"
+    );
+
+    document.documentElement.style.setProperty(
+      "padding-top",
+      "0",
+      "important"
+    );
+
+    document.body.style.setProperty(
+      "top",
+      "0",
+      "important"
+    );
+
+    document.body.style.setProperty(
+      "margin-top",
+      "0",
+      "important"
+    );
+
+    document.body.style.setProperty(
+      "padding-top",
+      "0",
+      "important"
+    );
+
   }
+
+  if ("MutationObserver" in window) {
+
+    const translationObserver =
+      new MutationObserver(
+        restoreWebViewPosition
+      );
+
+    translationObserver.observe(
+      document.documentElement,
+      {
+        childList:true,
+        subtree:true,
+        attributes:true,
+
+        attributeFilter:[
+          "style",
+          "class"
+        ]
+      }
+    );
+
+  }
+
+  window.addEventListener(
+    "load",
+    restoreWebViewPosition,
+    {
+      once:true
+    }
+  );
 
 })();
 </script>
