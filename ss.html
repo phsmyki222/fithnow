@@ -2,9 +2,19 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PHRINUSOMYIS™ Android App</title>
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+
+<meta
+  name="viewport"
+  content="width=device-width, initial-scale=1, viewport-fit=cover"
+>
+
+<title>THE APEX — Edition 001 | PHRINUSOMYIS™ Magazine</title>
+
+<meta
+  name="robots"
+  content="noindex, nofollow, noarchive, nosnippet, noimageindex"
+>
+
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="bingbot" content="noindex, nofollow">
 <meta name="theme-color" content="#171715">
@@ -12,259 +22,159 @@
 <meta name="application-name" content="PHRINUSOMYIS™">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="icon" type="image/png" href="https://www.phrinusomyis.com/phrinusomyis_logo.png">
+
+<meta
+  name="apple-mobile-web-app-status-bar-style"
+  content="black-translucent"
+>
+
+<link
+  rel="icon"
+  type="image/png"
+  href="https://www.phrinusomyis.com/phrinusomyis_logo.png"
+>
 
 <style>
 :root {
   --background: #171715;
   --surface: #25241f;
   --surface-soft: #302e28;
+  --surface-deep: #10100f;
+
   --ivory: #f2eee5;
   --gold: #c5a36b;
+  --gold-light: #e4c58c;
   --bronze: #a9824d;
   --muted: #bcb5a9;
+  --text-soft: #c9c2b6;
+
   --line: rgba(197,163,107,.24);
+  --line-strong: rgba(197,163,107,.48);
+
   --radius: 22px;
   --small-radius: 17px;
-  --shadow: 0 14px 34px rgba(0,0,0,.28);
-  --heading-font: "Aptos Display","Segoe UI",Arial,sans-serif;
-  --body-font: "Aptos","Segoe UI",Arial,sans-serif;
-  --content-width: 560px;
+
+  --shadow:
+    0 14px 34px
+    rgba(0,0,0,.28);
+
+  --heading-font:
+    "Aptos Display",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  --body-font:
+    "Aptos",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  --editorial-font:
+    Georgia,
+    "Times New Roman",
+    serif;
+
   --page-gap: 14px;
 }
+
+/* =====================================================
+   BASE
+===================================================== */
 
 * {
   box-sizing: border-box;
 }
 
 html {
+  width: 100%;
   min-height: 100%;
+
   margin: 0;
+
   background: var(--background);
+
   color-scheme: dark;
+
   scroll-behavior: smooth;
-  scroll-padding-top: 14px;
+  scroll-padding-top: 12px;
+
   overscroll-behavior-y: contain;
+
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
   position: relative;
+
   width: 100%;
   min-width: 0;
   min-height: 100vh;
+
   margin: 0;
+
   padding:
     env(safe-area-inset-top)
     0
     calc(76px + env(safe-area-inset-bottom));
+
   overflow-x: hidden;
+
   background: var(--background);
   color: var(--ivory);
+
   font-family: var(--body-font);
   font-size: 16px;
   line-height: 1.55;
+
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-}
 
-body.translated-ltr,
-body.translated-rtl {
-  top: 0 !important;
-  position: static !important;
-}
-
-/* FULL GOOGLE TRANSLATE CSS FROM FIRST HTML */
-html, body {
-  top: 0 !important;
-  left: 0 !important;
-  right: 0 !important;
-  margin-top: 0 !important;
-  transform: none !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  overflow-x: hidden !important;
-}
-
-#google_translate_element {
-  display: block !important;
-  position: fixed !important;
-  left: -10000px !important;
-  top: 0 !important;
-  width: 1px !important;
-  height: 1px !important;
-  max-width: 1px !important;
-  max-height: 1px !important;
-  overflow: hidden !important;
-  opacity: 0 !important;
-  visibility: hidden !important;
-  pointer-events: none !important;
-  z-index: -1 !important;
-}
-
-.goog-te-banner-frame,
-.goog-te-banner-frame.skiptranslate,
-iframe.goog-te-banner-frame,
-.goog-te-gadget,
-.goog-te-gadget-icon,
-.goog-te-gadget-simple,
-.goog-te-menu-value,
-.goog-logo-link,
-.goog-te-balloon-frame,
-#goog-gt-tt,
-.goog-tooltip,
-.goog-tooltip:hover,
-.goog-te-spinner-pos,
-.goog-te-menu-frame,
-.goog-te-menu2,
-.goog-te-menu2-item,
-iframe[src*="translate.google"],
-iframe[src*="translate.googleapis"] {
-  display: none !important;
-  visibility: hidden !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-  height: 0 !important;
-  max-height: 0 !important;
-  border: 0 !important;
-}
-
-.goog-te-banner-frame,
-iframe.goog-te-banner-frame,
-.goog-te-menu-frame,
-.goog-te-balloon-frame,
-#goog-gt-tt {
-  position: fixed !important;
-  top: -10000px !important;
-  left: -10000px !important;
-  width: 1px !important;
-  overflow: hidden !important;
-}
-
-.goog-text-highlight {
-  background: transparent !important;
-  background-color: transparent !important;
-  box-shadow: none !important;
-  border: none !important;
-  color: inherit !important;
-}
-
-body > .skiptranslate {
-  display: none !important;
-  position: fixed !important;
-  top: -10000px !important;
-  left: -10000px !important;
-  width: 1px !important;
-  height: 1px !important;
-  overflow: hidden !important;
-  visibility: hidden !important;
-  pointer-events: none !important;
-}
-
-html.translated-ltr,
-html.translated-rtl,
-html body,
-body.translated-ltr,
-body.translated-rtl {
-  top: 0 !important;
-  margin-top: 0 !important;
-  padding-top: 0 !important;
-}
-
-#google_translate_element .goog-te-gadget {
-  display: block !important;
-  color: transparent !important;
-  font-size: 0 !important;
-  line-height: 0 !important;
-}
-
-#google_translate_element .goog-te-gadget .goog-te-combo {
-  display: block !important;
-  font-size: 14px !important;
-  line-height: normal !important;
-}
-
-.goog-te-menu-frame,
-iframe.goog-te-menu-frame,
-.goog-te-balloon-frame,
-iframe.goog-te-balloon-frame,
-.VIpgJd-ZVi9od-ORHb-OEVmcd,
-.VIpgJd-ZVi9od-ORHb,
-.VIpgJd-ZVi9od-ORHb-KE6vqe,
-.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
-.VIpgJd-ZVi9od-l4eHX,
-.VIpgJd-yAWNEb-L7lbkb,
-.VIpgJd-ZVi9od-vH1Gmf,
-.VIpgJd-ZVi9od-xl07Ob,
-.VIpgJd-ZVi9od-SmfZ {
-  display: none !important;
-  visibility: hidden !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-  position: fixed !important;
-  left: -10000px !important;
-  top: -10000px !important;
-  width: 0 !important;
-  height: 0 !important;
-  max-width: 0 !important;
-  max-height: 0 !important;
-  z-index: -9999 !important;
-}
-
-.goog-logo-link,
-.goog-te-gadget-icon,
-.goog-te-spinner-pos,
-.goog-te-ftab,
-.goog-te-ftab-link,
-.goog-te-menu2,
-.goog-te-menu2-item {
-  display: none !important;
-  visibility: hidden !important;
-}
-
-.goog-te-gadget {
-  color: transparent !important;
-  font-size: 0 !important;
-  line-height: 0 !important;
-}
-
-html,
-body,
-body.translated-ltr,
-body.translated-rtl {
-  top: 0 !important;
-  margin-top: 0 !important;
-  padding-top: 0 !important;
-}
-
-body {
-  position: relative !important;
+  overscroll-behavior: contain;
 }
 
 a {
   color: inherit;
   text-decoration: none;
+
   -webkit-tap-highlight-color: transparent;
 }
 
-button, select {
+button {
   font: inherit;
+
   -webkit-tap-highlight-color: transparent;
 }
 
 button:focus-visible,
 a:focus-visible,
-select:focus-visible,
-[tabindex="0"]:focus-visible,
-summary:focus-visible {
+[tabindex="0"]:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 4px;
 }
 
-/* BREATHING SPECTRUM TEXT EFFECT FOR PHRINUSOMYIS™ */
+img {
+  display: block;
+
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
+
+  object-fit: contain;
+  object-position: center;
+}
+
+/* =====================================================
+   PHRINUSOMYIS™ SPECTRUM
+===================================================== */
+
 .phrinusomyis-spectrum {
   display: inline-block;
+
   font-weight: 850;
+
   background-image: linear-gradient(
     90deg,
     #ff1e1e 0%,
@@ -281,67 +191,96 @@ summary:focus-visible {
     #ffd700 100%,
     #ff1e1e 110%
   );
+
   background-size: 240% 100%;
   background-position: 0% 50%;
+
   -webkit-background-clip: text;
   background-clip: text;
+
   color: transparent;
   -webkit-text-fill-color: transparent;
-  animation: phrinusomyisBreathing 7s ease-in-out infinite;
-  will-change: background-position, filter;
+
+  animation:
+    phrinusomyisBreathing
+    7s
+    ease-in-out
+    infinite;
+
+  will-change:
+    background-position,
+    filter;
 }
 
 @keyframes phrinusomyisBreathing {
-  0% {
-    background-position: 0% 50%;
-    filter: brightness(0.95) drop-shadow(0 0 0px rgba(255, 215, 0, 0));
-  }
-  50% {
-    background-position: 100% 50%;
-    filter: brightness(1.18) drop-shadow(0 0 6px rgba(197, 163, 107, 0.32));
-  }
+  0%,
   100% {
     background-position: 0% 50%;
-    filter: brightness(0.95) drop-shadow(0 0 0px rgba(255, 215, 0, 0));
+
+    filter:
+      brightness(.95)
+      drop-shadow(
+        0 0 0
+        rgba(255,215,0,0)
+      );
+  }
+
+  50% {
+    background-position: 100% 50%;
+
+    filter:
+      brightness(1.18)
+      drop-shadow(
+        0 0 6px
+        rgba(197,163,107,.32)
+      );
   }
 }
 
-/* ALL IMAGES: DISPLAY THE COMPLETE IMAGE */
-img {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  object-fit: contain;
-  object-position: center;
-}
+/* =====================================================
+   MOBILE WEBVIEW
+===================================================== */
 
-/* ANDROID APPLICATION SHELL */
 .app-view {
-  position: relative;
-  z-index: 2;
   width: 100%;
-  max-width: var(--content-width);
-  margin: 0 auto;
-  padding-top: 10px;
-  padding-right: max(12px,env(safe-area-inset-right));
-  padding-bottom: max(30px,env(safe-area-inset-bottom));
-  padding-left: max(12px,env(safe-area-inset-left));
+
+  margin: 0;
+
+  padding:
+    10px
+    max(12px,env(safe-area-inset-right))
+    max(30px,env(safe-area-inset-bottom))
+    max(12px,env(safe-area-inset-left));
+
   display: grid;
+
+  grid-template-columns:
+    minmax(0,1fr);
+
   gap: var(--page-gap);
 }
 
-/* CARDS */
+/* =====================================================
+   CARDS
+===================================================== */
+
 .app-card,
 .app-statement {
-  position: relative;
   width: 100%;
   min-width: 0;
+
   margin: 0;
+
   overflow: hidden;
-  border: 1px solid var(--line);
+
+  border:
+    1px solid
+    var(--line);
+
   border-radius: var(--radius);
+
   background: var(--surface);
+
   box-shadow: var(--shadow);
 }
 
@@ -351,38 +290,61 @@ img {
 
 .app-card-dark {
   background:
-    radial-gradient(circle at 90% 0,rgba(197,163,107,.10),transparent 42%),
+    radial-gradient(
+      circle at 90% 0,
+      rgba(197,163,107,.10),
+      transparent 42%
+    ),
     var(--surface);
 }
 
-/* TYPOGRAPHY */
+/* =====================================================
+   TYPOGRAPHY
+===================================================== */
+
 .section-label,
 .eyebrow {
   margin: 0 0 9px;
+
   color: var(--gold);
+
   font-size: 10px;
   font-weight: 850;
   line-height: 1.35;
+
   letter-spacing: 2.2px;
+
   text-transform: uppercase;
 }
 
 .section-heading {
-  max-width: none;
   margin: 0;
+
   color: var(--ivory);
+
   font-family: var(--heading-font);
-  font-size: clamp(28px,8.5vw,42px);
+
+  font-size:
+    clamp(
+      28px,
+      8.5vw,
+      39px
+    );
+
   font-weight: 800;
   line-height: 1.08;
+
   letter-spacing: -1px;
+
+  overflow-wrap: anywhere;
 }
 
 .section-intro,
 .app-copy {
-  max-width: none;
   margin: 14px 0 0;
+
   color: var(--muted);
+
   font-size: 15px;
   line-height: 1.65;
 }
@@ -390,501 +352,806 @@ img {
 .gold-line {
   width: 52px;
   height: 3px;
+
   margin: 18px 0;
+
   border-radius: 999px;
+
   background: var(--bronze);
 }
 
-/* BUTTONS */
+/* =====================================================
+   BUTTON
+===================================================== */
+
 .app-button {
-  position: relative;
-  overflow: hidden;
-  min-height: 48px;
+  min-height: 50px;
+
   display: inline-flex;
+
   align-items: center;
   justify-content: center;
+
+  gap: 8px;
+
   margin-top: 18px;
-  padding: 12px 19px;
-  border: 1px solid var(--gold);
+
+  padding: 13px 19px;
+
+  border:
+    1px solid
+    var(--gold);
+
   border-radius: 999px;
+
   background: var(--gold);
   color: var(--background);
+
   font-size: 11px;
   font-weight: 850;
-  line-height: 1;
-  letter-spacing: 1.2px;
+  line-height: 1.15;
+
+  letter-spacing: 1.1px;
+
+  text-align: center;
   text-transform: uppercase;
+
   cursor: pointer;
+
   touch-action: manipulation;
 }
 
 .app-button:active {
   transform: scale(.97);
+
   background: var(--bronze);
 }
 
-.app-button::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -120%;
-  width: 75%;
-  height: 100%;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 248, 220, .42),
-    transparent
-  );
-  transform: skewX(-22deg);
-  animation: xmasBtnShine 5.5s ease-in-out infinite;
-  pointer-events: none;
-}
+/* =====================================================
+   THE APEX HERO
+===================================================== */
 
-@keyframes xmasBtnShine {
-  0%, 72%, 100% { left: -120%; }
-  88% { left: 145%; }
-}
-
-/* HERO */
-.app-hero {
+.apex-hero {
   position: relative;
-  min-height: 0;
+
   padding: 0;
-  overflow: visible;
+
   isolation: isolate;
+
+  background: var(--surface-deep);
 }
 
 .hero-background {
   position: absolute;
+
   inset: 0;
-  z-index: -2;
+
+  z-index: -3;
+
   width: 100%;
   height: 100%;
-  border-radius: var(--radius);
-  object-fit: contain;
-  object-position: center top;
+
+  object-fit: cover;
+  object-position: center 20%;
+
   background: var(--background);
 }
 
-.app-hero::before {
+.apex-hero::before {
   content: "";
+
   position: absolute;
+
   inset: 0;
+
+  z-index: -2;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(23,23,21,1) 3%,
+      rgba(23,23,21,.96) 31%,
+      rgba(23,23,21,.73) 61%,
+      rgba(23,23,21,.26) 100%
+    );
+
+  pointer-events: none;
+}
+
+.apex-hero::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
   z-index: -1;
-  border-radius: var(--radius);
-  background: linear-gradient(
-    to top,
-    rgba(23,23,21,.99) 3%,
-    rgba(23,23,21,.83) 34%,
-    rgba(23,23,21,.50) 68%,
-    rgba(23,23,21,.18)
-  );
+
+  background:
+    radial-gradient(
+      circle at 82% 13%,
+      rgba(197,163,107,.21),
+      transparent 36%
+    );
+
   pointer-events: none;
 }
 
 .hero-content {
-  min-height: 620px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding: 28px 20px 24px;
-}
+  min-height:
+    min(
+      620px,
+      84svh
+    );
 
-.hero-logo-wrap {
-  position: relative;
-  display: inline-block;
-  width: fit-content;
-  overflow: visible;
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: flex-end;
+
+  padding:
+    26px
+    20px
+    24px;
 }
 
 .hero-logo {
-  width: 145px;
+  width: 140px;
   height: auto;
+
   margin: 0 0 17px;
+
   padding: 7px;
+
   border-radius: 10px;
+
   background: var(--ivory);
-  object-fit: contain;
 }
 
 .hero-kicker {
   margin: 0 0 10px;
+
   color: var(--gold);
+
   font-size: 10px;
   font-weight: 850;
+
   letter-spacing: 2.3px;
+
   text-transform: uppercase;
 }
 
-.app-hero h1 {
+.apex-hero h1 {
   margin: 0;
+
+  color: var(--gold-light);
+
   font-family: var(--heading-font);
-  font-size: clamp(38px,11vw,55px);
+
+  font-size:
+    clamp(
+      45px,
+      14vw,
+      67px
+    );
+
   font-weight: 850;
-  line-height: .98;
+  line-height: .94;
+
   letter-spacing: -1.8px;
 }
 
-.app-hero h1 span {
+.hero-edition {
   display: block;
-  color: var(--gold);
+
+  margin-top: 11px;
+
+  color: var(--ivory);
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 2.3px;
+
+  text-transform: uppercase;
+}
+
+.hero-tagline {
+  margin: 15px 0 0;
+
+  color: var(--gold-light);
+
+  font-family: var(--editorial-font);
+
+  font-size: 21px;
+  font-style: italic;
+  line-height: 1.35;
 }
 
 .hero-description {
-  margin: 17px 0 0;
+  margin: 12px 0 0;
+
   color: #ddd6ca;
+
   font-size: 14px;
-  line-height: 1.55;
+  line-height: 1.58;
 }
 
-/* QUICK ACTIONS */
-.quick-actions {
-  display: grid;
-  grid-template-columns: repeat(4,minmax(0,1fr));
-  gap: 8px;
+/* =====================================================
+   COVER (FULL UNCROPPED DISPLAY)
+===================================================== */
+
+.cover-card {
+  padding: 0;
+
+  background:
+    radial-gradient(
+      circle at 85% 12%,
+      rgba(197,163,107,.12),
+      transparent 38%
+    ),
+    var(--surface-deep);
 }
 
-.quick-action {
-  min-width: 0;
-  min-height: 88px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 7px;
-  padding: 10px 5px;
-  border: 1px solid var(--line);
-  border-radius: var(--small-radius);
-  background: linear-gradient(145deg,#2c2b26,#1d1d1a);
-  color: var(--gold);
-  cursor: pointer;
-  touch-action: manipulation;
-  box-shadow: 0 9px 22px rgba(0,0,0,.19);
+.cover-image-area {
+  padding:
+    16px
+    14px
+    0;
 }
 
-.quick-action:active {
-  transform: scale(.96);
-  background: #353229;
-}
+.cover-image-frame {
+  width: 100%;
+  max-width: 560px;
 
-.quick-action-icon {
-  width: 27px;
-  height: 27px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
+  margin: 0 auto;
 
-.quick-action-icon svg {
-  width: 25px;
-  height: 25px;
-  fill: currentColor;
-}
+  padding: 7px;
 
-.quick-action-name {
-  overflow: hidden;
-  color: var(--ivory);
-  font-size: 10px;
-  font-weight: 750;
-  line-height: 1.15;
-  text-align: center;
-  text-overflow: ellipsis;
-}
+  border:
+    1px solid
+    var(--line);
 
-/* ORGANISATION */
-.identity-panel {
-  margin-top: 16px;
-  padding: 18px;
-  border: 1px solid var(--line);
-  border-left: 3px solid var(--gold);
-  border-radius: var(--small-radius);
+  border-radius: 12px;
+
   background: var(--background);
+
+  box-shadow:
+    0 20px 32px
+    rgba(0,0,0,.40);
 }
 
-.identity-statement {
-  margin: 0;
-  font-family: var(--heading-font);
-  font-size: 25px;
-  font-weight: 700;
-  line-height: 1.22;
+.cover-image-frame img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
+
+  object-fit: contain;
+  object-position: center;
+
+  border-radius: 7px;
 }
 
-.identity-tagline {
-  margin: 18px 0 0;
-  color: var(--gold);
-  font-size: 10px;
-  font-weight: 850;
-  letter-spacing: 1.8px;
-}
+.cover-caption {
+  padding:
+    20px
+    18px
+    22px;
 
-/* STATEMENT */
-.app-statement {
-  padding: 27px 20px;
   text-align: center;
-  background: linear-gradient(135deg,#25241f,#302e28);
+}
+
+.cover-caption p {
+  margin: 0;
+
+  color: var(--gold-light);
+
+  font-family: var(--editorial-font);
+
+  font-size: 22px;
+  font-style: italic;
+  line-height: 1.35;
+}
+
+.cover-caption span {
+  display: block;
+
+  margin-top: 9px;
+
+  color: var(--muted);
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 1.8px;
+
+  text-transform: uppercase;
+}
+
+/* =====================================================
+   STATEMENT
+===================================================== */
+
+.app-statement {
+  padding:
+    27px
+    20px;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #25241f,
+      #302e28
+    );
 }
 
 .app-statement p {
-  position: relative;
-  z-index: 3;
   margin: 0 0 8px;
+
   color: var(--gold);
+
   font-size: 10px;
   font-weight: 850;
-  letter-spacing: 2.4px;
+
+  letter-spacing: 2.3px;
+
+  text-transform: uppercase;
 }
 
 .app-statement h2 {
-  position: relative;
-  z-index: 3;
   margin: 0;
+
+  color: var(--ivory);
+
   font-family: var(--heading-font);
+
   font-size: 27px;
   font-weight: 800;
   line-height: 1.12;
 }
 
-/* HORIZONTAL SPORTS AND NEWS RAILS */
-.app-rail {
-  display: flex;
-  gap: 11px;
-  margin-top: 20px;
-  padding: 2px 2px 9px;
-  overflow-x: auto;
-  overflow-y: hidden;
-  scroll-snap-type: x mandatory;
-  scroll-padding-inline: 2px;
-  overscroll-behavior-x: contain;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
-  touch-action: pan-x pan-y;
-}
+/* =====================================================
+   ARTICLE INTRODUCTION
+===================================================== */
 
-.app-rail::-webkit-scrollbar {
-  display: none;
-}
+.article-intro {
+  padding: 18px;
 
-.app-slide {
-  flex: 0 0 88%;
-  min-width: 0;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--background);
-  scroll-snap-align: center;
-  scroll-snap-stop: always;
-  touch-action: pan-x pan-y;
-}
+  border:
+    1px solid
+    var(--line);
 
-/* RAIL IMAGES: NATURAL HEIGHT, NO CROPPING */
-.app-slide img {
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-  object-position: center;
+  border-inline-start:
+    3px solid
+    var(--gold);
+
+  border-radius: var(--small-radius);
+
   background: var(--background);
 }
 
-.app-caption {
-  min-height: 56px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 9px 13px;
+.article-intro h2 {
+  margin: 12px 0 0;
+
+  color: var(--ivory);
+
+  font-family: var(--heading-font);
+
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.12;
+
+  letter-spacing: -.8px;
+}
+
+.article-intro p {
+  margin: 15px 0 0;
+
+  color: var(--muted);
+
+  font-family: var(--editorial-font);
+
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* =====================================================
+   ARTICLE NAVIGATION
+===================================================== */
+
+.article-navigation {
+  padding: 18px;
+
+  border:
+    1px solid
+    var(--line);
+
+  border-radius:
+    var(--small-radius);
+
   background: var(--background);
+}
+
+.article-navigation h3 {
+  margin: 0 0 9px;
+
   color: var(--gold);
-  font-size: 13px;
+
+  font-size: 10px;
   font-weight: 850;
-  line-height: 1.25;
-  letter-spacing: 1.3px;
-  text-align: center;
+
+  letter-spacing: 1.8px;
+
   text-transform: uppercase;
 }
 
-/* FORMATS */
-.formats-grid {
-  display: grid;
-  grid-template-columns: 1fr;
+.article-navigation a {
+  min-height: 44px;
+
+  display: flex;
+
+  align-items: center;
+
   gap: 10px;
-  margin-top: 18px;
+
+  padding: 10px 0;
+
+  border-bottom:
+    1px solid
+    rgba(197,163,107,.15);
+
+  color: var(--muted);
+
+  font-size: 13px;
+  line-height: 1.4;
 }
 
-.format-card {
-  padding: 18px;
-  border: 1px solid var(--line);
-  border-radius: var(--small-radius);
-  background: var(--background);
+.article-navigation a:last-child {
+  border-bottom: 0;
 }
 
-.format-number {
-  margin-bottom: 8px;
-  color: var(--bronze);
+.article-navigation a::after {
+  content: "›";
+
+  flex: 0 0 auto;
+
+  margin-inline-start: auto;
+
+  color: var(--gold);
+
+  font-size: 20px;
+}
+
+/* =====================================================
+   EDITORIAL SECTIONS
+===================================================== */
+
+.article-section {
+  scroll-margin-top: 12px;
+}
+
+.article-section + .article-section {
+  margin-top: 38px;
+}
+
+.article-kicker {
+  display: block;
+
+  margin-bottom: 11px;
+
+  color: var(--gold);
+
+  font-size: 10px;
+  font-weight: 850;
+
+  letter-spacing: 1.8px;
+
+  text-transform: uppercase;
+}
+
+.article-section h3 {
+  margin: 0 0 15px;
+
+  color: var(--gold-light);
+
+  font-family: var(--heading-font);
+
   font-size: 27px;
   font-weight: 800;
+  line-height: 1.17;
 }
 
-.format-card h3 {
-  margin: 0 0 7px;
-  font-family: var(--heading-font);
-  font-size: 21px;
+.article-section p {
+  margin: 0 0 17px;
+
+  color: var(--text-soft);
+
+  font-size: 15px;
+  line-height: 1.82;
+}
+
+.article-section p:last-child {
+  margin-bottom: 0;
+}
+
+.article-section strong {
+  color: var(--ivory);
+
   font-weight: 750;
 }
 
-.format-card p {
-  margin: 0;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
+.article-section-dark {
+  margin-right: -18px;
+  margin-left: -18px;
 
-/* VIKQUATHEL */
-.vikquathel-card {
+  padding:
+    25px
+    18px;
+
   background:
-    linear-gradient(90deg,rgba(23,23,21,.96),rgba(23,23,21,.68)),
-    url("https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS001.jpg")
-    center/contain no-repeat;
+    radial-gradient(
+      circle at 88% 7%,
+      rgba(197,163,107,.11),
+      transparent 37%
+    ),
+    linear-gradient(
+      145deg,
+      #302e28,
+      #1a1a18
+    );
+
+  border-top:
+    1px solid
+    var(--line);
+
+  border-bottom:
+    1px solid
+    var(--line);
 }
 
-.vikquathel-card .section-heading {
-  font-size: clamp(39px,12vw,55px);
+.article-section-dark h3 {
+  color: var(--ivory);
 }
 
-/* TWO-PANEL SLIDESHOWS */
-.dual-presentation {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 12px;
-  margin-top: 20px;
+.article-section-dark p {
+  color: #ddd6ca;
 }
 
-.media-card {
-  min-width: 0;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--background);
+/* =====================================================
+   EDITORIAL QUOTE
+===================================================== */
+
+.editorial-quote {
+  margin: 25px 0;
+
+  padding: 18px;
+
+  border-inline-start:
+    3px solid
+    var(--gold);
+
+  border-radius: 12px;
+
+  background:
+    rgba(197,163,107,.09);
 }
 
-/* SLIDESHOW: COMPLETE IMAGE, NATURAL ASPECT RATIO */
-.slideshow-panel {
-  position: relative;
-  width: 100%;
-  height: auto;
-  min-height: 0;
-  overflow: hidden;
-  background: var(--background);
-  touch-action: pan-y;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-  aspect-ratio: auto;
-}
+.editorial-quote p {
+  margin: 0;
 
-.slideshow-panel img {
-  position: relative;
-  inset: auto;
-  width: 100%;
-  height: auto;
-  max-height: none;
-  object-fit: contain;
-  object-position: center;
-  background: var(--background);
-  opacity: 0;
-  transform: none;
-  transition: opacity .65s ease;
-  pointer-events: none;
-}
+  color: var(--gold-light);
 
-.slideshow-panel img:not(.is-active) {
-  display: none;
-}
+  font-family: var(--editorial-font);
 
-.slideshow-panel img.is-active {
-  display: block;
-  opacity: 1;
-  transform: none;
-}
-
-/* MAGAZINE CAPTIONS */
-.magazine-caption {
-  min-height: 104px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 4px;
-  padding: 15px 17px;
-}
-
-.magazine-number {
-  color: var(--bronze);
-  font-size: 9px;
-  font-weight: 850;
-  letter-spacing: 2px;
-}
-
-.magazine-title {
-  color: var(--gold);
-  font-size: 18px;
-  font-weight: 850;
-}
-
-.magazine-statement {
-  color: var(--muted);
-  font-size: 13px;
+  font-size: 20px;
   font-style: italic;
+  line-height: 1.5;
 }
 
-/* FAQ */
-.faq-list {
+/* =====================================================
+   TAGLINE CONCLUSION
+===================================================== */
+
+.tagline-conclusion {
+  margin-top: 25px;
+
+  padding: 20px;
+
+  border:
+    1px solid
+    var(--line);
+
+  border-inline-start:
+    4px solid
+    var(--gold);
+
+  border-radius:
+    var(--small-radius);
+
+  background:
+    linear-gradient(
+      120deg,
+      rgba(197,163,107,.12),
+      var(--background)
+    );
+}
+
+.tagline-conclusion p {
+  margin: 0 0 16px;
+
+  color: var(--text-soft);
+
+  font-family: var(--editorial-font);
+
+  font-size: 16px;
+  line-height: 1.72;
+}
+
+.tagline-conclusion p:last-child {
+  margin-bottom: 0;
+}
+
+.tagline-conclusion .final-tagline {
+  margin-top: 20px;
+
+  color: var(--gold-light);
+
+  font-size: 26px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+/* =====================================================
+   SHARE THE APEX
+===================================================== */
+
+.share-card {
+  background:
+    radial-gradient(
+      circle at 91% 8%,
+      rgba(197,163,107,.13),
+      transparent 38%
+    ),
+    var(--surface);
+}
+
+.share-card .app-button {
+  width: 100%;
+}
+
+.share-icon {
+  width: 20px;
+  height: 20px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+}
+
+.share-icon svg {
+  width: 19px;
+  height: 19px;
+
+  fill: currentColor;
+}
+
+.share-status {
+  min-height: 18px;
+
+  display: block;
+
+  margin-top: 11px;
+
+  color: var(--gold);
+
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/* =====================================================
+   EDITION 001 COLLECTION (FULL UNCROPPED IMAGES)
+===================================================== */
+
+.collection-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(0,1fr)
+    );
+
+  gap: 10px;
+
   margin-top: 18px;
 }
 
-.faq-item {
-  margin-bottom: 9px;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 15px;
-  background: var(--background);
-}
+.magazine-card {
+  min-width: 0;
 
-.faq-item summary {
-  min-height: 56px;
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  padding: 14px 15px;
-  cursor: pointer;
-  list-style: none;
-  font-size: 16px;
-  font-weight: 750;
+  flex-direction: column;
+
+  overflow: hidden;
+
+  border:
+    1px solid
+    var(--line);
+
+  border-radius:
+    var(--small-radius);
+
+  background: var(--background);
+
   touch-action: manipulation;
 }
 
-.faq-item summary::-webkit-details-marker {
-  display: none;
+.magazine-card:active {
+  transform: scale(.98);
 }
 
-.faq-item summary::after {
-  content: "+";
-  flex: 0 0 auto;
+.magazine-card[aria-current="page"] {
+  border-color: var(--gold);
+
+  box-shadow:
+    0 0 0 2px
+    rgba(197,163,107,.13);
+}
+
+.magazine-card img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
+
+  object-fit: contain;
+  object-position: center;
+
+  background: #111;
+}
+
+.magazine-card-copy {
+  margin-top: auto;
+  padding: 11px;
+}
+
+.magazine-card-title {
+  display: block;
+
+  color: var(--ivory);
+
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.magazine-card-edition {
+  display: block;
+
+  margin-top: 4px;
+
   color: var(--gold);
-  font-size: 22px;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 1.4px;
+
+  text-transform: uppercase;
 }
 
-.faq-item[open] summary::after {
-  content: "−";
-}
+/* =====================================================
+   BOTTOM MOBILE TAP MENU (WITH BACK BUTTON)
+===================================================== */
 
-.faq-item p {
-  margin: 0;
-  padding: 0 15px 16px;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-/* BOTTOM MOBILE TAP MENU */
 .bottom-tab-bar {
   position: fixed;
   left: 0;
@@ -893,7 +1160,7 @@ img {
   z-index: 950;
   width: 100%;
   background: rgba(18, 18, 16, 0.97);
-  border-top: 1px solid rgba(197, 163, 107, 0.22);
+  border-top: 2px solid rgba(197, 163, 107, 0.34);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   padding-bottom: env(safe-area-inset-bottom);
@@ -902,28 +1169,26 @@ img {
 
 .bottom-tab-inner {
   width: 100%;
-  max-width: var(--content-width);
+  max-width: 760px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  align-items: stretch;
-  gap: 4px;
-  padding: 6px 8px;
+  align-items: center;
+  gap: 3px;
+  padding: 6px 6px;
 }
 
 .bottom-tab-btn {
   position: relative;
   min-width: 0;
-  width: 100%;
-  height: 54px;
   min-height: 54px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 4px;
-  padding: 6px 4px;
-  border: 1px solid transparent;
+  padding: 6px 3px;
+  border: 2px solid transparent;
   border-radius: 13px;
   background: transparent;
   color: var(--ivory);
@@ -938,28 +1203,31 @@ img {
 
 .bottom-tab-btn.is-active {
   background: rgba(197, 163, 107, 0.20);
-  border-color: rgba(197, 163, 107, 0.34);
+  border-color: rgba(197, 163, 107, 0.55);
   color: var(--gold);
 }
 
-.bottom-tab-btn[data-tab-back="true"] {
-  background: transparent;
-  border-color: transparent;
-  box-shadow: none;
-  color: var(--gold);
+.bottom-tab-btn.is-back {
+  width: 54px;
+  height: 54px;
+  min-height: 54px;
+  margin: 0 auto;
+  padding: 4px;
+  border-radius: 999px;
+  border: 1.5px solid var(--gold);
+  background: radial-gradient(circle at 50% 40%, rgba(197, 163, 107, 0.14), rgba(16, 16, 15, 0.96));
+  color: var(--gold-light);
+  box-shadow: 0 0 12px rgba(197, 163, 107, 0.18);
 }
 
-.bottom-tab-btn[data-tab-back="true"] .bottom-tab-label {
-  color: var(--gold);
-  font-weight: 850;
-  letter-spacing: 0.3px;
-  text-shadow: 0 0 8px rgba(197, 163, 107, 0.45);
+.bottom-tab-btn.is-back:active {
+  background: rgba(197, 163, 107, 0.28);
+  transform: scale(0.93);
 }
 
 .bottom-tab-icon {
   width: 21px;
   height: 21px;
-  flex: 0 0 21px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -970,9 +1238,21 @@ img {
   height: 20px;
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.9;
+  stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+.bottom-tab-btn.is-back .bottom-tab-icon {
+  width: 19px;
+  height: 19px;
+}
+
+.bottom-tab-btn.is-back .bottom-tab-icon svg {
+  width: 18px;
+  height: 18px;
+  stroke: var(--gold-light);
+  stroke-width: 2.2;
 }
 
 .bottom-tab-label {
@@ -980,13 +1260,22 @@ img {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 700;
   line-height: 1.15;
   color: inherit;
 }
 
-/* 21-LANGUAGE SELECTION DRAWER SHEET */
+.bottom-tab-btn.is-back .bottom-tab-label {
+  font-size: 10px;
+  font-weight: 750;
+  color: var(--muted);
+}
+
+/* =====================================================
+   DRAWER SHEET (SECTIONS + 21 LANGUAGES, 2PX BORDER)
+===================================================== */
+
 .more-drawer-backdrop {
   position: fixed;
   inset: 0;
@@ -1011,7 +1300,7 @@ img {
   bottom: calc(66px + env(safe-area-inset-bottom));
   z-index: 945;
   width: 100%;
-  max-width: var(--content-width);
+  max-width: 760px;
   margin: 0 auto;
   padding: 0 12px 10px;
   transform: translateY(24px);
@@ -1030,13 +1319,16 @@ img {
 
 .more-drawer-panel {
   background: var(--surface);
-  border: 1px solid var(--line);
+  border: 2px solid var(--line-strong);
   border-radius: var(--radius);
   padding: 16px;
   box-shadow: 0 -10px 36px rgba(0, 0, 0, 0.65);
-  max-height: 62vh;
+  max-height: 66vh;
   display: flex;
   flex-direction: column;
+  overflow-y: auto;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
 }
 
 .more-drawer-header {
@@ -1063,7 +1355,7 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line-strong);
   border-radius: 999px;
   background: var(--background);
   color: var(--ivory);
@@ -1072,13 +1364,57 @@ img {
   cursor: pointer;
 }
 
+.more-drawer-sections-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.more-section-btn {
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: var(--background);
+  color: var(--ivory);
+  font-size: 12px;
+  font-weight: 750;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.more-section-btn:active {
+  background: rgba(197, 163, 107, 0.18);
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.more-section-chevron {
+  color: var(--gold);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.more-drawer-subtitle {
+  margin: 4px 0 10px;
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
 .more-drawer-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
-  overflow-y: auto;
-  padding-right: 2px;
-  -webkit-overflow-scrolling: touch;
 }
 
 .more-drawer-item {
@@ -1088,7 +1424,7 @@ img {
   justify-content: space-between;
   gap: 8px;
   padding: 10px 12px;
-  border: 1px solid var(--line);
+  border: 2px solid var(--line);
   border-radius: 14px;
   background: var(--background);
   color: var(--ivory);
@@ -1117,386 +1453,285 @@ img {
   color: var(--gold);
 }
 
-/* CHRISTMAS CAP, WRAPPED LIGHTS, MULTI-SIZE TREES & REAL SNOWDROPS */
-.xmas-cap-svg {
-  position: absolute;
-  top: -24px;
-  right: -18px;
-  width: 78px;
-  height: 62px;
-  z-index: 8;
-  pointer-events: none;
-  transform: rotate(15deg);
-  filter: drop-shadow(0 5px 10px rgba(0,0,0,.55));
+/* =====================================================
+   GOOGLE TRANSLATE (OFF-SCREEN & CLEAN)
+===================================================== */
+
+#google_translate_element {
+  display: block !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: -10000px !important;
+  width: 1px !important;
+  height: 1px !important;
+  max-width: 1px !important;
+  max-height: 1px !important;
+  overflow: hidden !important;
+  opacity: 0.001 !important;
+  pointer-events: none !important;
+  z-index: -1 !important;
 }
 
-.xmas-tree-cap {
-  position: absolute;
-  top: -13px;
-  right: -10px;
-  width: 34px;
-  height: 27px;
-  z-index: 5;
-  pointer-events: none;
-  transform: rotate(18deg);
-  filter: drop-shadow(0 3px 6px rgba(0,0,0,.45));
+.goog-te-banner-frame,
+iframe.goog-te-banner-frame,
+.goog-te-menu-frame,
+iframe.goog-te-menu-frame,
+.goog-te-balloon-frame,
+iframe.goog-te-balloon-frame,
+#goog-gt-tt,
+.goog-te-tooltip-container,
+.goog-tooltip,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-ORHb,
+.VIpgJd-ZVi9od-ORHb-KE6vqe,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
+body > .skiptranslate {
+  display: none !important;
+
+  visibility: hidden !important;
+  opacity: 0 !important;
+
+  pointer-events: none !important;
 }
 
-.xmas-tree-item {
-  position: relative;
-  display: inline-flex;
-  align-items: flex-end;
-  justify-content: center;
-  pointer-events: none;
-  will-change: transform;
+.goog-text-highlight {
+  background: transparent !important;
+
+  border: 0 !important;
+
+  box-shadow: none !important;
+
+  color: inherit !important;
 }
 
-.xmas-tree-item.phase-a {
-  animation: xmasSwayA 4.6s ease-in-out infinite;
-  transform-origin: bottom center;
+html,
+html.translated-ltr,
+html.translated-rtl,
+body,
+body.translated-ltr,
+body.translated-rtl {
+  top: 0 !important;
+
+  margin-top: 0 !important;
+  padding-top: 0 !important;
 }
 
-.xmas-tree-item.phase-b {
-  animation: xmasSwayB 5.2s ease-in-out infinite;
-  animation-delay: -2.1s;
-  transform-origin: bottom center;
-}
+/* =====================================================
+   RESPONSIVE RTL
+===================================================== */
 
-.xmas-tree-item.phase-c {
-  animation: xmasSwayA 4.1s ease-in-out infinite reverse;
-  animation-delay: -1.1s;
-  transform-origin: bottom center;
-}
-
-@keyframes xmasSwayA {
-  0%, 100% { transform: rotate(0deg); }
-  50% { transform: rotate(2deg); }
-}
-
-@keyframes xmasSwayB {
-  0%, 100% { transform: rotate(0deg); }
-  50% { transform: rotate(-2deg); }
-}
-
-.xmas-tree-svg {
-  display: block;
-  filter: drop-shadow(0 6px 14px rgba(0,0,0,.45));
-}
-
-.xmas-size-big .xmas-tree-svg {
-  width: 78px;
-  height: 104px;
-}
-
-.xmas-size-medium .xmas-tree-svg {
-  width: 58px;
-  height: 78px;
-}
-
-.xmas-size-small .xmas-tree-svg {
-  width: 42px;
-  height: 58px;
-}
-
-.xmas-size-big .xmas-tree-cap {
-  top: -13px;
-  right: -10px;
-  width: 34px;
-  height: 27px;
-}
-
-.xmas-size-medium .xmas-tree-cap {
-  top: -10px;
-  right: -8px;
-  width: 26px;
-  height: 21px;
-}
-
-.xmas-size-small .xmas-tree-cap {
-  top: -8px;
-  right: -6px;
-  width: 20px;
-  height: 16px;
-}
-
-.xmas-card-trees {
-  position: relative;
-  display: flex;
-  align-items: flex-end;
-  justify-content: flex-end;
-  gap: 8px;
-  margin-top: 14px;
-  padding-top: 8px;
-  pointer-events: none;
-  z-index: 2;
-}
-
-.xmas-card-trees.left-align {
-  justify-content: flex-start;
-}
-
-@keyframes xmasStarPulse {
-  0%, 100% { transform: scale(1); opacity: .92; }
-  50% { transform: scale(1.15); opacity: 1; }
-}
-
-.xmas-star-glow {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: xmasStarPulse 2.4s ease-in-out infinite;
-}
-
-@keyframes xmasLightChase {
-  0%, 100% { opacity: 1; transform: scale(1.12); }
-  50% { opacity: .22; transform: scale(.75); }
-}
-
-.xmas-bulb {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: xmasLightChase 1.5s ease-in-out infinite;
-  will-change: opacity, transform;
-}
-
-.xmas-snow-layer {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 1200;
-  overflow: hidden;
-}
-
-.xmas-snowflake {
-  position: absolute;
-  top: -24px;
-  left: var(--x, 50%);
-  width: var(--size, 3.5px);
-  height: var(--size, 3.5px);
-  border-radius: 999px;
-  background: radial-gradient(circle at 32% 32%, #ffffff 0%, #f0f8ff 60%, rgba(225,242,255,.85) 100%);
-  box-shadow: 0 0 6px rgba(255,255,255,.85), 0 1px 3px rgba(0,0,0,.45);
-  opacity: var(--op, .85);
-  will-change: transform;
-  animation:
-    xmasSnowFall var(--fall-dur, 7.5s) linear infinite,
-    xmasSnowDrift var(--drift-dur, 2.8s) ease-in-out infinite alternate;
-  animation-delay: var(--delay, 0s);
-}
-
-@keyframes xmasSnowFall {
-  0% { transform: translate3d(0, -24px, 0); }
-  100% { transform: translate3d(0, 105vh, 0); }
-}
-
-@keyframes xmasSnowDrift {
-  0% { margin-left: calc(var(--drift, 18px) * -1); }
-  100% { margin-left: var(--drift, 18px); }
-}
-
-/* RTL */
 html[dir="rtl"] body {
   direction: rtl;
   text-align: right;
+
+  line-height: 1.68;
 }
 
-html[dir="rtl"] .section-label,
-html[dir="rtl"] .eyebrow {
+html[dir="rtl"] .section-heading,
+html[dir="rtl"] .section-intro,
+html[dir="rtl"] .app-copy,
+html[dir="rtl"] .hero-description,
+html[dir="rtl"] .article-intro,
+html[dir="rtl"] .article-section,
+html[dir="rtl"] .tagline-conclusion {
   text-align: right;
 }
 
+html[dir="rtl"] .hero-content {
+  align-items: flex-start;
+}
+
+html[dir="rtl"] .hero-logo {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+html[dir="rtl"] .gold-line {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+html[dir="rtl"] .article-navigation a::after {
+  transform: scaleX(-1);
+}
+
+html[dir="rtl"] .bottom-tab-btn.is-back .bottom-tab-icon svg {
+  transform: scaleX(-1);
+}
+
+html[dir="rtl"] .section-label,
+html[dir="rtl"] .eyebrow,
+html[dir="rtl"] .hero-kicker,
+html[dir="rtl"] .hero-edition,
+html[dir="rtl"] .article-kicker,
+html[dir="rtl"] .magazine-card-edition {
+  letter-spacing: .8px;
+}
+
+html[dir="rtl"] .apex-hero h1,
+html[dir="rtl"] .section-heading,
+html[dir="rtl"] .article-intro h2,
+html[dir="rtl"] .article-section h3 {
+  letter-spacing: 0;
+  line-height: 1.18;
+}
+
+html[dir="rtl"] .more-section-btn,
 html[dir="rtl"] .more-drawer-item {
   text-align: right;
 }
 
-/* SMALL ANDROID PHONES */
+/* =====================================================
+   VERY SMALL PHONES
+===================================================== */
+
 @media (max-width: 350px) {
-  .quick-actions {
-    grid-template-columns: repeat(2,minmax(0,1fr));
+  :root {
+    --page-gap: 11px;
   }
 
-  .quick-action {
-    min-height: 74px;
-  }
+  .app-view {
+    padding-right:
+      max(
+        9px,
+        env(safe-area-inset-right)
+      );
 
-  .hero-content {
-    min-height: 580px;
+    padding-left:
+      max(
+        9px,
+        env(safe-area-inset-left)
+      );
   }
 
   .app-card {
     padding: 15px;
   }
 
-  .app-slide {
-    flex-basis: 94%;
+  .hero-content {
+    min-height:
+      min(
+        560px,
+        82svh
+      );
+
+    padding:
+      22px
+      16px
+      20px;
+  }
+
+  .hero-logo {
+    width: 118px;
+
+    margin-bottom: 13px;
+  }
+
+  .apex-hero h1 {
+    font-size: 41px;
+  }
+
+  .hero-tagline {
+    font-size: 18px;
+  }
+
+  .article-intro {
+    padding: 15px;
+  }
+
+  .article-intro h2 {
+    font-size: 27px;
+  }
+
+  .article-section h3 {
+    font-size: 23px;
+  }
+
+  .article-section p {
+    font-size: 14px;
+  }
+
+  .collection-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .magazine-card-copy {
+    padding: 9px;
+  }
+
+  .app-button {
+    width: 100%;
   }
 
   .bottom-tab-label {
-    font-size: 10px;
+    font-size: 9.5px;
   }
 
+  .bottom-tab-btn.is-back {
+    width: 48px;
+    height: 48px;
+    min-height: 48px;
+  }
+
+  .more-drawer-sections-grid,
   .more-drawer-grid {
     grid-template-columns: 1fr;
   }
-
-  .xmas-cap-svg {
-    top: -18px;
-    right: -14px;
-    width: 60px;
-    height: 48px;
-  }
 }
 
-/* ANDROID PHONES */
-@media (min-width: 351px) and (max-width: 560px) {
+/* =====================================================
+   MOBILE LANDSCAPE
+===================================================== */
+
+@media (orientation: landscape) and (max-height: 600px) {
   .hero-content {
-    min-height: 620px;
-  }
+    min-height: 470px;
 
-  .app-slide {
-    flex-basis: 88%;
-  }
-}
-
-/* ANDROID TABLETS */
-@media (min-width: 561px) {
-  :root {
-    --content-width: 760px;
-    --page-gap: 17px;
-  }
-
-  .app-view {
-    padding-right: 20px;
-    padding-left: 20px;
-  }
-
-  .app-card {
-    padding: 23px;
-  }
-
-  .hero-content {
-    min-height: 650px;
-    padding: 36px;
-  }
-
-  .app-slide {
-    flex-basis: 65%;
-  }
-
-  .formats-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
-  }
-
-  .dual-presentation {
-    grid-template-columns: repeat(2,minmax(0,1fr));
-    gap: 14px;
-  }
-
-  .magazine-caption {
-    min-height: 120px;
-  }
-}
-
-/* LARGER ANDROID TABLETS */
-@media (min-width: 768px) {
-  :root {
-    --content-width: 960px;
-  }
-
-  .app-view {
-    padding: 18px 26px 40px;
-    gap: 18px;
-  }
-
-  .app-card {
-    padding: 28px;
-  }
-
-  .hero-content {
-    min-height: 690px;
-    padding: 44px;
+    padding:
+      21px
+      19px;
   }
 
   .hero-logo {
-    width: 160px;
+    width: 104px;
+
+    margin-bottom: 11px;
   }
 
-  .app-hero h1 {
-    max-width: 750px;
-    font-size: clamp(52px,7vw,76px);
+  .apex-hero h1 {
+    font-size:
+      clamp(
+        42px,
+        8vw,
+        60px
+      );
   }
 
   .hero-description {
-    max-width: 620px;
-    font-size: 16px;
-  }
-
-  .section-heading {
-    font-size: 42px;
-  }
-
-  .dual-presentation {
-    gap: 18px;
-  }
-
-  .app-slide {
-    flex-basis: 48%;
-  }
-
-  .sports-rail .app-slide {
-    flex-basis: 54%;
-  }
-
-  .formats-grid {
-    grid-template-columns: repeat(3,minmax(0,1fr));
-  }
-
-  .identity-statement {
-    font-size: 31px;
+    max-width: 590px;
   }
 }
 
-/* WIDE TABLET LAYOUT: STILL THE SAME APP VIEW */
-@media (min-width: 1000px) {
-  :root {
-    --content-width: 1080px;
-  }
+/* =====================================================
+   REDUCED MOTION
+===================================================== */
 
-  .hero-content {
-    min-height: 720px;
-    padding: 52px;
-  }
-
-  .app-slide {
-    flex-basis: 42%;
-  }
-}
-
-/* LANDSCAPE ANDROID SCREENS */
-@media (orientation: landscape) and (max-height: 500px) {
-  .hero-content {
-    min-height: 480px;
-    padding: 20px;
-  }
-
-  .hero-logo {
-    width: 105px;
-  }
-}
-
-/* REDUCED MOTION */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
-    scroll-behavior: auto !important;
-    animation-duration: .01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: .01ms !important;
-  }
+    scroll-behavior:
+      auto !important;
 
-  .xmas-snow-layer,
-  .xmas-snowflake {
-    display: none !important;
+    animation-duration:
+      .01ms !important;
+
+    animation-iteration-count:
+      1 !important;
+
+    transition-duration:
+      .01ms !important;
   }
 }
 </style>
@@ -1504,16 +1739,25 @@ html[dir="rtl"] .more-drawer-item {
 
 <body>
 
-<div id="google_translate_element" aria-hidden="true"></div>
+<!-- Hidden translation engine. -->
+<div
+  id="google_translate_element"
+  class="notranslate"
+  translate="no"
+  aria-hidden="true"
+></div>
 
 <main class="app-view">
 
-<!-- HERO -->
-<section class="app-card app-hero" id="home">
+<!-- =====================================================
+     THE APEX HERO
+====================================================== -->
+
+<section class="app-card apex-hero" id="home">
 
   <img
     class="hero-background"
-    src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0010.jpg"
+    src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-APEX-Edition001.jpg"
     alt=""
     loading="eager"
     fetchpriority="high"
@@ -1521,609 +1765,736 @@ html[dir="rtl"] .more-drawer-item {
 
   <div class="hero-content">
 
-    <div class="hero-logo-wrap">
-      <img
-        class="hero-logo"
-        src="https://www.phrinusomyis.com/phrinusomyis_logo.png"
-        alt="PHRINUSOMYIS"
-        width="145"
-        loading="eager"
-      >
-    </div>
+    <img
+      class="hero-logo"
+      src="https://www.phrinusomyis.com/phrinusomyis_logo.png"
+      alt="PHRINUSOMYIS"
+      width="140"
+      loading="eager"
+    >
 
     <p class="hero-kicker">
-      COMMANDING THE WORLD STAGE™
+      <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+      Magazine
     </p>
 
     <h1>
-      INTERNATIONAL SPORT
-      <span>ORIGINAL COMPETITION</span>
+      THE APEX
     </h1>
 
-    <p class="hero-description">
-      Original sporting formats, distinct competitions
-      and a different stage for sport. <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>
-      brings sporting ambition and original competition
-      to the international stage.
+    <span class="hero-edition">
+      Edition 001
+    </span>
+
+    <p class="hero-tagline">
+      The height is only the beginning.
     </p>
 
-    <button class="app-button" type="button" data-scroll-target="sports">
-      Explore Sports
+    <p class="hero-description">
+      An editorial exploration of achievement, excellence,
+      ambition, responsibility and the standards that define
+      how far individuals and societies can rise.
+    </p>
+
+    <button
+      class="app-button"
+      type="button"
+      data-scroll-target="apex-article"
+    >
+      Read The Apex
     </button>
 
   </div>
-</section>
-
-<!-- QUICK ACTIONS -->
-<section class="quick-actions" aria-label="Content shortcuts">
-
-  <button class="quick-action" type="button" data-scroll-target="sports">
-    <span class="quick-action-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24">
-        <path d="M7 4h10v3h3v3c0 3-2.1 5.4-5 5.9V18h3v2H6v-2h3v-2.1C6.1 15.4 4 13 4 10V7h3V4Zm2 2v4a3 3 0 0 0 6 0V6H9ZM6 9v1c0 1.6.9 3 2.3 3.6A5 5 0 0 1 7 10V9H6Zm11 0v1a5 5 0 0 1-1.3 3.6A3.9 3.9 0 0 0 18 10V9h-1Z"/>
-      </svg>
-    </span>
-    <span class="quick-action-name">Sports</span>
-  </button>
-
-  <button class="quick-action" type="button" data-scroll-target="competitions">
-    <span class="quick-action-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24">
-        <path d="M12 2 3 6v6c0 5.2 3.8 9.7 9 10 5.2-.3 9-4.8 9-10V6l-9-4Zm0 3.1L18 7.8V12c0 3.6-2.4 6.7-6 7.7-3.6-1-6-4.1-6-7.7V7.8l6-2.7Z"/>
-      </svg>
-    </span>
-    <span class="quick-action-name">Competitions</span>
-  </button>
-
-  <button class="quick-action" type="button" data-scroll-target="news">
-    <span class="quick-action-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24">
-        <path d="M4 3h13a2 2 0 0 1 2 2v1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a3 3 0 0 1-3-3V5a2 2 0 0 1 2-2Zm0 2v13a1 1 0 0 0 1 1h12V5H4Zm15 3v11h1V8h-1ZM6 7h8v2H6V7Zm0 4h8v2H6v-2Zm0 4h5v2H6v-2Z"/>
-      </svg>
-    </span>
-    <span class="quick-action-name">News</span>
-  </button>
-
-  <button class="quick-action" type="button" data-scroll-target="magazine">
-    <span class="quick-action-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24">
-        <path d="M3 4.5A3.5 3.5 0 0 1 6.5 1H11a2 2 0 0 1 2 2v16.2c-.7-.8-1.7-1.2-3-1.2H6.5A3.5 3.5 0 0 0 3 21.5v-17Zm18 0v17A3.5 3.5 0 0 0 17.5 18H14V3a2 2 0 0 1 2-2h1.5A3.5 3.5 0 0 1 21 4.5Z"/>
-      </svg>
-    </span>
-    <span class="quick-action-name">Magazine</span>
-  </button>
 
 </section>
 
-<!-- ORGANISATION -->
-<section class="app-card" id="organisation">
+<!-- =====================================================
+     COVER
+====================================================== -->
 
-  <p class="section-label">The Organisation</p>
+<section class="app-card cover-card" id="cover-section">
 
-  <h2 class="section-heading">
-    A distinct position in international sport.
+  <div class="cover-image-area">
+
+    <div class="cover-image-frame">
+
+      <img
+        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-APEX-Edition001.jpg"
+        alt="THE APEX — PHRINUSOMYIS Magazine Edition 001"
+        loading="eager"
+      >
+
+    </div>
+
+  </div>
+
+  <div class="cover-caption">
+
+    <p>
+      The height is only the beginning.
+    </p>
+
+    <span>
+      Edition 001
+    </span>
+
+  </div>
+
+</section>
+
+<!-- =====================================================
+     THE APEX STATEMENT
+====================================================== -->
+
+<section class="app-statement" id="statement-section">
+
+  <p>
+    THE APEX
+  </p>
+
+  <h2>
+    THE SUMMIT DOES NOT CLOSE THE STORY.
   </h2>
 
-  <div class="gold-line"></div>
+</section>
 
-  <p class="app-copy">
-    Sport is a world of competition, achievement and moments
-    that transcend borders. Sport is shaped by the people who
-    take the stage, the contests that capture the imagination
-    and the performances that become part of history.
-  </p>
+<!-- =====================================================
+     ARTICLE INTRODUCTION
+====================================================== -->
 
-  <p class="app-copy">
-    <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> stands within this world with a distinctive
-    international identity. Originality, competitive excellence
-    and the significance of the world stage come together.
-  </p>
+<article
+  class="app-card"
+  id="apex-article"
+>
 
-  <div class="identity-panel">
-    <p class="eyebrow"><span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span></p>
-    <p class="identity-statement">
-      Original sporting formats.
-      Distinct competitions.
-      A different stage for sport.
+  <header class="article-intro">
+
+    <div class="eyebrow">
+      The Apex · Editorial
+    </div>
+
+    <h2>
+      The Meaning of the Highest Point
+    </h2>
+
+    <p>
+      The highest point is often understood as a destination.
+      It is the place reached after a long sequence of effort,
+      decisions and challenges. Yet reaching a position and
+      understanding what that position represents are two
+      different things.
     </p>
-    <p class="identity-tagline">COMMANDING THE WORLD STAGE™</p>
+
+  </header>
+
+</article>
+
+<!-- =====================================================
+     ARTICLE NAVIGATION
+====================================================== -->
+
+<section class="app-card app-card-dark" id="inside-apex">
+
+  <p class="section-label">
+    Inside The Apex
+  </p>
+
+  <h2 class="section-heading">
+    Explore the editorial.
+  </h2>
+
+  <div class="article-navigation">
+
+    <h3>
+      In This Edition
+    </h3>
+
+    <a href="#meaning">
+      The Meaning of the Highest Point
+    </a>
+
+    <a href="#standard">
+      The Standard Behind Achievement
+    </a>
+
+    <a href="#stand-apart">
+      What It Takes to Stand Apart
+    </a>
+
+    <a href="#responsibility">
+      The Responsibility of the Position
+    </a>
+
+    <a href="#beyond-arrival">
+      Beyond Arrival
+    </a>
+
+    <a href="#final-perspective">
+      The Apex Perspective
+    </a>
+
   </div>
 
 </section>
 
-<!-- WORLD OF SPORT -->
-<section class="app-card app-card-dark" id="sports">
+<!-- =====================================================
+     COMPLETE ARTICLE
+====================================================== -->
 
-  <p class="section-label">The World of Sport</p>
+<article class="app-card" id="article-body-card">
 
-  <h2 class="section-heading">Sport takes centre stage.</h2>
+  <!-- MEANING OF THE HIGHEST POINT -->
+
+  <section
+    class="article-section"
+    id="meaning"
+  >
+
+    <span class="article-kicker">
+      The Apex · Editorial
+    </span>
+
+    <h3>
+      The Meaning of the Highest Point
+    </h3>
+
+    <p>
+      The highest point is often understood as a destination.
+      It is the place reached after a long sequence of effort,
+      decisions and challenges. Yet reaching a position and
+      understanding what that position represents are two
+      different things.
+    </p>
+
+    <p>
+      An achievement can be measured by its result, but its
+      full significance is found in the circumstances that
+      produced it. The work behind the result, the standard
+      required to reach it and the responsibility that comes
+      with it all form part of the larger picture.
+    </p>
+
+    <p>
+      Across sport, leadership, performance and human
+      achievement, the idea of the apex carries a particular
+      weight. It represents a point at which preparation meets
+      opportunity and ability is tested against the demands
+      of the moment.
+    </p>
+
+    <blockquote class="editorial-quote">
+
+      <p>
+        Reaching the top is an achievement. What it
+        represents is the larger story.
+      </p>
+
+    </blockquote>
+
+  </section>
+
+  <!-- STANDARD BEHIND ACHIEVEMENT -->
+
+  <section
+    class="article-section"
+    id="standard"
+  >
+
+    <h3>
+      The Standard Behind Achievement
+    </h3>
+
+    <p>
+      Exceptional performance rarely comes from one isolated
+      act. It is built through repeated decisions, discipline
+      and the willingness to meet demanding standards over
+      time.
+    </p>
+
+    <p>
+      In competition, the difference between participation
+      and distinction can be found in details that are not
+      always immediately visible. Preparation, consistency,
+      awareness and execution influence the outcome long
+      before it becomes a result that others can recognise.
+    </p>
+
+    <p>
+      The same principle extends beyond competition. In any
+      field, meaningful achievement is shaped by the quality
+      of the work and the standards maintained throughout
+      the process.
+    </p>
+
+  </section>
+
+  <!-- WHAT IT TAKES TO STAND APART -->
+
+  <section
+    class="article-section article-section-dark"
+    id="stand-apart"
+  >
+
+    <span class="article-kicker">
+      Beyond the Result
+    </span>
+
+    <h3>
+      What It Takes to Stand Apart
+    </h3>
+
+    <p>
+      Distinction is not created by recognition alone.
+      Recognition may follow an achievement, but it does not
+      create the ability or judgement that made the achievement
+      possible.
+    </p>
+
+    <p>
+      To stand apart requires more than reaching a particular
+      position. It requires an understanding of the demands
+      of that position and the capacity to meet them
+      consistently. The standard must exist before the
+      recognition arrives.
+    </p>
+
+    <p>
+      This is especially clear in sport, where performance
+      is examined in real time. Conditions change, opponents
+      adapt and the pressure of a contest can expose the
+      smallest differences in preparation and execution.
+    </p>
+
+  </section>
+
+  <!-- RESPONSIBILITY -->
+
+  <section
+    class="article-section article-section-dark"
+    id="responsibility"
+  >
+
+    <h3>
+      The Responsibility of the Position
+    </h3>
+
+    <p>
+      The highest position also brings a different perspective.
+      It changes the expectations placed on the individual,
+      the organisation or the team that occupies it.
+    </p>
+
+    <p>
+      An achievement may mark the conclusion of one challenge,
+      but it can also establish a new reference point. What
+      was once considered exceptional becomes the standard
+      against which the next performance is measured.
+    </p>
+
+    <p>
+      In that sense, the apex is not simply about arrival.
+      It is also about what follows.
+    </p>
+
+  </section>
+
+  <!-- BEYOND ARRIVAL -->
+
+  <section
+    class="article-section"
+    id="beyond-arrival"
+  >
+
+    <span class="article-kicker">
+      The Apex · Edition 001
+    </span>
+
+    <h3>
+      Beyond Arrival
+    </h3>
+
+    <p>
+      Every achievement has its own circumstances and its own
+      meaning. Some are remembered for the difficulty of the
+      challenge, others for the quality of the performance or
+      the influence they have on what comes next.
+    </p>
+
+    <p>
+      The highest point is therefore more than a position on
+      a scale. It is a measure of what has been accomplished
+      and a point from which new expectations emerge.
+    </p>
+
+    <p>
+      The achievement deserves recognition. The standard
+      behind it deserves attention.
+    </p>
+
+    <blockquote class="editorial-quote">
+
+      <p>
+        The measure of achievement extends beyond the
+        moment it is reached.
+      </p>
+
+    </blockquote>
+
+  </section>
+
+  <!-- FINAL PERSPECTIVE -->
+
+  <section
+    class="article-section"
+    id="final-perspective"
+  >
+
+    <div class="tagline-conclusion">
+
+      <p>
+        Every height reached changes the perspective from
+        which the journey is understood. What once appeared
+        distant becomes a new point of reference. What once
+        seemed like the final destination reveals another
+        set of possibilities, responsibilities and expectations.
+      </p>
+
+      <p>
+        Achievement is therefore not simply the act of
+        reaching the highest point. It is the beginning of
+        a different understanding of what can be accomplished,
+        what must be maintained and what remains possible
+        beyond the position already attained.
+      </p>
+
+      <p>
+        The summit does not close the story. It changes the
+        view and reveals what lies beyond it.
+      </p>
+
+      <p class="final-tagline">
+        The height is only the beginning.
+      </p>
+
+    </div>
+
+  </section>
+
+</article>
+
+<!-- =====================================================
+     SHARE THE APEX
+====================================================== -->
+
+<section
+  class="app-card share-card"
+  id="share-section"
+  aria-label="Share The Apex"
+>
+
+  <p class="section-label">
+    Share The Apex
+  </p>
+
+  <h2 class="section-heading">
+    Share this story with friends and family.
+  </h2>
 
   <p class="section-intro">
-    Across the world, sport brings together extraordinary
-    performances, remarkable achievements and moments
-    that define generations.
+    Share THE APEX — Edition 001 directly from the app.
   </p>
 
-  <div class="app-rail sports-rail" data-app-rail>
+  <button
+    class="app-button"
+    id="shareArticle"
+    type="button"
+    aria-label="Share The Apex Edition 001"
+  >
 
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0010.jpg" alt="Sports in action" loading="lazy" decoding="async">
-      <div class="app-caption">Sports the Light</div>
-    </article>
+    <span
+      class="share-icon"
+      aria-hidden="true"
+    >
+      <svg viewBox="0 0 24 24">
+        <path d="M18 16a3 3 0 0 0-2.4 1.2L8.9 13.8a3.2 3.2 0 0 0 0-3.6l6.7-3.4A3 3 0 1 0 15 5c0 .2 0 .4.1.6L8.4 9A3 3 0 1 0 6 15c1 0 1.8-.4 2.4-1l6.7 3.4A3 3 0 1 0 18 16Z"/>
+      </svg>
+    </span>
 
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0011.jpg" alt="Resilience" loading="lazy" decoding="async">
-      <div class="app-caption">Resilience</div>
-    </article>
+    Share Article
 
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0012.jpg" alt="Excellence" loading="lazy" decoding="async">
-      <div class="app-caption">Excellence</div>
-    </article>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0013.jpg" alt="Glory" loading="lazy" decoding="async">
-      <div class="app-caption">Glory</div>
-    </article>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0014.jpg" alt="Records" loading="lazy" decoding="async">
-      <div class="app-caption">Records</div>
-    </article>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0015.jpg" alt="Greatness" loading="lazy" decoding="async">
-      <div class="app-caption">Greatness</div>
-    </article>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0016.jpg" alt="Speed" loading="lazy" decoding="async">
-      <div class="app-caption">Speed</div>
-    </article>
-
-    <article class="app-slide">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS0017.jpg" alt="Legacy" loading="lazy" decoding="async">
-      <div class="app-caption">Legacy</div>
-    </article>
-
-  </div>
-
-  <p class="section-intro">
-    Sport reflects human ambition, extraordinary performance
-    and the pursuit of excellence.
-  </p>
-
-</section>
-
-<!-- STATEMENT -->
-<section class="app-statement" id="statement-band">
-  <p><span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span></p>
-  <h2>THE RULES ARE NO LONGER THE SAME.</h2>
-</section>
-
-<!-- ZEAVIQ SPORTS -->
-<section class="app-card app-card-dark" id="zeaviq">
-
-  <p class="section-label">A <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> Concept</p>
-
-  <h2 class="section-heading">ZEAVIQ SPORTS™</h2>
-
-  <div class="gold-line"></div>
-
-  <p class="app-copy">
-    ZEAVIQ SPORTS™ occupies a distinct place within the sporting
-    identity of <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>. ZEAVIQ SPORTS™ represents an
-    original expression of competition where sporting ambition,
-    competitive intensity and the experience of the world
-    stage converge.
-  </p>
-
-  <p class="app-copy">
-    The identity of ZEAVIQ SPORTS™ is reflected in original
-    sporting competitions, each carrying a distinct character,
-    competitive purpose and place within the wider world
-    of sport.
-  </p>
-
-  <button class="app-button" type="button" data-scroll-target="competitions">
-    Explore Competitions
   </button>
 
+  <span
+    class="share-status"
+    id="shareStatus"
+    role="status"
+    aria-live="polite"
+  ></span>
+
 </section>
 
-<!-- ORIGINAL FORMATS -->
-<section class="app-card app-card-dark" id="formats">
+<!-- =====================================================
+     EDITION 001 COLLECTION
+====================================================== -->
 
-  <p class="section-label">Original Sporting Formats</p>
+<section class="app-card app-card-dark" id="collection-section">
 
-  <h2 class="section-heading">Beyond conventional competition.</h2>
+  <p class="section-label">
+    <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+    Magazine
+  </p>
+
+  <h2 class="section-heading">
+    Edition 001 Collection.
+  </h2>
 
   <p class="section-intro">
-    Original sporting formats bring distinctive identities,
-    competitive experiences and new dimensions to the
-    sporting stage.
+    Continue through the ten editorial perspectives
+    of Edition 001.
   </p>
 
-  <div class="formats-grid">
+  <div class="collection-grid">
 
-    <article class="format-card">
-      <div class="format-number">01</div>
-      <h3>Original Formats</h3>
-      <p>
-        Distinctive sporting identities,
-        competitive experiences and original formats.
-      </p>
-    </article>
-
-    <article class="format-card">
-      <div class="format-number">02</div>
-      <h3>Competition Administration</h3>
-      <p>
-        Sporting competitions under the ownership
-        and administration of <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>.
-      </p>
-    </article>
-
-    <article class="format-card">
-      <div class="format-number">03</div>
-      <h3>ZEAVIQ SPORTS™</h3>
-      <p>
-        A distinctive sporting identity within
-        the <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> world of competition.
-      </p>
-    </article>
-
-  </div>
-
-</section>
-
-<!-- VIKQUATHEL -->
-<section class="app-card vikquathel-card" id="vikquathel">
-
-  <p class="section-label">Within ZEAVIQ SPORTS™</p>
-
-  <h2 class="section-heading">VIKQUATHEL™</h2>
-
-  <div class="gold-line"></div>
-
-  <p class="app-copy">
-    VIKQUATHEL™ stands as a distinctive competition within
-    ZEAVIQ SPORTS™, defined by the human response to pressure,
-    endurance, resolve and performance when the challenge
-    reaches its greatest intensity.
-  </p>
-
-  <button class="app-button" type="button" data-scroll-target="competitions">
-    Discover the Competition
-  </button>
-
-</section>
-
-<!-- COMPETITIONS -->
-<section class="app-card" id="competitions">
-
-  <p class="section-label">The Competitive Stage</p>
-
-  <h2 class="section-heading">One contest. One winner.</h2>
-
-  <p class="section-intro">
-    Each competition carries a distinct identity,
-    character and place on the world stage.
-  </p>
-
-  <div class="dual-presentation">
-
-    <article class="media-card">
-
-      <div
-        class="slideshow-panel"
-        data-slideshow
-        data-caption="competition-caption-one"
-        data-interval="6200"
-        role="group"
-        aria-label="Competition slideshow. Swipe horizontally or tap to change images."
-        tabindex="0"
+    <a
+      class="magazine-card"
+      href="https://khyvv.phrinusomyis.com/magazine/the-edgewise"
+      data-app-link="internal"
+    >
+      <img
+        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-EDGEWISE-Edition001.jpg"
+        alt="The Edgewise Edition 001"
+        loading="lazy"
       >
 
-        <img class="is-active" src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS001.jpg" alt="Competition" data-label="COMPETITION" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS002.jpg" alt="Athleticism" data-label="ATHLETICISM" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS003.jpg" alt="Endurance" data-label="ENDURANCE" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS004.jpg" alt="Victory" data-label="VICTORY" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS005.jpg" alt="Championship" data-label="CHAMPIONSHIP" loading="lazy" decoding="async">
+      <div class="magazine-card-copy">
+
+        <span class="magazine-card-title">
+          THE EDGEWISE
+        </span>
+
+        <span class="magazine-card-edition">
+          Edition 001
+        </span>
 
       </div>
-
-      <div class="app-caption" id="competition-caption-one">
-        Competition
-      </div>
-
-    </article>
-
-    <article class="media-card">
-
-      <div
-        class="slideshow-panel"
-        data-slideshow
-        data-caption="competition-caption-two"
-        data-interval="7200"
-        role="group"
-        aria-label="Performance slideshow. Swipe horizontally or tap to change images."
-        tabindex="0"
-      >
-
-        <img class="is-active" src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS006.jpg" alt="Performance" data-label="PERFORMANCE" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS007.jpg" alt="Control" data-label="CONTROL" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS008.jpg" alt="Precision" data-label="PRECISION" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-SPORTS009.jpg" alt="Strength" data-label="STRENGTH" loading="lazy" decoding="async">
-
-      </div>
-
-      <div class="app-caption" id="competition-caption-two">
-        Performance
-      </div>
-
-    </article>
-
-  </div>
-
-</section>
-
-<!-- NEWS -->
-<section class="app-card app-card-dark" id="news">
-
-  <p class="section-label">Official Communications</p>
-
-  <h2 class="section-heading">News</h2>
-
-  <p class="section-intro">
-    Official announcements, organisational statements
-    and press communications from <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>.
-  </p>
-
-  <a href="https://www.phrinusomyis.com/news/" class="app-button" data-app-link="internal">
-    Enter News
-  </a>
-
-  <div class="app-rail" data-app-rail>
-
-    <a class="app-slide" href="https://www.phrinusomyis.com/news/" data-app-link="internal">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-NEWSWIRE01.jpg" alt="News announcements" loading="lazy" decoding="async">
-      <div class="app-caption">Announcements</div>
     </a>
 
-    <a class="app-slide" href="https://www.phrinusomyis.com/news/" data-app-link="internal">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-NEWSWIRE02.jpg" alt="News statements" loading="lazy" decoding="async">
-      <div class="app-caption">Statements</div>
-    </a>
-
-    <a class="app-slide" href="https://www.phrinusomyis.com/news/" data-app-link="internal">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-NEWSWIRE03.jpg" alt="Press releases" loading="lazy" decoding="async">
-      <div class="app-caption">Press Releases</div>
-    </a>
-
-    <a class="app-slide" href="https://www.phrinusomyis.com/news/" data-app-link="internal">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-NEWSWIRE04.jpg" alt="News updates" loading="lazy" decoding="async">
-      <div class="app-caption">Updates</div>
-    </a>
-
-    <a class="app-slide" href="https://www.phrinusomyis.com/news/" data-app-link="internal">
-      <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-NEWSWIRE05.jpg" alt="News communiqués" loading="lazy" decoding="async">
-      <div class="app-caption">Communiqués</div>
-    </a>
-
-  </div>
-
-</section>
-
-<!-- MAGAZINE -->
-<section class="app-card" id="magazine">
-
-  <p class="section-label">Editorial Publication</p>
-
-  <h2 class="section-heading"><span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> Magazine</h2>
-
-  <p class="section-intro">
-    Sporting perspectives, features, stories,
-    photography and selected editorial coverage.
-  </p>
-
-  <a href="https://www.phrinusomyis.com/magazine/news" class="app-button" data-app-link="internal">
-    Enter Magazine
-  </a>
-
-  <div class="dual-presentation">
-
-    <!-- EDITIONS 01–05 -->
-    <article class="media-card">
-
-      <div
-        class="slideshow-panel"
-        data-slideshow
-        data-magazine
-        data-caption="magazine-caption-one"
-        data-interval="6500"
-        role="group"
-        aria-label="Magazine editions one to five. Swipe horizontally or tap to change editions."
-        tabindex="0"
+    <a
+      class="magazine-card"
+      href="https://khyvv.phrinusomyis.com/magazine/the-big-story"
+      data-app-link="internal"
+    >
+      <img
+        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-BIG-STORY-Edition001.jpg"
+        alt="The Big Story Edition 001"
+        loading="lazy"
       >
 
-        <img class="is-active" src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-EDGEWISE-Edition001.jpg" alt="The Edgewise Edition 001" data-edition="EDITION 01" data-label="THE EDGEWISE" data-statement="The story beyond what we see." loading="lazy" decoding="async">
+      <div class="magazine-card-copy">
 
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-BIG-STORY-Edition001.jpg" alt="The Big Story Edition 001" data-edition="EDITION 02" data-label="THE BIG STORY" data-statement="Some moments change the course of history." loading="lazy" decoding="async">
+        <span class="magazine-card-title">
+          THE BIG STORY
+        </span>
 
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-APEX-Edition001.jpg" alt="The Apex Edition 001" data-edition="EDITION 03" data-label="THE APEX" data-statement="The height is only the beginning." loading="lazy" decoding="async">
-
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-CHRONICLE-Edition001.jpg" alt="The Chronicle Edition 001" data-edition="EDITION 04" data-label="THE CHRONICLE" data-statement="Not everything belongs to the present." loading="lazy" decoding="async">
-
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-LIFELINE-Edition001.jpg" alt="Lifeline Edition 001" data-edition="EDITION 05" data-label="LIFELINE" data-statement="Behind every survival, there is a story." loading="lazy" decoding="async">
+        <span class="magazine-card-edition">
+          Edition 001
+        </span>
 
       </div>
+    </a>
 
-      <div class="magazine-caption" id="magazine-caption-one" aria-live="off">
-        <span class="magazine-number">EDITION 01</span>
-        <span class="magazine-title">THE EDGEWISE</span>
-        <span class="magazine-statement">The story beyond what we see.</span>
-      </div>
-
-    </article>
-
-    <!-- EDITIONS 06–10 -->
-    <article class="media-card">
-
-      <div
-        class="slideshow-panel"
-        data-slideshow
-        data-magazine
-        data-caption="magazine-caption-two"
-        data-interval="7800"
-        role="group"
-        aria-label="Magazine editions six to ten. Swipe horizontally or tap to change editions."
-        tabindex="0"
+    <a
+      class="magazine-card"
+      href="https://khyvv.phrinusomyis.com/magazine/the-apex"
+      data-app-link="internal"
+      aria-current="page"
+    >
+      <img
+        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-APEX-Edition001.jpg"
+        alt="The Apex Edition 001"
+        loading="lazy"
       >
 
-        <img class="is-active" src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-WORLD-PULSE-Edition001.jpg" alt="The World Pulse Edition 001" data-edition="EDITION 06" data-label="THE WORLD PULSE" data-statement="The world has more than one heartbeat." loading="lazy" decoding="async">
+      <div class="magazine-card-copy">
 
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-MOMINANTS-Edition001.jpg" alt="The Mominants Edition 001" data-edition="EDITION 07" data-label="THE MOMINANTS™" data-statement="Some leave footprints. Others change the ground." loading="lazy" decoding="async">
+        <span class="magazine-card-title">
+          THE APEX
+        </span>
 
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-SNOW-JOURNEY-Edition001.jpg" alt="The Snow Journey Edition 001" data-edition="EDITION 08" data-label="THE SNOW JOURNEY" data-statement="Every journey has an untold side." loading="lazy" decoding="async">
-
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-POWERSHIFT-Edition001.jpg" alt="The Powershift Edition 001" data-edition="EDITION 09" data-label="THE POWERSHIFT" data-statement="Every shift has a beginning." loading="lazy" decoding="async">
-
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-TAKEOVER-Edition001.jpg" alt="The Takeover Edition 001" data-edition="EDITION 10" data-label="THE TAKEOVER" data-statement="Every new era has a defining moment." loading="lazy" decoding="async">
+        <span class="magazine-card-edition">
+          Edition 001
+        </span>
 
       </div>
+    </a>
 
-      <div class="magazine-caption" id="magazine-caption-two" aria-live="off">
-        <span class="magazine-number">EDITION 06</span>
-        <span class="magazine-title">THE WORLD PULSE</span>
-        <span class="magazine-statement">The world has more than one heartbeat.</span>
-      </div>
-
-    </article>
-
-  </div>
-
-</section>
-
-<!-- PERFUME -->
-<section class="app-card" id="perfume">
-
-  <p class="section-label"><span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> Luxury</p>
-
-  <h2 class="section-heading">The Perfume Collection.</h2>
-
-  <p class="section-intro">
-    Discover the perfume collection presented
-    through <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> Luxury.
-  </p>
-
-  <a href="https://www.phrinusomyis.com/perfume" class="app-button" data-app-link="internal">
-    Explore Luxury
-  </a>
-
-  <div class="dual-presentation">
-
-    <article class="media-card">
-
-      <div
-        class="slideshow-panel"
-        data-slideshow
-        data-caption="perfume-caption-one"
-        data-interval="7000"
-        role="group"
-        aria-label="Perfume presentation. Swipe horizontally or tap to change images."
-        tabindex="0"
+    <a
+      class="magazine-card"
+      href="https://khyvv.phrinusomyis.com/magazine/the-chronicle"
+      data-app-link="internal"
+    >
+      <img
+        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-CHRONICLE-Edition001.jpg"
+        alt="The Chronicle Edition 001"
+        loading="lazy"
       >
 
-        <img class="is-active" src="https://www.phrinusomyis.com/PHRINUSOMYIS-PERFUME001.jpg" alt="Fragrance" data-label="FRAGRANCE" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-PERFUME002.jpg" alt="Essence" data-label="ESSENCE" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-PERFUME003.jpg" alt="Perfumery" data-label="PERFUMERY" loading="lazy" decoding="async">
+      <div class="magazine-card-copy">
+
+        <span class="magazine-card-title">
+          THE CHRONICLE
+        </span>
+
+        <span class="magazine-card-edition">
+          Edition 001
+        </span>
 
       </div>
+    </a>
 
-      <div class="app-caption" id="perfume-caption-one">Fragrance</div>
-
-    </article>
-
-    <article class="media-card">
-
-      <div
-        class="slideshow-panel"
-        data-slideshow
-        data-caption="perfume-caption-two"
-        data-interval="8500"
-        role="group"
-        aria-label="Luxury perfume presentation. Swipe horizontally or tap to change images."
-        tabindex="0"
+    <a
+      class="magazine-card"
+      href="https://khyvv.phrinusomyis.com/magazine/lifeline"
+      data-app-link="internal"
+    >
+      <img
+        src="https://www.phrinusomyis.com/PHRINUSOMYIS-LIFELINE-Edition001.jpg"
+        alt="Lifeline Edition 001"
+        loading="lazy"
       >
 
-        <img class="is-active" src="https://www.phrinusomyis.com/PHRINUSOMYIS-PERFUME004.jpg" alt="Elegance" data-label="ELEGANCE" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-PERFUME005.jpg" alt="Signature" data-label="SIGNATURE" loading="lazy" decoding="async">
-        <img src="https://www.phrinusomyis.com/PHRINUSOMYIS-PERFUME006.jpg" alt="Opulence" data-label="OPULENCE" loading="lazy" decoding="async">
+      <div class="magazine-card-copy">
+
+        <span class="magazine-card-title">
+          LIFELINE
+        </span>
+
+        <span class="magazine-card-edition">
+          Edition 001
+        </span>
 
       </div>
+    </a>
 
-      <div class="app-caption" id="perfume-caption-two">Elegance</div>
+    <a
+      class="magazine-card"
+      href="https://khyvv.phrinusomyis.com/magazine/the-world-pulse"
+      data-app-link="internal"
+    >
+      <img
+        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-WORLD-PULSE-Edition001.jpg"
+        alt="The World Pulse Edition 001"
+        loading="lazy"
+      >
 
-    </article>
+      <div class="magazine-card-copy">
 
-  </div>
+        <span class="magazine-card-title">
+          THE WORLD PULSE
+        </span>
 
-</section>
+        <span class="magazine-card-edition">
+          Edition 001
+        </span>
 
-<!-- FAQ -->
-<section class="app-card" id="faq">
+      </div>
+    </a>
 
-  <p class="section-label">Information</p>
+    <a
+      class="magazine-card"
+      href="https://khyvv.phrinusomyis.com/magazine/the-mominants"
+      data-app-link="internal"
+    >
+      <img
+        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-MOMINANTS-Edition001.jpg"
+        alt="The Mominants Edition 001"
+        loading="lazy"
+      >
 
-  <h2 class="section-heading">Frequently Asked Questions.</h2>
+      <div class="magazine-card-copy">
 
-  <div class="faq-list">
+        <span class="magazine-card-title">
+          THE MOMINANTS™
+        </span>
 
-    <details class="faq-item">
-      <summary>What is <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>?</summary>
-      <p>
-        <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> is an international sports organisation
-        that develops, owns and administers sporting competitions
-        and original sports properties worldwide.
-      </p>
-    </details>
+        <span class="magazine-card-edition">
+          Edition 001
+        </span>
 
-    <details class="faq-item">
-      <summary>What is ZEAVIQ SPORTS™?</summary>
-      <p>
-        ZEAVIQ SPORTS™ is a sporting division of <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>,
-        encompassing original competitive properties,
-        sporting formats and organised live competitions.
-      </p>
-    </details>
+      </div>
+    </a>
 
-    <details class="faq-item">
-      <summary>What is VIKQUATHEL™?</summary>
-      <p>
-        VIKQUATHEL™ is a competitive sporting property within
-        ZEAVIQ SPORTS™, developed and administered by
-        <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>.
-      </p>
-    </details>
+    <a
+      class="magazine-card"
+      href="https://khyvv.phrinusomyis.com/magazine/the-snow-journey"
+      data-app-link="internal"
+    >
+      <img
+        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-SNOW-JOURNEY-Edition001.jpg"
+        alt="The Snow Journey Edition 001"
+        loading="lazy"
+      >
 
-    <details class="faq-item">
-      <summary>Where can I find official announcements?</summary>
-      <p>
-        Official announcements, statements and press releases
-        are available through <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span> News.
-      </p>
-    </details>
+      <div class="magazine-card-copy">
 
-    <details class="faq-item">
-      <summary>Which titles are in Magazine Edition 001?</summary>
-      <p>
-        The ten titles are THE EDGEWISE, THE BIG STORY,
-        THE APEX, THE CHRONICLE, LIFELINE, THE WORLD PULSE,
-        THE MOMINANTS™, THE SNOW JOURNEY, THE POWERSHIFT
-        and THE TAKEOVER.
-      </p>
-    </details>
+        <span class="magazine-card-title">
+          THE SNOW JOURNEY
+        </span>
+
+        <span class="magazine-card-edition">
+          Edition 001
+        </span>
+
+      </div>
+    </a>
+
+    <a
+      class="magazine-card"
+      href="https://khyvv.phrinusomyis.com/magazine/the-powershift"
+      data-app-link="internal"
+    >
+      <img
+        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-POWERSHIFT-Edition001.jpg"
+        alt="The Powershift Edition 001"
+        loading="lazy"
+      >
+
+      <div class="magazine-card-copy">
+
+        <span class="magazine-card-title">
+          THE POWERSHIFT
+        </span>
+
+        <span class="magazine-card-edition">
+          Edition 001
+        </span>
+
+      </div>
+    </a>
+
+    <a
+      class="magazine-card"
+      href="https://khyvv.phrinusomyis.com/magazine/the-takeover"
+      data-app-link="internal"
+    >
+      <img
+        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-TAKEOVER-Edition001.jpg"
+        alt="The Takeover Edition 001"
+        loading="lazy"
+      >
+
+      <div class="magazine-card-copy">
+
+        <span class="magazine-card-title">
+          THE TAKEOVER
+        </span>
+
+        <span class="magazine-card-edition">
+          Edition 001
+        </span>
+
+      </div>
+    </a>
 
   </div>
 
@@ -2131,14 +2502,51 @@ html[dir="rtl"] .more-drawer-item {
 
 </main>
 
-<!-- 21-LANGUAGE SELECTION DRAWER SHEET -->
+<!-- DRAWER SHEET: SECTIONS + 21 LANGUAGES -->
 <div class="more-drawer-backdrop" id="moreDrawerBackdrop" aria-hidden="true"></div>
-<aside class="more-drawer-sheet" id="moreDrawerSheet" aria-label="Language selection menu" aria-hidden="true">
+<aside class="more-drawer-sheet" id="moreDrawerSheet" aria-label="Sections and language selection menu" aria-hidden="true">
   <div class="more-drawer-panel">
     <div class="more-drawer-header">
-      <p class="more-drawer-title" id="langMenuTitle">21 LANGUAGES</p>
-      <button type="button" class="more-drawer-close" id="closeMoreDrawer" aria-label="Close language menu">✕</button>
+      <p class="more-drawer-title" id="drawerMainTitle">SECTIONS &amp; 21 LANGUAGES</p>
+      <button type="button" class="more-drawer-close" id="closeMoreDrawer" aria-label="Close menu">✕</button>
     </div>
+
+    <div class="more-drawer-sections-grid" id="drawerSectionsGrid">
+      <button type="button" class="more-section-btn" data-drawer-target="cover-section">
+        <span>01 · Cover</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="apex-article">
+        <span>02 · Editorial Intro</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="meaning">
+        <span>03 · Highest Point</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="standard">
+        <span>04 · The Standard</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="stand-apart">
+        <span>05 · Stand Apart</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="responsibility">
+        <span>06 · Responsibility</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="collection-section">
+        <span>07 · Edition 001</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="share-section">
+        <span>08 · Share Story</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+    </div>
+
+    <p class="more-drawer-subtitle" id="langMenuTitle">21 LANGUAGES</p>
     <div class="more-drawer-grid" id="languageMenuGrid" role="listbox" aria-label="Select language"></div>
   </div>
 </aside>
@@ -2146,15 +2554,6 @@ html[dir="rtl"] .more-drawer-item {
 <!-- MOBILE BOTTOM TAP NAVIGATION BAR -->
 <nav class="bottom-tab-bar" aria-label="Mobile app navigation">
   <div class="bottom-tab-inner">
-
-    <button type="button" class="bottom-tab-btn" id="backTabBtn" data-tab-back="true" aria-label="Back">
-      <span class="bottom-tab-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24">
-          <path d="M15 18l-6-6 6-6"/>
-        </svg>
-      </span>
-      <span class="bottom-tab-label">Back</span>
-    </button>
 
     <button type="button" class="bottom-tab-btn is-active" data-tab-target="home" aria-label="Home">
       <span class="bottom-tab-icon" aria-hidden="true">
@@ -2165,33 +2564,33 @@ html[dir="rtl"] .more-drawer-item {
       <span class="bottom-tab-label">Home</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="sports" aria-label="Sports">
+    <button type="button" class="bottom-tab-btn" data-tab-target="cover-section" aria-label="Cover">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
-          <path d="M8 21h8M12 17v4M7 4h10v4a5 5 0 0 1-10 0V4ZM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3"/>
+          <rect x="4" y="3" width="16" height="18" rx="2"/>
+          <path d="M8 7h8M8 11h8M8 15h5"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Sports</span>
+      <span class="bottom-tab-label">Cover</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="competitions" aria-label="Competitions">
+    <button type="button" class="bottom-tab-btn" data-tab-target="apex-article" aria-label="Story">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
-          <path d="M12 3 4 6.5V12c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6.5L12 3Z"/>
-          <path d="m9.5 12 1.8 1.8 3.4-3.6"/>
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Competitions</span>
+      <span class="bottom-tab-label">Story</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="magazine" aria-label="Magazine">
+    <button type="button" class="bottom-tab-btn" data-tab-target="collection-section" aria-label="Editions">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
-          <path d="M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/>
-          <path d="M8 8h8M8 12h8M8 16h5"/>
+          <path d="M4 6h16M4 12h16M4 18h16"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Magazine</span>
+      <span class="bottom-tab-label">Editions</span>
     </button>
 
     <button type="button" class="bottom-tab-btn" id="moreTabBtn" data-tab-more="true" aria-label="More" aria-expanded="false">
@@ -2205,6 +2604,16 @@ html[dir="rtl"] .more-drawer-item {
       <span class="bottom-tab-label" id="moreTabLabel">More</span>
     </button>
 
+    <button type="button" class="bottom-tab-btn is-back" id="backTabBtn" aria-label="Back">
+      <span class="bottom-tab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M19 12H6"/>
+          <path d="M12 6l-6 6 6 6"/>
+        </svg>
+      </span>
+      <span class="bottom-tab-label" id="backTabLabel">Back</span>
+    </button>
+
   </div>
 </nav>
 
@@ -2212,82 +2621,261 @@ html[dir="rtl"] .more-drawer-item {
 (function () {
   "use strict";
 
-  /* ANDROID PHONE AND TABLET PRESENTATION */
-  const root = document.documentElement;
-  const phoneQuery = window.matchMedia("(max-width: 560px)");
+  const reducedMotion =
+    window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    );
 
-  function updateDeviceClass() {
-    root.classList.remove("device-phone", "device-tablet");
-    root.classList.add(phoneQuery.matches ? "device-phone" : "device-tablet");
-  }
+  /* ===================================================
+     PHRINUSOMYIS™ SPECTRUM
+  =================================================== */
 
-  updateDeviceClass();
-
-  if (phoneQuery.addEventListener) {
-    phoneQuery.addEventListener("change", updateDeviceClass);
-  } else {
-    phoneQuery.addListener(updateDeviceClass);
-  }
-
-  /* REDUCED MOTION */
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-  /* APP STUDIO / WEBVIEW CONNECTION BRIDGE */
-  function sendToAppHost(payload) {
-    try {
-      const serialized = JSON.stringify(payload);
-      if (window.AppStudioBridge && typeof window.AppStudioBridge.postMessage === "function") {
-        window.AppStudioBridge.postMessage(serialized);
-      } else if (window.AndroidInterface && typeof window.AndroidInterface.onWebEvent === "function") {
-        window.AndroidInterface.onWebEvent(serialized);
-      } else if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.appBridge) {
-        window.webkit.messageHandlers.appBridge.postMessage(payload);
-      }
-    } catch (e) {
-      /* Safe no-op outside native host */
+  function wrapPhrinusomyisText(
+    container
+  ) {
+    if (!container) {
+      return;
     }
+
+    const walker =
+      document.createTreeWalker(
+        container,
+        NodeFilter.SHOW_TEXT,
+        {
+          acceptNode:
+            function (node) {
+              const parent =
+                node.parentElement;
+
+              if (!parent) {
+                return NodeFilter.FILTER_REJECT;
+              }
+
+              if (
+                parent.closest(
+                  ".phrinusomyis-spectrum, script, style, #google_translate_element"
+                )
+              ) {
+                return NodeFilter.FILTER_REJECT;
+              }
+
+              if (
+                /PHRINUSOMYIS™?/i.test(
+                  node.nodeValue
+                )
+              ) {
+                return NodeFilter.FILTER_ACCEPT;
+              }
+
+              return NodeFilter.FILTER_SKIP;
+            }
+        }
+      );
+
+    const nodesToReplace = [];
+
+    let current;
+
+    while (
+      (
+        current =
+          walker.nextNode()
+      )
+    ) {
+      nodesToReplace.push(current);
+    }
+
+    nodesToReplace.forEach(
+      function (textNode) {
+        const parts =
+          textNode.nodeValue.split(
+            /(PHRINUSOMYIS™?)/gi
+          );
+
+        if (parts.length <= 1) {
+          return;
+        }
+
+        const fragment =
+          document.createDocumentFragment();
+
+        parts.forEach(
+          function (part) {
+            if (
+              /^PHRINUSOMYIS™?$/i.test(
+                part
+              )
+            ) {
+              const span =
+                document.createElement(
+                  "span"
+                );
+
+              span.className =
+                "phrinusomyis-spectrum notranslate";
+
+              span.setAttribute("translate", "no");
+
+              span.textContent =
+                part;
+
+              fragment.appendChild(span);
+
+            } else if (part) {
+
+              fragment.appendChild(
+                document.createTextNode(
+                  part
+                )
+              );
+            }
+          }
+        );
+
+        if (textNode.parentNode) {
+          textNode.parentNode.replaceChild(
+            fragment,
+            textNode
+          );
+        }
+      }
+    );
   }
 
-  window.PhrinusomyisApp = {
-    version: "1.0.1-xmas",
-    brand: "PHRINUSOMYIS™",
-    notifyHost: sendToAppHost,
-    scrollTo: function (id) {
-      const el = document.getElementById(id);
-      if (el) {
-        el.scrollIntoView({
-          behavior: reducedMotion.matches ? "auto" : "smooth",
-          block: "start"
-        });
+  wrapPhrinusomyisText(
+    document.body
+  );
+
+  if (
+    "MutationObserver" in window
+  ) {
+    const brandObserver =
+      new MutationObserver(
+        function (mutations) {
+          mutations.forEach(
+            function (mutation) {
+              mutation.addedNodes.forEach(
+                function (node) {
+                  if (
+                    node.nodeType ===
+                    Node.ELEMENT_NODE
+                  ) {
+                    wrapPhrinusomyisText(
+                      node
+                    );
+
+                  } else if (
+                    node.nodeType ===
+                      Node.TEXT_NODE &&
+                    node.parentElement
+                  ) {
+                    wrapPhrinusomyisText(
+                      node.parentElement
+                    );
+                  }
+                }
+              );
+            }
+          );
+        }
+      );
+
+    brandObserver.observe(
+      document.body,
+      {
+        childList: true,
+        subtree: true
       }
-    }
-  };
+    );
+  }
 
-  sendToAppHost({ type: "APP_READY", brand: "PHRINUSOMYIS™" });
+  /* ===================================================
+     WITHIN-PAGE SCROLLING
+  =================================================== */
 
-  /* 21 LANGUAGES DATA */
+  document
+    .querySelectorAll(
+      "[data-scroll-target]"
+    )
+    .forEach(
+      function (control) {
+        control.addEventListener(
+          "click",
+          function () {
+            const target =
+              document.getElementById(
+                control.dataset.scrollTarget
+              );
+
+            if (!target) {
+              return;
+            }
+
+            target.scrollIntoView({
+              behavior:
+                reducedMotion.matches
+                  ? "auto"
+                  : "smooth",
+
+              block: "start"
+            });
+          }
+        );
+      }
+    );
+
+  /* ===================================================
+     INTERNAL LINKS
+  =================================================== */
+
+  document
+    .querySelectorAll(
+      'a[data-app-link="internal"]'
+    )
+    .forEach(
+      function (link) {
+        link.addEventListener(
+          "click",
+          function () {
+            try {
+              sessionStorage.setItem(
+                "phrinusomyis_last_internal_page",
+                link.href
+              );
+            } catch (error) {
+              /* Storage is optional. */
+            }
+          }
+        );
+      }
+    );
+
+  /* ===================================================
+     21 LANGUAGES DATA
+  =================================================== */
+
   const TWENTY_ONE_LANGUAGES = [
-    { code: "en", name: "English", native: "English", menuTitle: "21 LANGUAGES", moreLabel: "More" },
-    { code: "fr", name: "French", native: "Français", menuTitle: "21 LANGUES", moreLabel: "Plus" },
-    { code: "es", name: "Spanish", native: "Español", menuTitle: "21 IDIOMAS", moreLabel: "Más" },
-    { code: "de", name: "German", native: "Deutsch", menuTitle: "21 SPRACHEN", moreLabel: "Mehr" },
-    { code: "ar", name: "Arabic", native: "العربية", menuTitle: "21 لغة", moreLabel: "المزيد" },
-    { code: "zh-CN", name: "Chinese", native: "简体中文", menuTitle: "21 种语言", moreLabel: "更多" },
-    { code: "ru", name: "Russian", native: "Русский", menuTitle: "21 ЯЗЫК", moreLabel: "Ещё" },
-    { code: "pt", name: "Portuguese", native: "Português", menuTitle: "21 IDIOMAS", moreLabel: "Mais" },
-    { code: "ja", name: "Japanese", native: "日本語", menuTitle: "21言語", moreLabel: "その他" },
-    { code: "ko", name: "Korean", native: "한국어", menuTitle: "21개 언어", moreLabel: "더보기" },
-    { code: "it", name: "Italian", native: "Italiano", menuTitle: "21 LINGUE", moreLabel: "Altro" },
-    { code: "nl", name: "Dutch", native: "Nederlands", menuTitle: "21 TALEN", moreLabel: "Meer" },
-    { code: "tr", name: "Turkish", native: "Türkçe", menuTitle: "21 DİL", moreLabel: "Daha" },
-    { code: "hi", name: "Hindi", native: "हिन्दी", menuTitle: "21 भाषाएं", moreLabel: "अधिक" },
-    { code: "id", name: "Indonesian", native: "Bahasa Indonesia", menuTitle: "21 BAHASA", moreLabel: "Lainnya" },
-    { code: "vi", name: "Vietnamese", native: "Tiếng Việt", menuTitle: "21 NGÔN NGỮ", moreLabel: "Thêm" },
-    { code: "th", name: "Thai", native: "ไทย", menuTitle: "21 ภาษา", moreLabel: "เพิ่มเติม" },
-    { code: "pl", name: "Polish", native: "Polski", menuTitle: "21 JĘZYKÓW", moreLabel: "Więcej" },
-    { code: "sv", name: "Swedish", native: "Svenska", menuTitle: "21 SPRÅK", moreLabel: "Mer" },
-    { code: "fi", name: "Finnish", native: "Suomi", menuTitle: "21 KIELTÄ", moreLabel: "Lisää" },
-    { code: "da", name: "Danish", native: "Dansk", menuTitle: "21 SPROG", moreLabel: "Mere" }
+    { code: "en", name: "English", native: "English", menuTitle: "21 LANGUAGES", moreLabel: "More", backLabel: "Back" },
+    { code: "fr", name: "French", native: "Français", menuTitle: "21 LANGUES", moreLabel: "Plus", backLabel: "Retour" },
+    { code: "es", name: "Spanish", native: "Español", menuTitle: "21 IDIOMAS", moreLabel: "Más", backLabel: "Atrás" },
+    { code: "de", name: "German", native: "Deutsch", menuTitle: "21 SPRACHEN", moreLabel: "Mehr", backLabel: "Zurück" },
+    { code: "ar", name: "Arabic", native: "العربية", menuTitle: "21 لغة", moreLabel: "المزيد", backLabel: "رجوع" },
+    { code: "zh-CN", name: "Chinese", native: "简体中文", menuTitle: "21 种语言", moreLabel: "更多", backLabel: "返回" },
+    { code: "ru", name: "Russian", native: "Русский", menuTitle: "21 ЯЗЫК", moreLabel: "Ещё", backLabel: "Назад" },
+    { code: "pt", name: "Portuguese", native: "Português", menuTitle: "21 IDIOMAS", moreLabel: "Mais", backLabel: "Voltar" },
+    { code: "ja", name: "Japanese", native: "日本語", menuTitle: "21言語", moreLabel: "その他", backLabel: "戻る" },
+    { code: "ko", name: "Korean", native: "한국어", menuTitle: "21개 언어", moreLabel: "더보기", backLabel: "뒤로" },
+    { code: "it", name: "Italian", native: "Italiano", menuTitle: "21 LINGUE", moreLabel: "Altro", backLabel: "Indietro" },
+    { code: "nl", name: "Dutch", native: "Nederlands", menuTitle: "21 TALEN", moreLabel: "Meer", backLabel: "Terug" },
+    { code: "tr", name: "Turkish", native: "Türkçe", menuTitle: "21 DİL", moreLabel: "Daha", backLabel: "Geri" },
+    { code: "hi", name: "Hindi", native: "हिन्दी", menuTitle: "21 भाषाएं", moreLabel: "अधिक", backLabel: "वापस" },
+    { code: "id", name: "Indonesian", native: "Bahasa Indonesia", menuTitle: "21 BAHASA", moreLabel: "Lainnya", backLabel: "Kembali" },
+    { code: "vi", name: "Vietnamese", native: "Tiếng Việt", menuTitle: "21 NGÔN NGỮ", moreLabel: "Thêm", backLabel: "Quay lại" },
+    { code: "th", name: "Thai", native: "ไทย", menuTitle: "21 ภาษา", moreLabel: "เพิ่มเติม", backLabel: "กลับ" },
+    { code: "pl", name: "Polish", native: "Polski", menuTitle: "21 JĘZYKÓW", moreLabel: "Więcej", backLabel: "Wstecz" },
+    { code: "sv", name: "Swedish", native: "Svenska", menuTitle: "21 SPRÅK", moreLabel: "Mer", backLabel: "Tillbaka" },
+    { code: "fi", name: "Finnish", native: "Suomi", menuTitle: "21 KIELTÄ", moreLabel: "Lisää", backLabel: "Takaisin" },
+    { code: "da", name: "Danish", native: "Dansk", menuTitle: "21 SPROG", moreLabel: "Mere", backLabel: "Tilbage" }
   ];
 
   function updateLanguageMenuUI(langCode) {
@@ -2305,6 +2893,11 @@ html[dir="rtl"] .more-drawer-item {
       moreLabelEl.textContent = activeLang.moreLabel;
     }
 
+    const backLabelEl = document.getElementById("backTabLabel");
+    if (backLabelEl) {
+      backLabelEl.textContent = activeLang.backLabel;
+    }
+
     const gridEl = document.getElementById("languageMenuGrid");
     if (gridEl) {
       Array.from(gridEl.querySelectorAll(".more-drawer-item")).forEach(function (btn) {
@@ -2315,31 +2908,18 @@ html[dir="rtl"] .more-drawer-item {
     }
   }
 
-  /* MOBILE BOTTOM TAP NAVIGATION & 21-LANGUAGE DRAWER */
+  /* ===================================================
+     MOBILE BOTTOM TAP NAVIGATION, BACK BUTTON & DRAWER
+  =================================================== */
+
   (function initBottomTapMenu() {
-    const backBtn = document.getElementById("backTabBtn");
     const tabButtons = Array.from(document.querySelectorAll(".bottom-tab-btn[data-tab-target]"));
     const moreBtn = document.getElementById("moreTabBtn");
+    const backBtn = document.getElementById("backTabBtn");
     const backdrop = document.getElementById("moreDrawerBackdrop");
     const drawer = document.getElementById("moreDrawerSheet");
     const closeBtn = document.getElementById("closeMoreDrawer");
     const gridEl = document.getElementById("languageMenuGrid");
-
-    if (backBtn) {
-      backBtn.addEventListener("click", function () {
-        closeMoreDrawer();
-        sendToAppHost({ type: "EXIT_WEBSITE" });
-        try {
-          window.open("", "_self");
-          window.close();
-        } catch (e) {}
-        if (document.referrer && document.referrer.indexOf("google.") === -1 && window.history.length > 1) {
-          window.history.back();
-          return;
-        }
-        window.location.replace("about:blank");
-      });
-    }
 
     if (gridEl && !gridEl.children.length) {
       TWENTY_ONE_LANGUAGES.forEach(function (lang) {
@@ -2363,10 +2943,9 @@ html[dir="rtl"] .more-drawer-item {
         btn.addEventListener("click", function () {
           closeMoreDrawer();
           updateLanguageMenuUI(lang.code);
-          if (window.PhrinusomyisApp && typeof window.PhrinusomyisApp.setLanguage === "function") {
-            window.PhrinusomyisApp.setLanguage(lang.code);
+          if (typeof window.changeWebsiteLanguage === "function") {
+            window.changeWebsiteLanguage(lang.code);
           }
-          sendToAppHost({ type: "SELECT_LANGUAGE", language: lang.code });
         });
 
         gridEl.appendChild(btn);
@@ -2391,7 +2970,6 @@ html[dir="rtl"] .more-drawer-item {
         moreBtn.setAttribute("aria-expanded", "true");
         moreBtn.classList.add("is-active");
       }
-      sendToAppHost({ type: "OPEN_LANGUAGE_MENU" });
     }
 
     function closeMoreDrawer() {
@@ -2417,7 +2995,6 @@ html[dir="rtl"] .more-drawer-item {
             top: 0,
             behavior: reducedMotion.matches ? "auto" : "smooth"
           });
-          sendToAppHost({ type: "BOTTOM_TAB_SELECT", tab: "home" });
           return;
         }
 
@@ -2428,7 +3005,20 @@ html[dir="rtl"] .more-drawer-item {
             block: "start"
           });
         }
-        sendToAppHost({ type: "BOTTOM_TAB_SELECT", tab: targetId });
+      });
+    });
+
+    document.querySelectorAll("[data-drawer-target]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const targetId = btn.dataset.drawerTarget;
+        closeMoreDrawer();
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) {
+          targetEl.scrollIntoView({
+            behavior: reducedMotion.matches ? "auto" : "smooth",
+            block: "start"
+          });
+        }
       });
     });
 
@@ -2439,6 +3029,17 @@ html[dir="rtl"] .more-drawer-item {
           closeMoreDrawer();
         } else {
           openMoreDrawer();
+        }
+      });
+    }
+
+    if (backBtn) {
+      backBtn.addEventListener("click", function () {
+        closeMoreDrawer();
+        if (window.history.length > 1) {
+          window.history.back();
+        } else {
+          window.location.href = "https://khyvv.phrinusomyis.com/";
         }
       });
     }
@@ -2457,17 +3058,17 @@ html[dir="rtl"] .more-drawer-item {
       }
     });
 
-    const trackedSections = ["home", "sports", "competitions", "magazine"];
+    const trackedSections = ["home", "cover-section", "apex-article", "collection-section"];
     if ("IntersectionObserver" in window) {
       const tabObserver = new IntersectionObserver(function (entries) {
         if (drawer && drawer.classList.contains("is-open")) return;
         entries.forEach(function (entry) {
-          if (entry.isIntersecting && entry.intersectionRatio >= 0.25) {
+          if (entry.isIntersecting && entry.intersectionRatio >= 0.2) {
             setActiveTab(entry.target.id);
           }
         });
       }, {
-        threshold: [0.25]
+        threshold: [0.2]
       });
 
       trackedSections.forEach(function (id) {
@@ -2477,570 +3078,91 @@ html[dir="rtl"] .more-drawer-item {
     }
   })();
 
-  /* CHRISTMAS TREES, WRAPPED LIGHTS, CAPS & REAL SNOWDROPS */
-  (function initChristmasDecorations() {
-    const SVG_NS = "http://www.w3.org/2000/svg";
+  /* ===================================================
+     LANGUAGE SYNCHRONISATION & GOOGLE TRANSLATE
+  =================================================== */
 
-    function createSvgEl(tag, attrs) {
-      const el = document.createElementNS(SVG_NS, tag);
-      Object.keys(attrs || {}).forEach(function (key) {
-        el.setAttribute(key, String(attrs[key]));
-      });
-      return el;
-    }
-
-    function createCapSvg(className, pomRadius) {
-      const svg = createSvgEl("svg", {
-        viewBox: "0 0 96 76",
-        class: className,
-        "aria-hidden": "true"
-      });
-
-      svg.appendChild(createSvgEl("path", {
-        d: "M14 54 C18 20, 44 6, 76 14 C68 27, 67 41, 70 54 Z",
-        fill: "#b81422",
-        stroke: "#690810",
-        "stroke-width": "2"
-      }));
-
-      svg.appendChild(createSvgEl("path", {
-        d: "M28 36 C39 22, 54 16, 70 18",
-        fill: "none",
-        stroke: "#e0be7c",
-        "stroke-width": "3",
-        "stroke-linecap": "round"
-      }));
-
-      svg.appendChild(createSvgEl("rect", {
-        x: "9",
-        y: "49",
-        width: "68",
-        height: "13",
-        rx: "6.5",
-        fill: "#fbf8f2",
-        stroke: "#d8cebd",
-        "stroke-width": "1.5"
-      }));
-
-      svg.appendChild(createSvgEl("circle", {
-        cx: "78",
-        cy: "16",
-        r: String(pomRadius || 9.5),
-        fill: "#fbf8f2",
-        stroke: "#c5a36b",
-        "stroke-width": "1.8"
-      }));
-
-      return svg;
-    }
-
-    function createLitChristmasTree(sizeClass, phaseClass, hasCap, phaseOffset) {
-      const wrap = document.createElement("div");
-      wrap.className = "xmas-tree-item xmas-size-" + sizeClass + " " + phaseClass;
-      wrap.setAttribute("aria-hidden", "true");
-
-      if (hasCap) {
-        wrap.appendChild(createCapSvg("xmas-tree-cap", 9));
-      }
-
-      const svg = createSvgEl("svg", {
-        viewBox: "0 0 100 136",
-        class: "xmas-tree-svg"
-      });
-
-      svg.appendChild(createSvgEl("rect", {
-        x: "44",
-        y: "110",
-        width: "12",
-        height: "18",
-        rx: "2",
-        fill: "#5c3a21"
-      }));
-
-      svg.appendChild(createSvgEl("polygon", {
-        points: "50,18 22,56 78,56",
-        fill: "#195c36"
-      }));
-
-      svg.appendChild(createSvgEl("polygon", {
-        points: "50,38 16,82 84,82",
-        fill: "#144b2c"
-      }));
-
-      svg.appendChild(createSvgEl("polygon", {
-        points: "50,62 11,110 89,110",
-        fill: "#0f3b22"
-      }));
-
-      svg.appendChild(createSvgEl("path", {
-        d: "M28 45 Q50 55 70 45",
-        fill: "none",
-        stroke: "#2b2a26",
-        "stroke-width": "1.6"
-      }));
-
-      svg.appendChild(createSvgEl("path", {
-        d: "M21 72 Q50 84 78 72",
-        fill: "none",
-        stroke: "#2b2a26",
-        "stroke-width": "1.6"
-      }));
-
-      svg.appendChild(createSvgEl("path", {
-        d: "M16 99 Q50 112 83 99",
-        fill: "none",
-        stroke: "#2b2a26",
-        "stroke-width": "1.6"
-      }));
-
-      const bulbs = [
-        { cx: 33, cy: 47, color: "#ff4d5a" },
-        { cx: 45, cy: 50, color: "#ffd859" },
-        { cx: 56, cy: 50, color: "#56b4ff" },
-        { cx: 66, cy: 47, color: "#ff9e44" },
-        { cx: 26, cy: 74, color: "#ffd859" },
-        { cx: 38, cy: 77, color: "#ff4d5a" },
-        { cx: 50, cy: 79, color: "#6eff9e" },
-        { cx: 62, cy: 77, color: "#56b4ff" },
-        { cx: 73, cy: 74, color: "#ffd859" },
-        { cx: 21, cy: 101, color: "#ff4d5a" },
-        { cx: 34, cy: 104, color: "#56b4ff" },
-        { cx: 47, cy: 106, color: "#ffd859" },
-        { cx: 60, cy: 105, color: "#ff69b4" },
-        { cx: 72, cy: 102, color: "#6eff9e" },
-        { cx: 80, cy: 100, color: "#ffd859" }
-      ];
-
-      bulbs.forEach(function (b, i) {
-        const bulb = createSvgEl("circle", {
-          cx: b.cx,
-          cy: b.cy,
-          r: "3.2",
-          fill: b.color,
-          class: "xmas-bulb"
-        });
-        bulb.style.animationDelay = ((phaseOffset + i * 0.18) % 1.5).toFixed(2) + "s";
-        svg.appendChild(bulb);
-      });
-
-      if (!hasCap) {
-        const star = createSvgEl("polygon", {
-          points: "50,4 53.5,12 62,12.8 55.5,18.4 57.5,26.8 50,22.3 42.5,26.8 44.5,18.4 38,12.8 46.5,12",
-          fill: "#ffd86b",
-          stroke: "#a9824d",
-          "stroke-width": "1",
-          class: "xmas-star-glow"
-        });
-        svg.appendChild(star);
-      }
-
-      wrap.appendChild(svg);
-      return wrap;
-    }
-
-    const heroLogoWrap = document.querySelector(".hero-logo-wrap");
-    if (heroLogoWrap && !heroLogoWrap.querySelector(".xmas-cap-svg")) {
-      heroLogoWrap.appendChild(createCapSvg("xmas-cap-svg", 10.5));
-    }
-
-    const statementEl = document.getElementById("statement-band");
-    if (statementEl && !statementEl.querySelector(".xmas-card-trees")) {
-      const stTrees = document.createElement("div");
-      stTrees.className = "xmas-card-trees";
-      stTrees.appendChild(createLitChristmasTree("small", "phase-b", false, 0.5));
-      stTrees.appendChild(createLitChristmasTree("medium", "phase-c", false, 1.0));
-      stTrees.appendChild(createLitChristmasTree("big", "phase-a", true, 0.15));
-      statementEl.appendChild(stTrees);
-    }
-
-    const cardConfigs = [
-      { id: "organisation", trees: [["medium", "phase-a", true, 0.2], ["small", "phase-b", false, 0.8]], left: false },
-      { id: "sports", trees: [["big", "phase-b", false, 0.4], ["small", "phase-a", true, 1.1]], left: false },
-      { id: "zeaviq", trees: [["medium", "phase-c", true, 0.6], ["small", "phase-b", false, 0.2]], left: false },
-      { id: "formats", trees: [["small", "phase-a", false, 0.7], ["big", "phase-b", true, 0.3]], left: true },
-      { id: "vikquathel", trees: [["big", "phase-a", true, 0.1], ["medium", "phase-c", false, 0.9]], left: false },
-      { id: "competitions", trees: [["medium", "phase-b", true, 0.4], ["small", "phase-a", false, 1.0]], left: true },
-      { id: "news", trees: [["big", "phase-c", false, 0.2], ["small", "phase-b", true, 0.7]], left: false },
-      { id: "magazine", trees: [["medium", "phase-a", true, 0.5], ["small", "phase-c", false, 1.2]], left: true },
-      { id: "perfume", trees: [["small", "phase-b", true, 0.3], ["medium", "phase-a", false, 0.8]], left: false },
-      { id: "faq", trees: [["medium", "phase-c", false, 0.6], ["big", "phase-a", true, 0.1]], left: false }
-    ];
-
-    cardConfigs.forEach(function (cfg) {
-      const card = document.getElementById(cfg.id);
-      if (card && !card.querySelector(".xmas-card-trees")) {
-        const box = document.createElement("div");
-        box.className = "xmas-card-trees" + (cfg.left ? " left-align" : "");
-        cfg.trees.forEach(function (t) {
-          box.appendChild(createLitChristmasTree(t[0], t[1], t[2], t[3]));
-        });
-        card.appendChild(box);
-      }
-    });
-
-    if (!reducedMotion.matches && !document.querySelector(".xmas-snow-layer")) {
-      const snowLayer = document.createElement("div");
-      snowLayer.className = "xmas-snow-layer";
-      snowLayer.setAttribute("aria-hidden", "true");
-
-      const flakeCount = 110;
-      for (let s = 0; s < flakeCount; s++) {
-        const flake = document.createElement("span");
-        const size = (3.5 + (s % 5) * 1.4).toFixed(1) + "px";
-        flake.className = "xmas-snowflake";
-        flake.style.setProperty("--x", ((s * 19.7) % 99 + 0.5).toFixed(1) + "%");
-        flake.style.setProperty("--size", size);
-        flake.style.setProperty("--fall-dur", (6.5 + (s % 6) * 1.2).toFixed(1) + "s");
-        flake.style.setProperty("--drift-dur", (2.2 + (s % 4) * 0.65).toFixed(2) + "s");
-        flake.style.setProperty("--drift", (10 + (s % 4) * 5.5).toFixed(1) + "px");
-        flake.style.setProperty("--delay", ((s * 0.24) % 8.5).toFixed(2) + "s");
-        flake.style.setProperty("--op", (0.58 + (s % 4) * 0.12).toFixed(2));
-        snowLayer.appendChild(flake);
-      }
-
-      document.body.appendChild(snowLayer);
-    }
-  })();
-
-  /* AUTOMATICALLY WRAP ANY REMAINING OR TRANSLATED PHRINUSOMYIS TEXT NODES */
-  function wrapPhrinusomyisText(container) {
-    if (!container) return;
-
-    const walker = document.createTreeWalker(
-      container,
-      NodeFilter.SHOW_TEXT,
-      {
-        acceptNode: function (node) {
-          const parent = node.parentElement;
-          if (!parent) return NodeFilter.FILTER_REJECT;
-          if (parent.closest(".phrinusomyis-spectrum, script, style, #google_translate_element, .more-drawer-sheet")) {
-            return NodeFilter.FILTER_REJECT;
-          }
-          if (/PHRINUSOMYIS™?/i.test(node.nodeValue)) {
-            return NodeFilter.FILTER_ACCEPT;
-          }
-          return NodeFilter.FILTER_SKIP;
-        }
-      }
+  const parameters =
+    new URLSearchParams(
+      window.location.search
     );
 
-    const nodesToReplace = [];
-    let current;
-    while ((current = walker.nextNode())) {
-      nodesToReplace.push(current);
-    }
+  const DEFAULT_LANGUAGE =
+    "en";
 
-    nodesToReplace.forEach(function (textNode) {
-      const text = textNode.nodeValue;
-      const parts = text.split(/(PHRINUSOMYIS™?)/gi);
-      if (parts.length <= 1) return;
-
-      const fragment = document.createDocumentFragment();
-      parts.forEach(function (part) {
-        if (/^PHRINUSOMYIS™?$/i.test(part)) {
-          const span = document.createElement("span");
-          span.className = "phrinusomyis-spectrum";
-          span.textContent = part;
-          fragment.appendChild(span);
-        } else if (part) {
-          fragment.appendChild(document.createTextNode(part));
-        }
-      });
-
-      if (textNode.parentNode) {
-        textNode.parentNode.replaceChild(fragment, textNode);
-      }
-    });
-  }
-
-  wrapPhrinusomyisText(document.body);
-
-  /* CONTENT SHORTCUTS */
-  document.querySelectorAll("[data-scroll-target]").forEach(function (control) {
-    control.addEventListener("click", function () {
-      const targetId = control.dataset.scrollTarget;
-      const target = document.getElementById(targetId);
-      if (!target) return;
-
-      target.scrollIntoView({
-        behavior: reducedMotion.matches ? "auto" : "smooth",
-        block: "start"
-      });
-      sendToAppHost({ type: "SCROLL_SECTION", target: targetId });
-    });
-  });
-
-  /* INTERNAL LINKS */
-  document.querySelectorAll('a[data-app-link="internal"]').forEach(function (link) {
-    link.addEventListener("click", function () {
-      const destination = link.href;
-      if (!destination) return;
-
-      try {
-        sessionStorage.setItem("phrinusomyis_last_internal_page", destination);
-      } catch (error) {
-        /* Storage is optional. */
-      }
-      sendToAppHost({ type: "OPEN_INTERNAL_LINK", url: destination });
-    });
-  });
-
-  /* SLIDESHOW ENGINE */
-  const slideshowInstances = [];
-
-  document.querySelectorAll("[data-slideshow]").forEach(function (panel) {
-    const images = Array.from(panel.querySelectorAll("img"));
-    if (images.length < 2) return;
-
-    let currentIndex = images.findIndex(function (image) {
-      return image.classList.contains("is-active");
-    });
-
-    if (currentIndex < 0) currentIndex = 0;
-
-    const interval = Math.max(3000, Number(panel.dataset.interval) || 6500);
-
-    let timer = null;
-    let startX = 0;
-    let startY = 0;
-    let pointerActive = false;
-    let moved = false;
-    let isIntersecting = false;
-    let isPaused = false;
-
-    function updateCaption() {
-      const image = images[currentIndex];
-      const captionId = panel.dataset.caption;
-      if (!captionId) return;
-
-      const caption = document.getElementById(captionId);
-      if (!caption) return;
-
-      if (panel.hasAttribute("data-magazine")) {
-        const edition = caption.querySelector(".magazine-number");
-        const title = caption.querySelector(".magazine-title");
-        const statement = caption.querySelector(".magazine-statement");
-
-        if (edition) edition.textContent = image.dataset.edition || "";
-        if (title) title.textContent = image.dataset.label || "";
-        if (statement) statement.textContent = image.dataset.statement || "";
-        return;
-      }
-
-      caption.textContent = image.dataset.label || "";
-    }
-
-    function showSlide(index) {
-      currentIndex = (index + images.length) % images.length;
-
-      images.forEach(function (image, imageIndex) {
-        const active = imageIndex === currentIndex;
-        image.classList.toggle("is-active", active);
-        image.setAttribute("aria-hidden", active ? "false" : "true");
-      });
-
-      updateCaption();
-    }
-
-    function nextSlide() {
-      showSlide(currentIndex + 1);
-    }
-
-    function previousSlide() {
-      showSlide(currentIndex - 1);
-    }
-
-    function stopAutoplay() {
-      if (timer !== null) {
-        window.clearInterval(timer);
-        timer = null;
-      }
-    }
-
-    function canAutoplay() {
-      return (
-        !document.hidden &&
-        !reducedMotion.matches &&
-        isIntersecting &&
-        !isPaused
-      );
-    }
-
-    function refreshAutoplay() {
-      stopAutoplay();
-      if (!canAutoplay()) return;
-      timer = window.setInterval(nextSlide, interval);
-    }
-
-    panel.addEventListener("pointerdown", function (event) {
-      if (event.pointerType === "mouse" && event.button !== 0) return;
-
-      startX = event.clientX;
-      startY = event.clientY;
-      pointerActive = true;
-      moved = false;
-      stopAutoplay();
-    }, { passive: true });
-
-    panel.addEventListener("pointermove", function (event) {
-      if (!pointerActive) return;
-
-      const dx = Math.abs(event.clientX - startX);
-      const dy = Math.abs(event.clientY - startY);
-
-      if (dx > 10 || dy > 10) moved = true;
-    }, { passive: true });
-
-    panel.addEventListener("pointerup", function (event) {
-      if (!pointerActive) return;
-
-      pointerActive = false;
-
-      const dx = event.clientX - startX;
-      const dy = event.clientY - startY;
-      const horizontalSwipe = Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy);
-
-      if (horizontalSwipe) {
-        if (dx < 0) {
-          nextSlide();
-        } else {
-          previousSlide();
-        }
-      } else if (!moved) {
-        nextSlide();
-      }
-
-      refreshAutoplay();
-    }, { passive: true });
-
-    function cancelPointer() {
-      if (!pointerActive) return;
-      pointerActive = false;
-      refreshAutoplay();
-    }
-
-    panel.addEventListener("pointercancel", cancelPointer, { passive: true });
-    panel.addEventListener("lostpointercapture", cancelPointer, { passive: true });
-
-    panel.addEventListener("keydown", function (event) {
-      if (event.key === "ArrowRight") {
-        event.preventDefault();
-        nextSlide();
-        refreshAutoplay();
-      }
-
-      if (event.key === "ArrowLeft") {
-        event.preventDefault();
-        previousSlide();
-        refreshAutoplay();
-      }
-
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        nextSlide();
-        refreshAutoplay();
-      }
-    });
-
-    showSlide(currentIndex);
-
-    const instance = {
-      refresh: refreshAutoplay,
-      setIntersecting: function (visible) {
-        isIntersecting = visible;
-        refreshAutoplay();
-      },
-      pause: function (paused) {
-        isPaused = paused;
-        refreshAutoplay();
-      }
-    };
-
-    slideshowInstances.push({
-      panel: panel,
-      instance: instance
-    });
-
-    refreshAutoplay();
-  });
-
-  /* PAUSE WHEN THE APP IS HIDDEN */
-  document.addEventListener("visibilitychange", function () {
-    slideshowInstances.forEach(function (entry) {
-      entry.instance.refresh();
-    });
-  });
-
-  /* PAUSE SLIDESHOWS OUTSIDE THE VIEWPORT */
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        const record = slideshowInstances.find(function (item) {
-          return item.panel === entry.target;
-        });
-
-        if (!record) return;
-
-        record.instance.setIntersecting(
-          entry.isIntersecting && entry.intersectionRatio > 0.05
-        );
-      });
-    }, {
-      threshold: [0, 0.05, 0.25]
-    });
-
-    slideshowInstances.forEach(function (entry) {
-      observer.observe(entry.panel);
-    });
-  } else {
-    slideshowInstances.forEach(function (entry) {
-      entry.instance.setIntersecting(true);
-    });
-  }
-
-  /* REDUCED MOTION CHANGES */
-  function handleMotionChange() {
-    slideshowInstances.forEach(function (entry) {
-      entry.instance.refresh();
-    });
-  }
-
-  if (reducedMotion.addEventListener) {
-    reducedMotion.addEventListener("change", handleMotionChange);
-  } else {
-    reducedMotion.addListener(handleMotionChange);
-  }
-
-  /* FULL GOOGLE TRANSLATE & COOKIE SYNCHRONISATION FROM FIRST HTML */
-  const parameters = new URLSearchParams(window.location.search);
-  const DEFAULT_LANGUAGE = "en";
-  const LANGUAGE_COOKIE = "phrinusomyis_lang";
+  const LANGUAGE_COOKIE =
+    "phrinusomyis_lang";
 
   const INCLUDED_LANGUAGES =
-    "fr,es,de,ar,zh-CN,ru,pt,ja,ko,it,nl,tr,hi,id,vi,th,pl,sv,fi,da";
+    "en,fr,es,de,ar,zh-CN,ru,pt,ja,ko,it,nl,tr,hi,id,vi,th,pl,sv,fi,da";
 
-  const SUPPORTED_LANGUAGES = new Set([
-    "en","fr","es","de","ar","zh","zh-cn",
-    "ru","pt","ja","ko","it","nl","tr","hi",
-    "id","vi","th","pl","sv","fi","da"
-  ]);
+  const SUPPORTED_LANGUAGES =
+    new Set([
+      "en",
+      "fr",
+      "es",
+      "de",
+      "ar",
+      "zh",
+      "zh-cn",
+      "ru",
+      "pt",
+      "ja",
+      "ko",
+      "it",
+      "nl",
+      "tr",
+      "hi",
+      "id",
+      "vi",
+      "th",
+      "pl",
+      "sv",
+      "fi",
+      "da"
+    ]);
 
-  const RTL_LANGUAGES = new Set(["ar","fa","he","ur"]);
+  const RTL_LANGUAGES =
+    new Set([
+      "ar",
+      "fa",
+      "he",
+      "ur"
+    ]);
 
   let selectedLanguage = DEFAULT_LANGUAGE;
-  let translateWaitTimer = null;
   let translateAttempts = 0;
+  let translateTimer = null;
 
-  function readCookie(name) {
-    const prefix = name + "=";
-    const entry = document.cookie.split("; ").find(function (item) {
-      return item.indexOf(prefix) === 0;
-    });
+  function readCookie(
+    name
+  ) {
+    const prefix =
+      name + "=";
 
-    if (!entry) return "";
+    const entry =
+      document.cookie
+        .split("; ")
+        .find(
+          function (item) {
+            return (
+              item.indexOf(
+                prefix
+              ) === 0
+            );
+          }
+        );
+
+    if (!entry) {
+      return "";
+    }
 
     try {
-      return decodeURIComponent(entry.substring(prefix.length));
+      return decodeURIComponent(
+        entry.substring(
+          prefix.length
+        )
+      );
     } catch (error) {
       return "";
     }
@@ -3053,261 +3175,466 @@ html[dir="rtl"] .more-drawer-item {
     return parts.length >= 2 ? parts[parts.length - 1] : "";
   }
 
-  function normaliseLanguage(language) {
-    const value = String(language || "").trim().toLowerCase();
+  function normaliseLanguage(
+    language
+  ) {
+    const value =
+      String(
+        language || ""
+      )
+        .trim()
+        .toLowerCase();
 
-    if (!SUPPORTED_LANGUAGES.has(value)) {
+    if (
+      !SUPPORTED_LANGUAGES.has(
+        value
+      )
+    ) {
       return DEFAULT_LANGUAGE;
     }
 
-    if (value === "zh" || value === "zh-cn") return "zh-CN";
+    if (
+      value === "zh" ||
+      value === "zh-cn"
+    ) {
+      return "zh-CN";
+    }
+
     return value;
   }
 
-  function clearGoogleTranslateCookies() {
-    const hostname = window.location.hostname || "";
-    const hostnameParts = hostname ? hostname.split(".") : [];
-    const domains = hostname ? [hostname] : [];
-
-    if (hostnameParts.length > 1) {
-      domains.push("." + hostnameParts.slice(-2).join("."));
-    }
-
-    const cookieNames = ["googtrans", LANGUAGE_COOKIE];
-    const expiry = "expires=Thu, 01 Jan 1970 00:00:00 GMT";
-
-    cookieNames.forEach(function (cookieName) {
-      try {
-        document.cookie = cookieName + "=; " + expiry + "; path=/";
-      } catch (e) {}
-
-      domains.forEach(function (domain) {
-        try {
-          document.cookie = cookieName + "=; " + expiry + "; path=/; domain=" + domain;
-        } catch (e) {}
-      });
-    });
-  }
-
-  function saveLanguageCookies(language) {
-    const maxAge = "; Max-Age=31536000; SameSite=Lax";
+  function getCookieDomains() {
+    const domains = [""];
     const host = window.location.hostname || "";
+    if (!host) return domains;
+
+    domains.push(host);
+    const parts = host.split(".");
+    if (parts.length > 1) {
+      domains.push("." + parts.slice(-2).join("."));
+    }
+    if (host.indexOf("phrinusomyis.com") !== -1) {
+      domains.push(".phrinusomyis.com");
+    }
+    return Array.from(new Set(domains));
+  }
+
+  function setCookieAcrossDomains(name, value, maxAgeSeconds) {
     const isSecure = window.location.protocol === "https:" ? "; Secure" : "";
-    const domainAttr =
-      host && host.indexOf("phrinusomyis.com") !== -1
-        ? "; Domain=.phrinusomyis.com"
-        : "";
+    const ageClause = typeof maxAgeSeconds === "number"
+      ? "; Max-Age=" + maxAgeSeconds
+      : "; expires=Thu, 01 Jan 1970 00:00:00 GMT";
 
-    try {
-      document.cookie =
-        LANGUAGE_COOKIE + "=" + encodeURIComponent(language) + "; Path=/" + domainAttr + maxAge + isSecure;
-    } catch (e) {}
+    getCookieDomains().forEach(function (domain) {
+      const domainClause = domain ? "; Domain=" + domain : "";
+      try {
+        document.cookie =
+          name + "=" + encodeURIComponent(value) + "; Path=/" + domainClause + ageClause + "; SameSite=Lax" + isSecure;
+      } catch (e) {}
+    });
+  }
 
-    try {
-      document.cookie =
-        LANGUAGE_COOKIE + "=" + encodeURIComponent(language) + "; Path=/" + maxAge + isSecure;
-    } catch (e) {}
-
+  function saveLanguage(
+    language
+  ) {
+    setCookieAcrossDomains(LANGUAGE_COOKIE, language, 31536000);
     if (language !== DEFAULT_LANGUAGE) {
-      const gtVal = "/en/" + language;
-      try {
-        document.cookie = "googtrans=" + gtVal + "; Path=/" + domainAttr + maxAge + isSecure;
-      } catch (e) {}
-      try {
-        document.cookie = "googtrans=" + gtVal + "; Path=/" + maxAge + isSecure;
-      } catch (e) {}
+      setCookieAcrossDomains("googtrans", "/en/" + language, 31536000);
+    } else {
+      setCookieAcrossDomains("googtrans", "", null);
     }
   }
 
-  function restorePagePosition() {
-    const htmlEl = document.documentElement;
-    const bodyEl = document.body;
+  function applyDirection(lang) {
+    const baseLanguage =
+      String(lang || DEFAULT_LANGUAGE)
+        .toLowerCase()
+        .split("-")[0];
 
-    if (!htmlEl || !bodyEl) return;
+    document.documentElement.lang =
+      lang;
 
-    if (htmlEl.style.top !== "0px") {
-      htmlEl.style.setProperty("top", "0px", "important");
-    }
-    if (htmlEl.style.marginTop !== "0px") {
-      htmlEl.style.setProperty("margin-top", "0px", "important");
-    }
-    if (htmlEl.style.paddingTop !== "0px") {
-      htmlEl.style.setProperty("padding-top", "0px", "important");
-    }
-    if (bodyEl.style.top !== "0px") {
-      bodyEl.style.setProperty("top", "0px", "important");
-    }
-    if (bodyEl.style.marginTop !== "0px") {
-      bodyEl.style.setProperty("margin-top", "0px", "important");
-    }
-    if (bodyEl.style.paddingTop !== "0px") {
-      bodyEl.style.setProperty("padding-top", "0px", "important");
-    }
+    document.documentElement.dir =
+      RTL_LANGUAGES.has(
+        baseLanguage
+      )
+        ? "rtl"
+        : "ltr";
   }
 
-  function removeGooglePopouts() {
-    const unwantedSelectors = [
-      "iframe.goog-te-banner-frame",
-      ".goog-te-banner-frame",
-      ".goog-te-balloon-frame",
-      "#goog-gt-tt",
-      ".goog-tooltip"
-    ];
+  function getGoogleLanguageSelect() {
+    return document.querySelector(
+      "#google_translate_element select.goog-te-combo"
+    );
+  }
 
-    unwantedSelectors.forEach(function (selector) {
-      document.querySelectorAll(selector).forEach(function (element) {
-        if (!element.closest("#google_translate_element")) {
-          element.remove();
+  function applyGoogleLanguage(lang) {
+    const select =
+      getGoogleLanguageSelect();
+
+    if (!select) {
+      return false;
+    }
+
+    const targetValue = lang === DEFAULT_LANGUAGE ? "en" : lang;
+    const optionExists = Array.from(select.options || []).some(function (opt) {
+      return opt.value === targetValue;
+    });
+
+    if (!optionExists) {
+      return false;
+    }
+
+    select.value =
+      targetValue;
+
+    select.dispatchEvent(
+      new Event(
+        "change",
+        {
+          bubbles: true,
+          cancelable: true
         }
-      });
-    });
+      )
+    );
 
-    restorePagePosition();
-  }
-
-  removeGooglePopouts();
-
-  if ("MutationObserver" in window) {
-    const googleInterfaceObserver = new MutationObserver(function (mutations) {
-      removeGooglePopouts();
-      mutations.forEach(function (mutation) {
-        mutation.addedNodes.forEach(function (node) {
-          if (node.nodeType === Node.ELEMENT_NODE) {
-            wrapPhrinusomyisText(node);
-          } else if (node.nodeType === Node.TEXT_NODE && node.parentElement) {
-            wrapPhrinusomyisText(node.parentElement);
-          }
-        });
-      });
-    });
-
-    googleInterfaceObserver.observe(document.documentElement, {
-      childList: true,
-      subtree: true,
-      attributes: true,
-      attributeFilter: ["style", "class"]
-    });
-  }
-
-  window.addEventListener("load", removeGooglePopouts);
-  window.addEventListener("resize", removeGooglePopouts);
-  window.addEventListener("scroll", restorePagePosition);
-
-  function getGoogleSelect() {
-    return document.querySelector("#google_translate_element select.goog-te-combo");
-  }
-
-  function setGoogleLanguage(language) {
-    const googleSelect = getGoogleSelect();
-    if (!googleSelect) return false;
-
-    googleSelect.value = language;
-    if (googleSelect.value !== language) return false;
-
-    googleSelect.dispatchEvent(new Event("change", { bubbles: true }));
-    window.setTimeout(removeGooglePopouts, 150);
+    window.setTimeout(restoreWebViewPosition, 120);
     return true;
   }
 
-  function waitForGoogleTranslate(language) {
-    if (translateWaitTimer) {
-      window.clearInterval(translateWaitTimer);
+  function waitForGoogleTranslate(lang) {
+    if (
+      translateTimer !== null
+    ) {
+      window.clearInterval(
+        translateTimer
+      );
     }
 
     translateAttempts = 0;
 
-    translateWaitTimer = window.setInterval(function () {
-      translateAttempts++;
+    translateTimer =
+      window.setInterval(
+        function () {
+          translateAttempts++;
 
-      if (setGoogleLanguage(language)) {
-        window.clearInterval(translateWaitTimer);
-        translateWaitTimer = null;
-        return;
-      }
+          if (
+            applyGoogleLanguage(lang) ||
+            translateAttempts >= 40
+          ) {
+            window.clearInterval(
+              translateTimer
+            );
 
-      if (translateAttempts >= 40) {
-        window.clearInterval(translateWaitTimer);
-        translateWaitTimer = null;
-      }
-    }, 500);
-  }
-
-  function applyDirectionForLang(language) {
-    const baseLang = String(language || DEFAULT_LANGUAGE).toLowerCase().split("-")[0];
-    document.documentElement.lang = language;
-    document.documentElement.dir = RTL_LANGUAGES.has(baseLang) ? "rtl" : "ltr";
+            translateTimer = null;
+          }
+        },
+        250
+      );
   }
 
   function changeWebsiteLanguage(language) {
     const norm = normaliseLanguage(language);
     selectedLanguage = norm;
-    applyDirectionForLang(norm);
+    applyDirection(norm);
     updateLanguageMenuUI(norm);
-    window.PhrinusomyisApp.language = norm;
+    saveLanguage(norm);
 
     if (norm === DEFAULT_LANGUAGE) {
-      const wasTranslated =
-        document.cookie.indexOf("googtrans=") !== -1 ||
-        document.body.classList.contains("translated-ltr") ||
-        document.body.classList.contains("translated-rtl") ||
-        document.documentElement.classList.contains("translated-ltr") ||
-        document.documentElement.classList.contains("translated-rtl");
-
-      clearGoogleTranslateCookies();
-
-      if (wasTranslated) {
+      const switched = applyGoogleLanguage(DEFAULT_LANGUAGE);
+      if (
+        !switched &&
+        (document.body.classList.contains("translated-ltr") ||
+          document.body.classList.contains("translated-rtl") ||
+          document.documentElement.classList.contains("translated-ltr") ||
+          document.documentElement.classList.contains("translated-rtl"))
+      ) {
         window.location.reload();
       }
+      window.setTimeout(restoreWebViewPosition, 120);
       return;
     }
 
-    saveLanguageCookies(norm);
-
-    if (!setGoogleLanguage(norm)) {
+    if (!applyGoogleLanguage(norm)) {
       waitForGoogleTranslate(norm);
     }
   }
 
-  window.PhrinusomyisApp.setLanguage = changeWebsiteLanguage;
+  window.changeWebsiteLanguage = changeWebsiteLanguage;
 
-  window.googleTranslateElementInit = function () {
-    if (
-      !window.google ||
-      !window.google.translate ||
-      !window.google.translate.TranslateElement
-    ) {
-      return;
-    }
+  const URL_LANGUAGE =
+    parameters.get(
+      "lang"
+    );
 
-    new window.google.translate.TranslateElement({
-      pageLanguage: DEFAULT_LANGUAGE,
-      includedLanguages: INCLUDED_LANGUAGES,
-      autoDisplay: false
-    }, "google_translate_element");
+  const storedLanguage =
+    readCookie(
+      LANGUAGE_COOKIE
+    );
 
-    if (selectedLanguage !== DEFAULT_LANGUAGE) {
-      waitForGoogleTranslate(selectedLanguage);
-    } else {
-      removeGooglePopouts();
-    }
-  };
+  const googTransLanguage =
+    readGoogTransCookie();
 
-  const URL_LANGUAGE = parameters.get("lang");
-  const storedLanguage = readCookie(LANGUAGE_COOKIE);
-  const googTransLanguage = readGoogTransCookie();
+  const requestedLanguage =
+    normaliseLanguage(
+      URL_LANGUAGE ||
+      storedLanguage ||
+      googTransLanguage ||
+      DEFAULT_LANGUAGE
+    );
 
-  const initialLanguage = normaliseLanguage(
-    URL_LANGUAGE || storedLanguage || googTransLanguage || DEFAULT_LANGUAGE
+  selectedLanguage = requestedLanguage;
+
+  saveLanguage(
+    requestedLanguage
   );
 
-  selectedLanguage = initialLanguage;
-  applyDirectionForLang(initialLanguage);
-  updateLanguageMenuUI(initialLanguage);
-  window.PhrinusomyisApp.language = initialLanguage;
+  applyDirection(requestedLanguage);
+  updateLanguageMenuUI(requestedLanguage);
 
-  if (initialLanguage !== DEFAULT_LANGUAGE) {
-    saveLanguageCookies(initialLanguage);
-    waitForGoogleTranslate(initialLanguage);
+  window.googleTranslateElementInit =
+    function () {
+      if (
+        !window.google ||
+        !window.google.translate ||
+        !window.google.translate
+          .TranslateElement
+      ) {
+        return;
+      }
+
+      new window.google.translate.TranslateElement(
+        {
+          pageLanguage:
+            DEFAULT_LANGUAGE,
+
+          includedLanguages:
+            INCLUDED_LANGUAGES,
+
+          autoDisplay: false
+        },
+
+        "google_translate_element"
+      );
+
+      if (
+        selectedLanguage !==
+        DEFAULT_LANGUAGE
+      ) {
+        waitForGoogleTranslate(selectedLanguage);
+      } else {
+        restoreWebViewPosition();
+      }
+    };
+
+  /* ===================================================
+     GOOGLE TRANSLATE POSITION PROTECTION
+  =================================================== */
+
+  function restoreWebViewPosition() {
+    document.documentElement
+      .style
+      .setProperty(
+        "top",
+        "0",
+        "important"
+      );
+
+    document.documentElement
+      .style
+      .setProperty(
+        "margin-top",
+        "0",
+        "important"
+      );
+
+    document.documentElement
+      .style
+      .setProperty(
+        "padding-top",
+        "0",
+        "important"
+      );
+
+    document.body
+      .style
+      .setProperty(
+        "top",
+        "0",
+        "important"
+      );
+
+    document.body
+      .style
+      .setProperty(
+        "margin-top",
+        "0",
+        "important"
+      );
+
+    document.body
+      .style
+      .setProperty(
+        "padding-top",
+        "0",
+        "important"
+      );
+  }
+
+  if (
+    "MutationObserver" in window
+  ) {
+    const translationObserver =
+      new MutationObserver(
+        restoreWebViewPosition
+      );
+
+    translationObserver.observe(
+      document.documentElement,
+      {
+        childList: true,
+        subtree: true,
+        attributes: true,
+
+        attributeFilter: [
+          "style",
+          "class"
+        ]
+      }
+    );
+  }
+
+  window.addEventListener(
+    "load",
+    restoreWebViewPosition,
+    {
+      once: true
+    }
+  );
+
+  /* ===================================================
+     SHARE THE APEX
+
+     Main website URL for sharing with friends and family.
+  =================================================== */
+
+  const PUBLIC_ARTICLE_URL =
+    "https://phrinusomyis.com/magazine/the-apex/";
+
+  const SHARE_TITLE =
+    "THE APEX — Edition 001 | PHRINUSOMYIS™ Magazine";
+
+  const SHARE_TEXT =
+    "THE APEX — The height is only the beginning.";
+
+  const shareArticle =
+    document.getElementById(
+      "shareArticle"
+    );
+
+  const shareStatus =
+    document.getElementById(
+      "shareStatus"
+    );
+
+  function showShareStatus(
+    message
+  ) {
+    if (shareStatus) {
+      shareStatus.textContent =
+        message;
+    }
+  }
+
+  async function copyPublicArticleLink() {
+    try {
+      await navigator.clipboard.writeText(
+        PUBLIC_ARTICLE_URL
+      );
+
+      showShareStatus(
+        "Article link copied."
+      );
+
+    } catch (error) {
+      const temporaryInput =
+        document.createElement(
+          "textarea"
+        );
+
+      temporaryInput.value =
+        PUBLIC_ARTICLE_URL;
+
+      temporaryInput.setAttribute(
+        "readonly",
+        ""
+      );
+
+      temporaryInput.style.position =
+        "fixed";
+
+      temporaryInput.style.opacity =
+        "0";
+
+      document.body.appendChild(
+        temporaryInput
+      );
+
+      temporaryInput.select();
+
+      const copied =
+        document.execCommand(
+          "copy"
+        );
+
+      temporaryInput.remove();
+
+      showShareStatus(
+        copied
+          ? "Article link copied."
+          : "Sharing is unavailable on this device."
+      );
+    }
+  }
+
+  if (
+    shareArticle
+  ) {
+    shareArticle.addEventListener(
+      "click",
+      async function () {
+        if (
+          navigator.share
+        ) {
+          try {
+            await navigator.share({
+              title:
+                SHARE_TITLE,
+
+              text:
+                SHARE_TEXT,
+
+              url:
+                PUBLIC_ARTICLE_URL
+            });
+
+            showShareStatus("");
+
+          } catch (error) {
+            if (
+              error &&
+              error.name !==
+                "AbortError"
+            ) {
+              await copyPublicArticleLink();
+            }
+          }
+
+        } else {
+          await copyPublicArticleLink();
+        }
+      }
+    );
   }
 
 })();
