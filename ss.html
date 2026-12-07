@@ -2839,14 +2839,15 @@ and
       <span class="bottom-tab-label">Enquire</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="departments-section" aria-label="Channels">
+    <button type="button" class="bottom-tab-btn" id="helpTabBtn" data-tab-link="https://khyvv.phrinusomyis.com/help" aria-label="Help">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
-          <path d="M4 4h16v16H4z"/>
-          <path d="M8 8h8M8 12h8M8 16h5"/>
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M9.5 9.5a2.5 2.5 0 0 1 4.7 1c0 1.7-2.2 2.2-2.2 3.8"/>
+          <circle cx="12" cy="17.2" r="1" fill="currentColor" stroke="none"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Channels</span>
+      <span class="bottom-tab-label">Help</span>
     </button>
 
     <button type="button" class="bottom-tab-btn" data-tab-target="social-section" aria-label="Social">
@@ -3146,6 +3147,7 @@ and
 
   (function initBottomTapMenu() {
     const tabButtons = Array.from(document.querySelectorAll(".bottom-tab-btn[data-tab-target]"));
+    const helpBtn = document.getElementById("helpTabBtn");
     const backBtn = document.getElementById("backTabBtn");
     const moreBtn = document.getElementById("moreTabBtn");
     const backdrop = document.getElementById("moreDrawerBackdrop");
@@ -3240,6 +3242,17 @@ and
       });
     });
 
+    if (helpBtn) {
+      helpBtn.addEventListener("click", function () {
+        const dest = helpBtn.getAttribute("data-tab-link") || "https://khyvv.phrinusomyis.com/help";
+        closeMoreDrawer();
+        try {
+          sessionStorage.setItem("phrinusomyis_last_internal_page", dest);
+        } catch (error) {}
+        window.location.href = dest;
+      });
+    }
+
     if (backBtn) {
       backBtn.addEventListener("click", function () {
         closeMoreDrawer();
@@ -3290,7 +3303,7 @@ and
       }
     });
 
-    const trackedSections = ["home", "general-contact", "departments-section", "social-section"];
+    const trackedSections = ["home", "general-contact", "social-section"];
     if ("IntersectionObserver" in window) {
       const tabObserver = new IntersectionObserver(function (entries) {
         if (drawer && drawer.classList.contains("is-open")) return;
