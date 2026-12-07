@@ -1148,21 +1148,21 @@ img {
   margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  align-items: stretch;
-  gap: 4px;
-  padding: 6px 8px;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 6px;
 }
 
 .bottom-tab-btn {
   position: relative;
   min-width: 0;
-  min-height: 54px;
+  min-height: 50px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 4px;
-  padding: 6px 4px;
+  gap: 3px;
+  padding: 4px 2px;
   border: 1px solid transparent;
   border-radius: 13px;
   background: transparent;
@@ -1183,27 +1183,52 @@ img {
 }
 
 .bottom-tab-btn.back-tab-btn {
-  border-radius: 999px;
-  border: 1px solid var(--gold);
-  background: rgba(197, 163, 107, 0.12);
-  color: var(--gold-light);
+  min-width: 46px;
+  min-height: 46px;
+  width: 46px;
+  height: 46px;
+  justify-self: center;
+  gap: 1px;
+  padding: 4px 2px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gold);
+  background: rgba(23, 23, 21, 0.9);
+  color: var(--gold);
 }
 
 .bottom-tab-btn.back-tab-btn:active {
-  background: rgba(197, 163, 107, 0.26);
+  background: rgba(197, 163, 107, 0.24);
+}
+
+.bottom-tab-btn.back-tab-btn .bottom-tab-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.bottom-tab-btn.back-tab-btn .bottom-tab-icon svg {
+  width: 15px;
+  height: 15px;
+  stroke-width: 2.2;
+}
+
+.bottom-tab-btn.back-tab-btn .bottom-tab-label {
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--gold);
 }
 
 .bottom-tab-icon {
-  width: 21px;
-  height: 21px;
+  width: 20px;
+  height: 20px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .bottom-tab-icon svg {
-  width: 20px;
-  height: 20px;
+  width: 19px;
+  height: 19px;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.9;
@@ -1216,7 +1241,7 @@ img {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 700;
   line-height: 1.15;
   color: inherit;
@@ -1631,8 +1656,15 @@ html[dir="rtl"] .back-tab-btn .bottom-tab-icon svg {
     width: 100%;
   }
 
+  .bottom-tab-btn.back-tab-btn {
+    min-width: 40px;
+    min-height: 40px;
+    width: 40px;
+    height: 40px;
+  }
+
   .bottom-tab-label {
-    font-size: 10px;
+    font-size: 9px;
   }
 
   .more-drawer-sections-grid,
@@ -2974,6 +3006,16 @@ html[dir="rtl"] .back-tab-btn .bottom-tab-icon svg {
         </svg>
       </span>
       <span class="bottom-tab-label" id="moreTabLabel">More</span>
+    </button>
+
+    <button type="button" class="bottom-tab-btn back-tab-btn" id="backTabBtn" aria-label="Back">
+      <span class="bottom-tab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M19 12H5"/>
+          <path d="m11 18-6-6 6-6"/>
+        </svg>
+      </span>
+      <span class="bottom-tab-label" id="backTabLabel">Back</span>
     </button>
 
   </div>
