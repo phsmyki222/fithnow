@@ -8,7 +8,7 @@
   content="width=device-width, initial-scale=1, viewport-fit=cover"
 >
 
-<title>THE TAKEOVER — Edition 001 | PHRINUSOMYIS™ Magazine</title>
+<title>PHRINUSOMYIS™ Magazine | Edition 001</title>
 
 <meta
   name="robots"
@@ -17,12 +17,12 @@
 
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="bingbot" content="noindex, nofollow">
+
 <meta name="theme-color" content="#171715">
 <meta name="color-scheme" content="dark">
 <meta name="application-name" content="PHRINUSOMYIS™">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-
 <meta
   name="apple-mobile-web-app-status-bar-style"
   content="black-translucent"
@@ -36,99 +36,135 @@
 
 <style>
 :root {
-  --background:#171715;
-  --surface:#25241f;
-  --surface-soft:#302e28;
-  --surface-deep:#10100f;
-  --ivory:#f2eee5;
-  --gold:#c5a36b;
-  --gold-light:#e4c58c;
-  --bronze:#a9824d;
-  --muted:#bcb5a9;
-  --text-soft:#c9c2b6;
-  --line:rgba(197,163,107,.24);
-  --line-strong:rgba(197,163,107,.48);
-  --radius:22px;
-  --small-radius:17px;
-  --shadow:0 14px 34px rgba(0,0,0,.28);
-  --heading-font:"Aptos Display","Segoe UI",Arial,sans-serif;
-  --body-font:"Aptos","Segoe UI",Arial,sans-serif;
-  --editorial-font:Georgia,"Times New Roman",serif;
-  --page-gap:14px;
+  --background: #171715;
+  --surface: #25241f;
+  --surface-soft: #302e28;
+  --surface-deep: #10100f;
+
+  --ivory: #f2eee5;
+  --gold: #c5a36b;
+  --gold-light: #e4c58c;
+  --bronze: #a9824d;
+  --muted: #bcb5a9;
+
+  --line: rgba(197,163,107,.24);
+  --line-strong: rgba(197,163,107,.48);
+
+  --radius: 22px;
+  --small-radius: 17px;
+
+  --shadow:
+    0 14px 34px
+    rgba(0,0,0,.28);
+
+  --heading-font:
+    "Aptos Display",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  --body-font:
+    "Aptos",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  --page-gap: 14px;
 }
 
 * {
-  box-sizing:border-box;
+  box-sizing: border-box;
 }
 
 html {
-  width:100%;
-  min-height:100%;
-  margin:0;
-  background:var(--background);
-  color-scheme:dark;
-  scroll-behavior:smooth;
-  scroll-padding-top:12px;
-  overscroll-behavior-y:contain;
-  -webkit-text-size-adjust:100%;
-  text-size-adjust:100%;
+  width: 100%;
+  min-height: 100%;
+
+  margin: 0;
+
+  background: var(--background);
+
+  color-scheme: dark;
+
+  scroll-behavior: smooth;
+  scroll-padding-top: 12px;
+
+  overscroll-behavior-y: contain;
+
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
-  position:relative;
-  width:100%;
-  min-width:0;
-  min-height:100vh;
-  margin:0;
+  position: relative;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 100vh;
+
+  margin: 0;
+
   padding:
     env(safe-area-inset-top)
     0
     calc(76px + env(safe-area-inset-bottom));
-  overflow-x:hidden;
-  background:var(--background);
-  color:var(--ivory);
-  font-family:var(--body-font);
-  font-size:16px;
-  line-height:1.55;
-  -webkit-font-smoothing:antialiased;
-  text-rendering:optimizeLegibility;
-  overscroll-behavior:contain;
+
+  overflow-x: hidden;
+
+  background: var(--background);
+  color: var(--ivory);
+
+  font-family: var(--body-font);
+  font-size: 16px;
+  line-height: 1.55;
+
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+
+  overscroll-behavior: contain;
 }
 
 a {
-  color:inherit;
-  text-decoration:none;
-  -webkit-tap-highlight-color:transparent;
+  color: inherit;
+  text-decoration: none;
+
+  -webkit-tap-highlight-color: transparent;
 }
 
 button {
-  font:inherit;
-  -webkit-tap-highlight-color:transparent;
+  font: inherit;
+
+  -webkit-tap-highlight-color: transparent;
 }
 
 button:focus-visible,
 a:focus-visible,
 [tabindex="0"]:focus-visible {
-  outline:2px solid var(--gold);
-  outline-offset:4px;
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
 }
 
 img {
-  display:block;
-  width:100%;
-  max-width:100%;
-  height:auto;
-  max-height:none;
-  object-fit:contain;
-  object-position:center;
+  display: block;
+
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+
+  object-fit: contain;
+  object-position: center;
 }
 
-/* PHRINUSOMYIS™ SPECTRUM */
+/* =====================================================
+   PHRINUSOMYIS™ SPECTRUM
+===================================================== */
 
 .phrinusomyis-spectrum {
-  display:inline-block;
-  font-weight:850;
-  background-image:linear-gradient(
+  display: inline-block;
+
+  font-weight: 850;
+
+  background-image: linear-gradient(
     90deg,
     #ff1e1e 0%,
     #ff7a00 10%,
@@ -144,64 +180,98 @@ img {
     #ffd700 100%,
     #ff1e1e 110%
   );
-  background-size:240% 100%;
-  background-position:0 50%;
-  -webkit-background-clip:text;
-  background-clip:text;
-  color:transparent;
-  -webkit-text-fill-color:transparent;
-  animation:phrinusomyisBreathing 7s ease-in-out infinite;
-  will-change:background-position,filter;
+
+  background-size: 240% 100%;
+  background-position: 0% 50%;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+
+  animation:
+    phrinusomyisBreathing
+    7s
+    ease-in-out
+    infinite;
+
+  will-change:
+    background-position,
+    filter;
 }
 
 @keyframes phrinusomyisBreathing {
   0%,
   100% {
-    background-position:0 50%;
+    background-position: 0% 50%;
+
     filter:
       brightness(.95)
-      drop-shadow(0 0 0 rgba(255,215,0,0));
+      drop-shadow(
+        0 0 0
+        rgba(255,215,0,0)
+      );
   }
 
   50% {
-    background-position:100% 50%;
+    background-position: 100% 50%;
+
     filter:
       brightness(1.18)
-      drop-shadow(0 0 6px rgba(197,163,107,.32));
+      drop-shadow(
+        0 0 6px
+        rgba(197,163,107,.32)
+      );
   }
 }
 
-/* MOBILE WEBVIEW */
+/* =====================================================
+   MOBILE WEBVIEW
+===================================================== */
 
 .app-view {
-  width:100%;
-  margin:0;
+  width: 100%;
+
+  margin: 0;
+
   padding:
     10px
     max(12px,env(safe-area-inset-right))
     max(30px,env(safe-area-inset-bottom))
     max(12px,env(safe-area-inset-left));
-  display:grid;
-  grid-template-columns:minmax(0,1fr);
-  gap:var(--page-gap);
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0,1fr);
+
+  gap: var(--page-gap);
 }
 
-/* CARDS */
+/* =====================================================
+   CARDS
+===================================================== */
 
 .app-card,
 .app-statement {
-  width:100%;
-  min-width:0;
-  margin:0;
-  overflow:hidden;
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  background:var(--surface);
-  box-shadow:var(--shadow);
+  width: 100%;
+  min-width: 0;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+
+  background: var(--surface);
+
+  box-shadow: var(--shadow);
 }
 
 .app-card {
-  padding:18px;
+  padding: 18px;
 }
 
 .app-card-dark {
@@ -214,485 +284,802 @@ img {
     var(--surface);
 }
 
-/* TYPOGRAPHY */
+/* =====================================================
+   TYPOGRAPHY
+===================================================== */
 
 .section-label,
 .eyebrow {
-  margin:0 0 9px;
-  color:var(--gold);
-  font-size:10px;
-  font-weight:850;
-  line-height:1.35;
-  letter-spacing:2.2px;
-  text-transform:uppercase;
+  margin: 0 0 9px;
+
+  color: var(--gold);
+
+  font-size: 10px;
+  font-weight: 850;
+  line-height: 1.35;
+
+  letter-spacing: 2.2px;
+
+  text-transform: uppercase;
 }
 
 .section-heading {
-  margin:0;
-  color:var(--ivory);
-  font-family:var(--heading-font);
-  font-size:clamp(28px,8.5vw,39px);
-  font-weight:800;
-  line-height:1.08;
-  letter-spacing:-1px;
-  overflow-wrap:anywhere;
+  margin: 0;
+
+  color: var(--ivory);
+
+  font-family: var(--heading-font);
+
+  font-size: clamp(28px,8.5vw,39px);
+  font-weight: 800;
+  line-height: 1.08;
+
+  letter-spacing: -1px;
+
+  overflow-wrap: anywhere;
 }
 
-.section-intro {
-  margin:14px 0 0;
-  color:var(--muted);
-  font-size:15px;
-  line-height:1.65;
+.section-intro,
+.app-copy {
+  margin: 14px 0 0;
+
+  color: var(--muted);
+
+  font-size: 15px;
+  line-height: 1.65;
 }
 
-/* BUTTON */
+.gold-line {
+  width: 52px;
+  height: 3px;
+
+  margin: 18px 0;
+
+  border-radius: 999px;
+
+  background: var(--bronze);
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
 
 .app-button {
-  min-height:50px;
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  margin-top:18px;
-  padding:13px 19px;
-  border:1px solid var(--gold);
-  border-radius:999px;
-  background:var(--gold);
-  color:var(--background);
-  font-size:11px;
-  font-weight:850;
-  line-height:1.15;
-  letter-spacing:1.1px;
-  text-align:center;
-  text-transform:uppercase;
-  cursor:pointer;
-  touch-action:manipulation;
+  min-height: 50px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  margin-top: 18px;
+
+  padding: 13px 19px;
+
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+
+  background: var(--gold);
+  color: var(--background);
+
+  font-size: 11px;
+  font-weight: 850;
+  line-height: 1.15;
+
+  letter-spacing: 1.1px;
+
+  text-align: center;
+  text-transform: uppercase;
+
+  cursor: pointer;
+
+  touch-action: manipulation;
 }
 
 .app-button:active {
-  transform:scale(.97);
-  background:var(--bronze);
+  transform: scale(.97);
+
+  background: var(--bronze);
 }
 
-/* HERO */
+/* =====================================================
+   MAGAZINE HERO
+===================================================== */
 
-.takeover-hero {
-  position:relative;
-  padding:0;
-  isolation:isolate;
-  background:var(--surface-deep);
+.magazine-hero {
+  position: relative;
+
+  min-height: 0;
+
+  padding: 0;
+
+  isolation: isolate;
+
+  background: var(--surface-deep);
 }
 
 .hero-background {
-  position:absolute;
-  inset:0;
-  z-index:-3;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:center 20%;
-  background:var(--background);
+  position: absolute;
+
+  inset: 0;
+
+  z-index: -3;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  background: var(--background);
 }
 
-.takeover-hero::before {
-  content:"";
-  position:absolute;
-  inset:0;
-  z-index:-2;
-  background:linear-gradient(
+.magazine-hero::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  z-index: -2;
+
+  background: linear-gradient(
     to top,
     rgba(23,23,21,1) 3%,
-    rgba(23,23,21,.97) 31%,
-    rgba(23,23,21,.73) 61%,
-    rgba(23,23,21,.24) 100%
+    rgba(23,23,21,.96) 31%,
+    rgba(23,23,21,.75) 61%,
+    rgba(23,23,21,.31) 100%
   );
-  pointer-events:none;
+
+  pointer-events: none;
 }
 
-.takeover-hero::after {
-  content:"";
-  position:absolute;
-  inset:0;
-  z-index:-1;
+.magazine-hero::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  z-index: -1;
+
   background:
     radial-gradient(
       circle at 82% 13%,
       rgba(197,163,107,.20),
       transparent 36%
     );
-  pointer-events:none;
+
+  pointer-events: none;
 }
 
 .hero-content {
-  min-height:min(630px,85svh);
-  display:flex;
-  flex-direction:column;
-  justify-content:flex-end;
-  padding:26px 20px 24px;
+  min-height: min(620px,84svh);
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: flex-end;
+
+  padding:
+    26px
+    20px
+    24px;
 }
 
 .hero-logo {
-  width:140px;
-  height:auto;
-  margin:0 0 17px;
-  padding:7px;
-  border-radius:10px;
-  background:var(--ivory);
+  width: 140px;
+  height: auto;
+
+  margin: 0 0 17px;
+
+  padding: 7px;
+
+  border-radius: 10px;
+
+  background: var(--ivory);
 }
 
 .hero-kicker {
-  margin:0 0 10px;
-  color:var(--gold);
-  font-size:10px;
-  font-weight:850;
-  letter-spacing:2.3px;
-  text-transform:uppercase;
+  margin: 0 0 10px;
+
+  color: var(--gold);
+
+  font-size: 10px;
+  font-weight: 850;
+
+  letter-spacing: 2.3px;
+
+  text-transform: uppercase;
 }
 
-.takeover-hero h1 {
-  margin:0;
-  color:var(--gold-light);
-  font-family:var(--heading-font);
-  font-size:clamp(40px,12.5vw,62px);
-  font-weight:850;
-  line-height:.94;
-  letter-spacing:-1.7px;
-  overflow-wrap:anywhere;
+.magazine-hero h1 {
+  margin: 0;
+
+  color: var(--ivory);
+
+  font-family: var(--heading-font);
+
+  font-size: clamp(40px,12vw,58px);
+  font-weight: 850;
+  line-height: .96;
+
+  letter-spacing: -1.7px;
 }
 
-.hero-edition {
-  display:block;
-  margin-top:11px;
-  color:var(--ivory);
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:2.3px;
-  text-transform:uppercase;
-}
+.magazine-hero h1 span {
+  display: block;
 
-.hero-tagline {
-  margin:15px 0 0;
-  color:var(--gold-light);
-  font-family:var(--editorial-font);
-  font-size:21px;
-  font-style:italic;
-  line-height:1.35;
+  color: var(--gold);
 }
 
 .hero-description {
-  margin:13px 0 0;
-  color:#ddd6ca;
-  font-size:14px;
-  line-height:1.58;
+  margin: 17px 0 0;
+
+  color: #ddd6ca;
+
+  font-size: 14px;
+  line-height: 1.58;
 }
 
-/* COVER (FULL UNCROPPED DISPLAY) */
+/* =====================================================
+   MAGAZINE SLIDESHOW (FULL UNCROPPED DISPLAY)
+===================================================== */
 
-.cover-card {
-  padding:0;
+.magazine-showcase {
+  padding: 0;
+
   background:
     radial-gradient(
-      circle at 85% 12%,
-      rgba(197,163,107,.12),
-      transparent 38%
+      circle at 86% 12%,
+      rgba(197,163,107,.13),
+      transparent 36%
     ),
     var(--surface-deep);
 }
 
-.cover-image-area {
-  padding:16px 14px 0;
+.slider-frame {
+  position: relative;
+
+  width: 100%;
+
+  overflow: hidden;
+
+  touch-action: pan-y;
+
+  isolation: isolate;
 }
 
-.cover-image-frame {
-  width:100%;
-  max-width:560px;
-  margin:0 auto;
-  padding:7px;
-  border:1px solid var(--line);
-  border-radius:12px;
-  background:var(--background);
-  box-shadow:0 20px 32px rgba(0,0,0,.40);
+.slider-track {
+  display: flex;
+
+  width: 100%;
+
+  transition:
+    transform
+    .65s
+    cubic-bezier(.22,.75,.2,1);
+
+  will-change: transform;
 }
 
-.cover-image-frame img {
-  display:block;
-  width:100%;
-  max-width:100%;
-  height:auto;
-  max-height:none;
-  object-fit:contain;
-  object-position:center;
-  border-radius:7px;
+.magazine-slide {
+  flex: 0 0 100%;
+
+  min-width: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  padding:
+    20px
+    14px
+    24px;
+
+  text-align: center;
 }
 
-.cover-caption {
-  padding:20px 18px 22px;
-  text-align:center;
+.slide-cover {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+
+  filter:
+    drop-shadow(
+      0 22px 30px
+      rgba(0,0,0,.65)
+    );
 }
 
-.cover-caption p {
-  margin:0;
-  color:var(--gold-light);
-  font-family:var(--editorial-font);
-  font-size:20px;
-  font-style:italic;
-  line-height:1.45;
+.slide-cover img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
+
+  object-fit: contain;
+  object-position: center;
+
+  border-radius: 10px;
+  border:
+    1px solid
+    rgba(228,197,140,.24);
+
+  background: #111;
 }
 
-.cover-caption span {
-  display:block;
-  margin-top:9px;
-  color:var(--muted);
-  font-size:9px;
-  font-weight:800;
-  letter-spacing:1.8px;
-  text-transform:uppercase;
+.slide-copy {
+  width: 100%;
+
+  margin-top: 22px;
 }
 
-/* STATEMENT */
+.slide-edition {
+  display: block;
 
-.app-statement {
-  padding:27px 20px;
-  text-align:center;
-  background:linear-gradient(135deg,#25241f,#302e28);
+  margin-bottom: 8px;
+
+  color: var(--bronze);
+
+  font-size: 10px;
+  font-weight: 850;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
 }
 
-.app-statement p {
-  margin:0 0 8px;
-  color:var(--gold);
-  font-size:10px;
-  font-weight:850;
-  letter-spacing:2.3px;
-  text-transform:uppercase;
+.slide-copy h2 {
+  margin: 0;
+
+  color: var(--gold-light);
+
+  font-family: var(--heading-font);
+
+  font-size: clamp(30px,10vw,44px);
+  font-weight: 850;
+  line-height: 1;
+
+  letter-spacing: -1px;
+
+  text-transform: uppercase;
+
+  overflow-wrap: anywhere;
 }
 
-.app-statement h2 {
-  margin:0;
-  color:var(--ivory);
-  font-family:var(--heading-font);
-  font-size:27px;
-  font-weight:800;
-  line-height:1.12;
+.slide-copy p {
+  margin: 12px auto 0;
+
+  color: var(--muted);
+
+  font-size: 14px;
+  line-height: 1.6;
 }
 
-/* ARTICLE INTRODUCTION */
-
-.article-intro {
-  padding:18px;
-  border:1px solid var(--line);
-  border-inline-start:3px solid var(--gold);
-  border-radius:var(--small-radius);
-  background:var(--background);
+.slide-copy .app-button {
+  margin-top: 16px;
 }
 
-.article-intro h2 {
-  margin:12px 0 0;
-  color:var(--ivory);
-  font-family:var(--heading-font);
-  font-size:30px;
-  font-weight:800;
-  line-height:1.12;
-  letter-spacing:-.8px;
-}
+.slider-arrow {
+  position: absolute;
 
-.article-intro p {
-  margin:15px 0 0;
-  color:var(--muted);
-  font-family:var(--editorial-font);
-  font-size:17px;
-  line-height:1.7;
-}
+  z-index: 4;
 
-/* ARTICLE NAVIGATION */
+  top: 34%;
 
-.article-navigation {
-  padding:18px;
-  border:1px solid var(--line);
-  border-radius:var(--small-radius);
-  background:var(--background);
-}
+  width: 42px;
+  height: 42px;
 
-.article-navigation h3 {
-  margin:0 0 9px;
-  color:var(--gold);
-  font-size:10px;
-  font-weight:850;
-  letter-spacing:1.8px;
-  text-transform:uppercase;
-}
+  display: grid;
 
-.article-navigation a {
-  min-height:44px;
-  display:flex;
-  align-items:center;
-  gap:10px;
-  padding:10px 0;
-  border-bottom:1px solid rgba(197,163,107,.15);
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.4;
-}
+  place-items: center;
 
-.article-navigation a:last-child {
-  border-bottom:0;
-}
+  border:
+    1px solid
+    var(--line-strong);
 
-.article-navigation a::after {
-  content:"›";
-  flex:0 0 auto;
-  margin-inline-start:auto;
-  color:var(--gold);
-  font-size:20px;
-}
+  border-radius: 50%;
 
-/* ARTICLE */
-
-.article-section {
-  scroll-margin-top:12px;
-}
-
-.article-section + .article-section {
-  margin-top:38px;
-}
-
-.article-number {
-  display:block;
-  margin-bottom:10px;
-  color:var(--gold);
-  font-size:9px;
-  font-weight:850;
-  letter-spacing:1.7px;
-  text-transform:uppercase;
-}
-
-.article-section h3 {
-  margin:0 0 15px;
-  color:var(--gold-light);
-  font-family:var(--heading-font);
-  font-size:27px;
-  font-weight:800;
-  line-height:1.17;
-}
-
-.article-section h4 {
-  margin:28px 0 13px;
-  color:var(--gold-light);
-  font-family:var(--heading-font);
-  font-size:21px;
-  font-weight:750;
-  line-height:1.25;
-}
-
-.article-section p {
-  margin:0 0 17px;
-  color:var(--text-soft);
-  font-size:15px;
-  line-height:1.82;
-}
-
-.article-section p:last-child {
-  margin-bottom:0;
-}
-
-.article-section p.lead {
-  color:var(--ivory);
-  font-family:var(--editorial-font);
-  font-size:18px;
-  line-height:1.7;
-}
-
-.article-section strong {
-  color:var(--ivory);
-  font-weight:750;
-}
-
-.article-section-dark,
-.article-section-gold {
-  margin-right:-18px;
-  margin-left:-18px;
-  padding:25px 18px;
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
-}
-
-.article-section-dark {
   background:
-    radial-gradient(
-      circle at 88% 7%,
-      rgba(197,163,107,.11),
-      transparent 37%
-    ),
-    linear-gradient(145deg,#302e28,#1a1a18);
+    rgba(16,16,15,.88);
+
+  color: var(--gold-light);
+
+  font-size: 26px;
+
+  cursor: pointer;
+
+  touch-action: manipulation;
 }
 
-.article-section-gold {
+.slider-arrow:active {
+  transform: scale(.94);
+
+  background: var(--gold);
+  color: var(--background);
+}
+
+.slider-arrow.prev {
+  left: 8px;
+}
+
+.slider-arrow.next {
+  right: 8px;
+}
+
+.slider-controls {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 10px;
+
+  padding:
+    0
+    18px
+    18px;
+}
+
+.slide-counter {
+  color: var(--muted);
+
+  font-size: 11px;
+  font-weight: 750;
+
+  letter-spacing: 1.2px;
+}
+
+.autoplay-button {
+  min-height: 42px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 15px;
+
+  border: 1px solid var(--line);
+  border-radius: 999px;
+
+  background: var(--surface);
+
+  color: var(--gold);
+
+  font-size: 10px;
+  font-weight: 850;
+
+  letter-spacing: 1px;
+
+  text-transform: uppercase;
+
+  cursor: pointer;
+
+  touch-action: manipulation;
+}
+
+/* =====================================================
+   EDITION COLLECTION
+===================================================== */
+
+.edition-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2,minmax(0,1fr));
+
+  gap: 9px;
+
+  margin-top: 18px;
+}
+
+.edition-link {
+  min-width: 0;
+  min-height: 79px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  padding: 12px 11px;
+
+  border: 1px solid var(--line);
+  border-radius: var(--small-radius);
+
   background:
     linear-gradient(
       145deg,
-      rgba(197,163,107,.12),
-      rgba(197,163,107,.03)
+      #201f1b,
+      var(--background)
     );
-  border-color:var(--line-strong);
+
+  touch-action: manipulation;
 }
 
-/* QUOTE */
+.edition-link:active {
+  transform: scale(.98);
 
-.editorial-quote {
-  margin:25px 0;
-  padding:18px;
-  border-inline-start:3px solid var(--gold);
-  border-radius:12px;
-  background:rgba(197,163,107,.09);
+  background: var(--surface-soft);
 }
 
-.editorial-quote p {
-  margin:0;
-  color:var(--gold-light);
-  font-family:var(--editorial-font);
-  font-size:20px;
-  font-style:italic;
-  line-height:1.5;
+.edition-number {
+  flex: 0 0 auto;
+
+  color: var(--gold-light);
+
+  font-size: 19px;
+  font-weight: 850;
 }
 
-/* CONCLUSION */
+.edition-name {
+  min-width: 0;
 
-.tagline-conclusion {
-  margin-top:25px;
-  padding:20px;
-  border:1px solid var(--line-strong);
-  border-inline-start:4px solid var(--gold);
-  border-radius:var(--small-radius);
+  color: var(--ivory);
+
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.35;
+
+  overflow-wrap: anywhere;
+}
+
+.edition-arrow {
+  flex: 0 0 auto;
+
+  margin-inline-start: auto;
+
+  color: var(--gold);
+
+  font-size: 19px;
+}
+
+/* =====================================================
+   STATEMENT
+===================================================== */
+
+.app-statement {
+  padding:
+    27px
+    20px;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #25241f,
+      #302e28
+    );
+}
+
+.app-statement p {
+  margin: 0 0 8px;
+
+  color: var(--gold);
+
+  font-size: 10px;
+  font-weight: 850;
+
+  letter-spacing: 2.3px;
+
+  text-transform: uppercase;
+}
+
+.app-statement h2 {
+  margin: 0;
+
+  color: var(--ivory);
+
+  font-family: var(--heading-font);
+
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.12;
+}
+
+/* =====================================================
+   FEATURE ARTICLE
+===================================================== */
+
+.feature-header {
+  margin-bottom: 24px;
+}
+
+.feature-lead {
+  margin: 15px 0 0;
+
+  color: var(--muted);
+
+  font-size: 15px;
+  line-height: 1.72;
+}
+
+.article-navigation {
+  margin-bottom: 24px;
+
+  padding: 17px;
+
+  border: 1px solid var(--line);
+  border-radius: var(--small-radius);
+
+  background: var(--background);
+}
+
+.article-navigation h3 {
+  margin: 0 0 10px;
+
+  color: var(--gold);
+
+  font-size: 10px;
+  font-weight: 850;
+
+  letter-spacing: 1.8px;
+
+  text-transform: uppercase;
+}
+
+.article-navigation a {
+  display: flex;
+
+  align-items: center;
+
+  min-height: 43px;
+
+  padding: 9px 0;
+
+  border-bottom:
+    1px solid
+    rgba(197,163,107,.15);
+
+  color: var(--muted);
+
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.article-navigation a:last-child {
+  border-bottom: 0;
+}
+
+.article-navigation a::after {
+  content: "›";
+
+  margin-inline-start: auto;
+
+  color: var(--gold);
+
+  font-size: 20px;
+}
+
+.article-section {
+  scroll-margin-top: 12px;
+}
+
+.article-section + .article-section {
+  margin-top: 38px;
+}
+
+.article-section h3 {
+  margin: 0 0 14px;
+
+  color: var(--gold-light);
+
+  font-family: var(--heading-font);
+
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.18;
+}
+
+.article-section p {
+  margin: 0 0 17px;
+
+  color: #c9c2b6;
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.article-section p:last-child {
+  margin-bottom: 0;
+}
+
+.article-section strong {
+  color: var(--ivory);
+
+  font-weight: 750;
+}
+
+.article-quote {
+  margin: 24px 0;
+
+  padding: 18px;
+
+  border-inline-start:
+    3px solid
+    var(--gold);
+
+  border-radius: 12px;
+
+  background:
+    rgba(197,163,107,.08);
+
+  color: var(--gold-light);
+
+  font-family: var(--heading-font);
+
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* =====================================================
+   BEYOND THE COVER
+===================================================== */
+
+.inside-note {
+  margin-top: 18px;
+
+  padding: 18px;
+
+  border:
+    1px solid
+    var(--line);
+
+  border-inline-start:
+    3px solid
+    var(--gold);
+
+  border-radius:
+    var(--small-radius);
+
   background:
     linear-gradient(
       120deg,
-      rgba(197,163,107,.13),
+      rgba(197,163,107,.09),
       var(--background)
     );
 }
 
-.tagline-label {
-  display:block;
-  margin-bottom:11px;
-  color:var(--bronze);
-  font-size:9px;
-  font-weight:850;
-  letter-spacing:1.8px;
-  text-transform:uppercase;
+.inside-note strong {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: var(--gold-light);
+
+  font-size: 11px;
+  font-weight: 850;
+
+  letter-spacing: 1.7px;
+
+  text-transform: uppercase;
 }
 
-.final-tagline {
-  display:block;
-  color:var(--gold-light);
-  font-family:var(--editorial-font);
-  font-size:25px;
-  font-weight:700;
-  font-style:italic;
-  line-height:1.3;
+.inside-note p {
+  margin: 0;
+
+  color: var(--muted);
+
+  font-size: 14px;
+  line-height: 1.65;
 }
 
-/* SHARE */
+/* =====================================================
+   SHARE MAGAZINE
+===================================================== */
 
-.share-card {
+.share-magazine-card {
   background:
     radial-gradient(
       circle at 91% 8%,
@@ -702,414 +1089,337 @@ img {
     var(--surface);
 }
 
-.share-card .app-button {
-  width:100%;
+.share-magazine-card .app-button {
+  width: 100%;
 }
 
 .share-icon {
-  width:20px;
-  height:20px;
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
+  width: 20px;
+  height: 20px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
 }
 
 .share-icon svg {
-  width:19px;
-  height:19px;
-  fill:currentColor;
+  width: 19px;
+  height: 19px;
+
+  fill: currentColor;
 }
 
 .share-status {
-  min-height:18px;
-  display:block;
-  margin-top:11px;
-  color:var(--gold);
-  font-size:11px;
-  line-height:1.4;
-}
+  min-height: 18px;
 
-/* COLLECTION (FULL UNCROPPED IMAGES) */
+  display: block;
 
-.collection-grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:10px;
-  margin-top:18px;
-}
+  margin-top: 11px;
 
-.magazine-card {
-  min-width:0;
-  display:flex;
-  flex-direction:column;
-  overflow:hidden;
-  border:1px solid var(--line);
-  border-radius:var(--small-radius);
-  background:var(--background);
-  touch-action:manipulation;
-}
+  color: var(--gold);
 
-.magazine-card:active {
-  transform:scale(.98);
-}
-
-.magazine-card[aria-current="page"] {
-  border-color:var(--gold);
-  box-shadow:0 0 0 2px rgba(197,163,107,.13);
-}
-
-.magazine-card img {
-  display:block;
-  width:100%;
-  max-width:100%;
-  height:auto;
-  max-height:none;
-  object-fit:contain;
-  object-position:center;
-  background:#111;
-}
-
-.magazine-card-copy {
-  margin-top:auto;
-  padding:11px;
-}
-
-.magazine-card-title {
-  display:block;
-  color:var(--ivory);
-  font-size:11px;
-  font-weight:800;
-  line-height:1.3;
-}
-
-.magazine-card-edition {
-  display:block;
-  margin-top:4px;
-  color:var(--gold);
-  font-size:8px;
-  font-weight:800;
-  letter-spacing:1.4px;
-  text-transform:uppercase;
+  font-size: 11px;
+  line-height: 1.4;
 }
 
 /* =====================================================
-   BOTTOM MOBILE TAP MENU (WITH BACK BUTTON)
+   BOTTOM MOBILE TAP MENU
 ===================================================== */
 
 .bottom-tab-bar {
-  position:fixed;
-  left:0;
-  right:0;
-  bottom:0;
-  z-index:950;
-  width:100%;
-  background:rgba(18, 18, 16, 0.97);
-  border-top:2px solid rgba(197, 163, 107, 0.34);
-  backdrop-filter:blur(14px);
-  -webkit-backdrop-filter:blur(14px);
-  padding-bottom:env(safe-area-inset-bottom);
-  box-shadow:0 -8px 28px rgba(0, 0, 0, 0.55);
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 950;
+  width: 100%;
+  background: rgba(18, 18, 16, 0.97);
+  border-top: 1px solid rgba(197, 163, 107, 0.22);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding-bottom: env(safe-area-inset-bottom);
+  box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.55);
 }
 
 .bottom-tab-inner {
-  width:100%;
-  max-width:760px;
-  margin:0 auto;
-  display:grid;
-  grid-template-columns:repeat(6, minmax(0, 1fr));
-  align-items:center;
-  gap:3px;
-  padding:6px 6px;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 4px;
+  padding: 6px 8px;
 }
 
 .bottom-tab-btn {
-  position:relative;
-  min-width:0;
-  min-height:54px;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  gap:4px;
-  padding:6px 3px;
-  border:2px solid transparent;
-  border-radius:13px;
-  background:transparent;
-  color:var(--ivory);
-  cursor:pointer;
-  touch-action:manipulation;
-  transition:background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+  position: relative;
+  min-width: 0;
+  min-height: 54px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 6px 4px;
+  border: 1px solid transparent;
+  border-radius: 13px;
+  background: transparent;
+  color: var(--ivory);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
 }
 
 .bottom-tab-btn:active {
-  transform:scale(0.95);
+  transform: scale(0.95);
 }
 
 .bottom-tab-btn.is-active {
-  background:rgba(197, 163, 107, 0.20);
-  border-color:rgba(197, 163, 107, 0.55);
-  color:var(--gold);
+  background: rgba(197, 163, 107, 0.20);
+  border-color: rgba(197, 163, 107, 0.34);
+  color: var(--gold);
 }
 
-.bottom-tab-btn.is-back {
-  width:54px;
-  height:54px;
-  min-height:54px;
-  margin:0 auto;
-  padding:4px;
-  border-radius:999px;
-  border:1.5px solid var(--gold);
-  background:radial-gradient(circle at 50% 40%, rgba(197, 163, 107, 0.14), rgba(16, 16, 15, 0.96));
-  color:var(--gold-light);
-  box-shadow:0 0 12px rgba(197, 163, 107, 0.18);
+.bottom-tab-btn.back-tab-btn {
+  border-radius: 999px;
+  border: 1px solid var(--gold);
+  background: rgba(197, 163, 107, 0.12);
+  color: var(--gold-light);
 }
 
-.bottom-tab-btn.is-back:active {
-  background:rgba(197, 163, 107, 0.28);
-  transform:scale(0.93);
+.bottom-tab-btn.back-tab-btn:active {
+  background: rgba(197, 163, 107, 0.26);
 }
 
 .bottom-tab-icon {
-  width:21px;
-  height:21px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
+  width: 21px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .bottom-tab-icon svg {
-  width:20px;
-  height:20px;
-  fill:none;
-  stroke:currentColor;
-  stroke-width:2;
-  stroke-linecap:round;
-  stroke-linejoin:round;
-}
-
-.bottom-tab-btn.is-back .bottom-tab-icon {
-  width:19px;
-  height:19px;
-}
-
-.bottom-tab-btn.is-back .bottom-tab-icon svg {
-  width:18px;
-  height:18px;
-  stroke:var(--gold-light);
-  stroke-width:2.2;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .bottom-tab-label {
-  max-width:100%;
-  overflow:hidden;
-  text-overflow:ellipsis;
-  white-space:nowrap;
-  font-size:10.5px;
-  font-weight:700;
-  line-height:1.15;
-  color:inherit;
-}
-
-.bottom-tab-btn.is-back .bottom-tab-label {
-  font-size:10px;
-  font-weight:750;
-  color:var(--muted);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: inherit;
 }
 
 /* =====================================================
-   DRAWER SHEET (SECTIONS + 21 LANGUAGES, 2PX BORDER)
+   DRAWER SHEET (SECTIONS + 21 LANGUAGES)
 ===================================================== */
 
 .more-drawer-backdrop {
-  position:fixed;
-  inset:0;
-  z-index:940;
-  background:rgba(0, 0, 0, 0.68);
-  opacity:0;
-  visibility:hidden;
-  pointer-events:none;
-  transition:opacity 0.22s ease, visibility 0.22s ease;
+  position: fixed;
+  inset: 0;
+  z-index: 940;
+  background: rgba(0, 0, 0, 0.68);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
 }
 
 .more-drawer-backdrop.is-open {
-  opacity:1;
-  visibility:visible;
-  pointer-events:auto;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
 }
 
 .more-drawer-sheet {
-  position:fixed;
-  left:0;
-  right:0;
-  bottom:calc(66px + env(safe-area-inset-bottom));
-  z-index:945;
-  width:100%;
-  max-width:760px;
-  margin:0 auto;
-  padding:0 12px 10px;
-  transform:translateY(24px);
-  opacity:0;
-  visibility:hidden;
-  pointer-events:none;
-  transition:transform 0.24s ease, opacity 0.24s ease, visibility 0.24s ease;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: calc(66px + env(safe-area-inset-bottom));
+  z-index: 945;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 12px 10px;
+  transform: translateY(24px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: transform 0.24s ease, opacity 0.24s ease, visibility 0.24s ease;
 }
 
 .more-drawer-sheet.is-open {
-  transform:translateY(0);
-  opacity:1;
-  visibility:visible;
-  pointer-events:auto;
+  transform: translateY(0);
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
 }
 
 .more-drawer-panel {
-  background:var(--surface);
-  border:2px solid var(--line-strong);
-  border-radius:var(--radius);
-  padding:16px;
-  box-shadow:0 -10px 36px rgba(0, 0, 0, 0.65);
-  max-height:66vh;
-  display:flex;
-  flex-direction:column;
-  overflow-y:auto;
-  touch-action:pan-y;
-  -webkit-overflow-scrolling:touch;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: 0 -10px 36px rgba(0, 0, 0, 0.65);
+  max-height: 66vh;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
 }
 
 .more-drawer-header {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:10px;
-  margin-bottom:12px;
-  flex:0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex: 0 0 auto;
 }
 
 .more-drawer-title {
-  margin:0;
-  color:var(--gold);
-  font-size:11px;
-  font-weight:850;
-  letter-spacing:2px;
-  text-transform:uppercase;
+  margin: 0;
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
 .more-drawer-close {
-  min-width:34px;
-  min-height:34px;
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  border:2px solid var(--line-strong);
-  border-radius:999px;
-  background:var(--background);
-  color:var(--ivory);
-  font-size:16px;
-  line-height:1;
-  cursor:pointer;
+  min-width: 34px;
+  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--background);
+  color: var(--ivory);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
 }
 
 .more-drawer-sections-grid {
-  display:grid;
-  grid-template-columns:repeat(2, minmax(0, 1fr));
-  gap:8px;
-  margin-bottom:14px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
 }
 
 .more-section-btn {
-  min-height:46px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:8px;
-  padding:10px 12px;
-  border:2px solid var(--line);
-  border-radius:14px;
-  background:var(--background);
-  color:var(--ivory);
-  font-size:12px;
-  font-weight:750;
-  text-align:left;
-  cursor:pointer;
-  touch-action:manipulation;
-  transition:background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--background);
+  color: var(--ivory);
+  font-size: 12px;
+  font-weight: 750;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
 
 .more-section-btn:active {
-  background:rgba(197, 163, 107, 0.18);
-  border-color:var(--gold);
-  color:var(--gold);
+  background: rgba(197, 163, 107, 0.18);
+  border-color: var(--gold);
+  color: var(--gold);
 }
 
 .more-section-chevron {
-  color:var(--gold);
-  font-size:15px;
-  font-weight:700;
+  color: var(--gold);
+  font-size: 15px;
+  font-weight: 700;
 }
 
 .more-drawer-subtitle {
-  margin:4px 0 10px;
-  color:var(--gold);
-  font-size:10px;
-  font-weight:850;
-  letter-spacing:1.8px;
-  text-transform:uppercase;
+  margin: 4px 0 10px;
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
 }
 
 .more-drawer-grid {
-  display:grid;
-  grid-template-columns:repeat(2, minmax(0, 1fr));
-  gap:8px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
 }
 
 .more-drawer-item {
-  min-height:46px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:8px;
-  padding:10px 12px;
-  border:2px solid var(--line);
-  border-radius:14px;
-  background:var(--background);
-  color:var(--ivory);
-  font-size:13px;
-  font-weight:700;
-  text-align:left;
-  cursor:pointer;
-  touch-action:manipulation;
-  transition:background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--background);
+  color: var(--ivory);
+  font-size: 13px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
 
 .more-drawer-item:active,
 .more-drawer-item.is-selected {
-  background:rgba(197, 163, 107, 0.18);
-  border-color:var(--gold);
-  color:var(--gold);
+  background: rgba(197, 163, 107, 0.18);
+  border-color: var(--gold);
+  color: var(--gold);
 }
 
 .more-drawer-item-sub {
-  color:var(--muted);
-  font-size:11px;
-  font-weight:600;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
 }
 
 .more-drawer-item.is-selected .more-drawer-item-sub {
-  color:var(--gold);
+  color: var(--gold);
 }
 
-/* HIDDEN GOOGLE TRANSLATE */
+/* =====================================================
+   GOOGLE TRANSLATE (OFF-SCREEN & CLEAN)
+===================================================== */
 
 #google_translate_element {
-  position:fixed !important;
-  top:-10000px !important;
-  left:-10000px !important;
-  width:1px !important;
-  height:1px !important;
-  overflow:hidden !important;
-  opacity:0 !important;
-  visibility:hidden !important;
-  pointer-events:none !important;
-  z-index:-1 !important;
+  display: block !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: -10000px !important;
+  width: 1px !important;
+  height: 1px !important;
+  max-width: 1px !important;
+  max-height: 1px !important;
+  overflow: hidden !important;
+  opacity: 0.001 !important;
+  pointer-events: none !important;
+  z-index: -1 !important;
 }
 
 .goog-te-banner-frame,
@@ -1126,17 +1436,22 @@ iframe.goog-te-balloon-frame,
 .VIpgJd-ZVi9od-ORHb-KE6vqe,
 .VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
 body > .skiptranslate {
-  display:none !important;
-  visibility:hidden !important;
-  opacity:0 !important;
-  pointer-events:none !important;
+  display: none !important;
+
+  visibility: hidden !important;
+  opacity: 0 !important;
+
+  pointer-events: none !important;
 }
 
 .goog-text-highlight {
-  background:transparent !important;
-  border:0 !important;
-  box-shadow:none !important;
-  color:inherit !important;
+  background: transparent !important;
+
+  border: 0 !important;
+
+  box-shadow: none !important;
+
+  color: inherit !important;
 }
 
 html,
@@ -1145,183 +1460,258 @@ html.translated-rtl,
 body,
 body.translated-ltr,
 body.translated-rtl {
-  top:0 !important;
-  margin-top:0 !important;
-  padding-top:0 !important;
+  top: 0 !important;
+
+  margin-top: 0 !important;
+  padding-top: 0 !important;
 }
 
-/* RTL */
+/* =====================================================
+   RTL
+===================================================== */
 
 html[dir="rtl"] body {
-  direction:rtl;
-  text-align:right;
-  line-height:1.68;
+  direction: rtl;
+  text-align: right;
+
+  line-height: 1.68;
 }
 
 html[dir="rtl"] .section-heading,
 html[dir="rtl"] .section-intro,
+html[dir="rtl"] .app-copy,
 html[dir="rtl"] .hero-description,
-html[dir="rtl"] .article-intro,
 html[dir="rtl"] .article-section,
-html[dir="rtl"] .tagline-conclusion {
-  text-align:right;
+html[dir="rtl"] .feature-lead {
+  text-align: right;
 }
 
 html[dir="rtl"] .hero-content {
-  align-items:flex-start;
+  align-items: flex-start;
 }
 
 html[dir="rtl"] .hero-logo {
-  margin-right:0;
-  margin-left:auto;
+  margin-right: 0;
+  margin-left: auto;
 }
 
+html[dir="rtl"] .gold-line {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+html[dir="rtl"] .edition-arrow,
 html[dir="rtl"] .article-navigation a::after {
-  transform:scaleX(-1);
+  transform: scaleX(-1);
 }
 
-html[dir="rtl"] .bottom-tab-btn.is-back .bottom-tab-icon svg {
-  transform:scaleX(-1);
+html[dir="rtl"] .slider-track {
+  direction: ltr;
+}
+
+html[dir="rtl"] .magazine-slide {
+  direction: rtl;
+}
+
+html[dir="rtl"] .slider-arrow.prev {
+  right: 8px;
+  left: auto;
+}
+
+html[dir="rtl"] .slider-arrow.next {
+  right: auto;
+  left: 8px;
 }
 
 html[dir="rtl"] .section-label,
 html[dir="rtl"] .eyebrow,
 html[dir="rtl"] .hero-kicker,
-html[dir="rtl"] .hero-edition,
-html[dir="rtl"] .article-number,
-html[dir="rtl"] .tagline-label,
-html[dir="rtl"] .magazine-card-edition {
-  letter-spacing:.8px;
+html[dir="rtl"] .slide-edition {
+  letter-spacing: .8px;
 }
 
-html[dir="rtl"] .takeover-hero h1,
+html[dir="rtl"] .magazine-hero h1,
 html[dir="rtl"] .section-heading,
-html[dir="rtl"] .article-intro h2,
+html[dir="rtl"] .slide-copy h2,
 html[dir="rtl"] .article-section h3 {
-  letter-spacing:0;
-  line-height:1.18;
+  letter-spacing: 0;
+  line-height: 1.16;
 }
 
 html[dir="rtl"] .more-section-btn,
 html[dir="rtl"] .more-drawer-item {
-  text-align:right;
+  text-align: right;
 }
 
-/* SMALL PHONES */
+html[dir="rtl"] .back-tab-btn .bottom-tab-icon svg {
+  transform: scaleX(-1);
+}
 
-@media (max-width:350px) {
+/* =====================================================
+   VERY SMALL PHONES
+===================================================== */
+
+@media (max-width: 350px) {
   :root {
-    --page-gap:11px;
+    --page-gap: 11px;
   }
 
   .app-view {
-    padding-right:max(9px,env(safe-area-inset-right));
-    padding-left:max(9px,env(safe-area-inset-left));
+    padding-right:
+      max(
+        9px,
+        env(safe-area-inset-right)
+      );
+
+    padding-left:
+      max(
+        9px,
+        env(safe-area-inset-left)
+      );
   }
 
   .app-card {
-    padding:15px;
+    padding: 15px;
   }
 
   .hero-content {
-    min-height:min(560px,84svh);
-    padding:22px 16px 20px;
+    min-height: min(560px,82svh);
+
+    padding:
+      22px
+      16px
+      20px;
   }
 
   .hero-logo {
-    width:118px;
-    margin-bottom:13px;
+    width: 118px;
+
+    margin-bottom: 13px;
   }
 
-  .takeover-hero h1 {
-    font-size:36px;
+  .magazine-hero h1 {
+    font-size: 37px;
   }
 
-  .hero-tagline {
-    font-size:18px;
+  .hero-description {
+    font-size: 13px;
   }
 
-  .article-intro {
-    padding:15px;
+  .section-heading {
+    font-size: 27px;
   }
 
-  .article-intro h2 {
-    font-size:27px;
+  .edition-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .edition-link {
+    min-height: 64px;
+  }
+
+  .slide-cover {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .slide-copy h2 {
+    font-size: 29px;
+  }
+
+  .slider-arrow {
+    width: 38px;
+    height: 38px;
   }
 
   .article-section h3 {
-    font-size:23px;
-  }
-
-  .article-section h4 {
-    font-size:19px;
-  }
-
-  .article-section p {
-    font-size:14px;
-  }
-
-  .collection-grid {
-    grid-template-columns:1fr;
-    gap:8px;
-  }
-
-  .magazine-card-copy {
-    padding:9px;
+    font-size: 23px;
   }
 
   .app-button {
-    width:100%;
+    width: 100%;
   }
 
   .bottom-tab-label {
-    font-size:9.5px;
-  }
-
-  .bottom-tab-btn.is-back {
-    width:48px;
-    height:48px;
-    min-height:48px;
+    font-size: 10px;
   }
 
   .more-drawer-sections-grid,
   .more-drawer-grid {
-    grid-template-columns:1fr;
+    grid-template-columns: 1fr;
   }
 }
 
-/* LANDSCAPE */
+/* =====================================================
+   MOBILE LANDSCAPE
+===================================================== */
 
-@media (orientation:landscape) and (max-height:600px) {
+@media (orientation: landscape) and (max-height: 600px) {
   .hero-content {
-    min-height:470px;
-    padding:21px 19px;
+    min-height: 470px;
+
+    padding:
+      21px
+      19px;
   }
 
   .hero-logo {
-    width:104px;
-    margin-bottom:11px;
+    width: 104px;
+
+    margin-bottom: 11px;
   }
 
-  .takeover-hero h1 {
-    font-size:clamp(38px,7vw,56px);
+  .magazine-hero h1 {
+    font-size:
+      clamp(
+        38px,
+        7vw,
+        52px
+      );
   }
 
-  .hero-description {
-    max-width:590px;
+  .magazine-slide {
+    display: grid;
+
+    grid-template-columns:
+      minmax(0,1fr)
+      minmax(200px,.9fr);
+
+    gap: 20px;
+
+    text-align: start;
+  }
+
+  .slide-cover {
+    grid-column: 2;
+
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .slide-copy {
+    grid-column: 1;
+    grid-row: 1;
+
+    align-self: center;
+
+    margin-top: 0;
   }
 }
 
-/* REDUCED MOTION */
+/* =====================================================
+   REDUCED MOTION
+===================================================== */
 
-@media (prefers-reduced-motion:reduce) {
+@media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
-    scroll-behavior:auto !important;
-    animation-duration:.01ms !important;
-    animation-iteration-count:1 !important;
-    transition-duration:.01ms !important;
+    scroll-behavior: auto !important;
+
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+
+    transition-duration: .01ms !important;
   }
 }
 </style>
@@ -1329,6 +1719,7 @@ html[dir="rtl"] .more-drawer-item {
 
 <body>
 
+<!-- Hidden translation engine. -->
 <div
   id="google_translate_element"
   class="notranslate"
@@ -1338,13 +1729,15 @@ html[dir="rtl"] .more-drawer-item {
 
 <main class="app-view">
 
-<!-- HERO -->
+<!-- =====================================================
+     MAGAZINE HERO
+====================================================== -->
 
-<section class="app-card takeover-hero" id="home">
+<section class="app-card magazine-hero" id="home">
 
   <img
     class="hero-background"
-    src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-TAKEOVER-Edition001.jpg"
+    src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-EDGEWISE-Edition001.jpg"
     alt=""
     loading="eager"
     fetchpriority="high"
@@ -1361,504 +1754,1100 @@ html[dir="rtl"] .more-drawer-item {
     >
 
     <p class="hero-kicker">
-      <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
-      Magazine
+      Editorial Publication
     </p>
 
     <h1>
-      THE TAKEOVER
+      <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+      <span>MAGAZINE</span>
     </h1>
 
-    <span class="hero-edition">
-      Edition 001
-    </span>
-
-    <p class="hero-tagline">
-      Every new era has a defining moment.
-    </p>
-
     <p class="hero-description">
-      An editorial perspective on the forces, decisions and
-      changing perspectives shaping the future of sport.
+      Ten editions. Ten perspectives. One editorial experience.
+      Discover the stories, ideas and subjects presented across
+      <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+      Magazine Edition 001.
     </p>
 
     <button
       class="app-button"
       type="button"
-      data-scroll-target="takeover-article"
+      data-scroll-target="magazine-collection"
     >
-      Read The Takeover
+      Explore Edition 001
     </button>
 
   </div>
 
 </section>
 
-<!-- COVER -->
+<!-- =====================================================
+     INTRODUCTION
+====================================================== -->
 
-<section class="app-card cover-card" id="cover-section">
+<section class="app-card app-card-dark" id="intro-section">
 
-  <div class="cover-image-area">
+  <p class="section-label">
+    Edition 001
+  </p>
 
-    <div class="cover-image-frame">
+  <h2 class="section-heading">
+    Ten distinctive editorial perspectives.
+  </h2>
 
-      <img
-        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-TAKEOVER-Edition001.jpg"
-        alt="THE TAKEOVER — PHRINUSOMYIS Magazine Edition 001"
-        loading="eager"
+  <div class="gold-line"></div>
+
+  <p class="section-intro">
+    Move through the collection to discover ten magazine
+    identities, each with its own subject, visual direction
+    and editorial experience.
+  </p>
+
+</section>
+
+<!-- =====================================================
+     MOBILE MAGAZINE SLIDESHOW
+====================================================== -->
+
+<section
+  class="app-card magazine-showcase"
+  id="magazine-collection"
+  aria-label="Magazine collection slideshow"
+>
+
+  <div
+    class="slider-frame"
+    id="sliderFrame"
+    role="region"
+    aria-roledescription="carousel"
+    aria-label="PHRINUSOMYIS Magazine Edition 001"
+  >
+
+    <div
+      class="slider-track"
+      id="sliderTrack"
+    >
+
+      <!-- 01 -->
+      <article
+        class="magazine-slide"
+        aria-label="Edition 01, The Edgewise"
       >
+
+        <a
+          class="slide-cover"
+          href="https://khyvv.phrinusomyis.com/magazine/the-edgewise"
+          data-app-link="internal"
+          aria-label="Read The Edgewise"
+        >
+          <img
+            src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-EDGEWISE-Edition001.jpg"
+            alt="The Edgewise magazine cover"
+            loading="eager"
+            fetchpriority="high"
+          >
+        </a>
+
+        <div class="slide-copy">
+
+          <span class="slide-edition">
+            Edition 01
+          </span>
+
+          <h2>
+            The Edgewise
+          </h2>
+
+          <p>
+            The story beyond what we see.
+          </p>
+
+          <a
+            class="app-button"
+            href="https://khyvv.phrinusomyis.com/magazine/the-edgewise"
+            data-app-link="internal"
+          >
+            Read This Edition
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 02 -->
+      <article
+        class="magazine-slide"
+        aria-label="Edition 02, The Big Story"
+      >
+
+        <a
+          class="slide-cover"
+          href="https://khyvv.phrinusomyis.com/magazine/the-big-story"
+          data-app-link="internal"
+          aria-label="Read The Big Story"
+        >
+          <img
+            src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-BIG-STORY-Edition001.jpg"
+            alt="The Big Story magazine cover"
+            loading="lazy"
+          >
+        </a>
+
+        <div class="slide-copy">
+
+          <span class="slide-edition">
+            Edition 02
+          </span>
+
+          <h2>
+            The Big Story
+          </h2>
+
+          <p>
+            Some moments change the course of history.
+          </p>
+
+          <a
+            class="app-button"
+            href="https://khyvv.phrinusomyis.com/magazine/the-big-story"
+            data-app-link="internal"
+          >
+            Read This Edition
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 03 -->
+      <article
+        class="magazine-slide"
+        aria-label="Edition 03, The Apex"
+      >
+
+        <a
+          class="slide-cover"
+          href="https://khyvv.phrinusomyis.com/magazine/the-apex"
+          data-app-link="internal"
+          aria-label="Read The Apex"
+        >
+          <img
+            src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-APEX-Edition001.jpg"
+            alt="The Apex magazine cover"
+            loading="lazy"
+          >
+        </a>
+
+        <div class="slide-copy">
+
+          <span class="slide-edition">
+            Edition 03
+          </span>
+
+          <h2>
+            The Apex
+          </h2>
+
+          <p>
+            The height is only the beginning.
+          </p>
+
+          <a
+            class="app-button"
+            href="https://khyvv.phrinusomyis.com/magazine/the-apex"
+            data-app-link="internal"
+          >
+            Read This Edition
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 04 -->
+      <article
+        class="magazine-slide"
+        aria-label="Edition 04, The Chronicle"
+      >
+
+        <a
+          class="slide-cover"
+          href="https://khyvv.phrinusomyis.com/magazine/the-chronicle"
+          data-app-link="internal"
+          aria-label="Read The Chronicle"
+        >
+          <img
+            src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-CHRONICLE-Edition001.jpg"
+            alt="The Chronicle magazine cover"
+            loading="lazy"
+          >
+        </a>
+
+        <div class="slide-copy">
+
+          <span class="slide-edition">
+            Edition 04
+          </span>
+
+          <h2>
+            The Chronicle
+          </h2>
+
+          <p>
+            Not everything belongs to the present.
+          </p>
+
+          <a
+            class="app-button"
+            href="https://khyvv.phrinusomyis.com/magazine/the-chronicle"
+            data-app-link="internal"
+          >
+            Read This Edition
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 05 -->
+      <article
+        class="magazine-slide"
+        aria-label="Edition 05, Lifeline"
+      >
+
+        <a
+          class="slide-cover"
+          href="https://khyvv.phrinusomyis.com/magazine/lifeline"
+          data-app-link="internal"
+          aria-label="Read Lifeline"
+        >
+          <img
+            src="https://www.phrinusomyis.com/PHRINUSOMYIS-LIFELINE-Edition001.jpg"
+            alt="Lifeline magazine cover"
+            loading="lazy"
+          >
+        </a>
+
+        <div class="slide-copy">
+
+          <span class="slide-edition">
+            Edition 05
+          </span>
+
+          <h2>
+            Lifeline
+          </h2>
+
+          <p>
+            Behind every survival, there is a story.
+          </p>
+
+          <a
+            class="app-button"
+            href="https://khyvv.phrinusomyis.com/magazine/lifeline"
+            data-app-link="internal"
+          >
+            Read This Edition
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 06 -->
+      <article
+        class="magazine-slide"
+        aria-label="Edition 06, The World Pulse"
+      >
+
+        <a
+          class="slide-cover"
+          href="https://khyvv.phrinusomyis.com/magazine/the-world-pulse"
+          data-app-link="internal"
+          aria-label="Read The World Pulse"
+        >
+          <img
+            src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-WORLD-PULSE-Edition001.jpg"
+            alt="The World Pulse magazine cover"
+            loading="lazy"
+          >
+        </a>
+
+        <div class="slide-copy">
+
+          <span class="slide-edition">
+            Edition 06
+          </span>
+
+          <h2>
+            The World Pulse
+          </h2>
+
+          <p>
+            The world has more than one heartbeat.
+          </p>
+
+          <a
+            class="app-button"
+            href="https://khyvv.phrinusomyis.com/magazine/the-world-pulse"
+            data-app-link="internal"
+          >
+            Read This Edition
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 07 -->
+      <article
+        class="magazine-slide"
+        aria-label="Edition 07, The Mominants"
+      >
+
+        <a
+          class="slide-cover"
+          href="https://khyvv.phrinusomyis.com/magazine/the-mominants"
+          data-app-link="internal"
+          aria-label="Read The Mominants"
+        >
+          <img
+            src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-MOMINANTS-Edition001.jpg"
+            alt="The Mominants magazine cover"
+            loading="lazy"
+          >
+        </a>
+
+        <div class="slide-copy">
+
+          <span class="slide-edition">
+            Edition 07
+          </span>
+
+          <h2>
+            The Mominants™
+          </h2>
+
+          <p>
+            Some leave footprints. Others change the ground.
+          </p>
+
+          <a
+            class="app-button"
+            href="https://khyvv.phrinusomyis.com/magazine/the-mominants"
+            data-app-link="internal"
+          >
+            Read This Edition
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 08 -->
+      <article
+        class="magazine-slide"
+        aria-label="Edition 08, The Snow Journey"
+      >
+
+        <a
+          class="slide-cover"
+          href="https://khyvv.phrinusomyis.com/magazine/the-snow-journey"
+          data-app-link="internal"
+          aria-label="Read The Snow Journey"
+        >
+          <img
+            src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-SNOW-JOURNEY-Edition001.jpg"
+            alt="The Snow Journey magazine cover"
+            loading="lazy"
+          >
+        </a>
+
+        <div class="slide-copy">
+
+          <span class="slide-edition">
+            Edition 08
+          </span>
+
+          <h2>
+            The Snow Journey
+          </h2>
+
+          <p>
+            Every journey has an untold side.
+          </p>
+
+          <a
+            class="app-button"
+            href="https://khyvv.phrinusomyis.com/magazine/the-snow-journey"
+            data-app-link="internal"
+          >
+            Read This Edition
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 09 -->
+      <article
+        class="magazine-slide"
+        aria-label="Edition 09, The Powershift"
+      >
+
+        <a
+          class="slide-cover"
+          href="https://khyvv.phrinusomyis.com/magazine/the-powershift"
+          data-app-link="internal"
+          aria-label="Read The Powershift"
+        >
+          <img
+            src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-POWERSHIFT-Edition001.jpg"
+            alt="The Powershift magazine cover"
+            loading="lazy"
+          >
+        </a>
+
+        <div class="slide-copy">
+
+          <span class="slide-edition">
+            Edition 09
+          </span>
+
+          <h2>
+            The Powershift
+          </h2>
+
+          <p>
+            Every shift has a beginning.
+          </p>
+
+          <a
+            class="app-button"
+            href="https://khyvv.phrinusomyis.com/magazine/the-powershift"
+            data-app-link="internal"
+          >
+            Read This Edition
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 10 -->
+      <article
+        class="magazine-slide"
+        aria-label="Edition 10, The Takeover"
+      >
+
+        <a
+          class="slide-cover"
+          href="https://khyvv.phrinusomyis.com/magazine/the-takeover"
+          data-app-link="internal"
+          aria-label="Read The Takeover"
+        >
+          <img
+            src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-TAKEOVER-Edition001.jpg"
+            alt="The Takeover magazine cover"
+            loading="lazy"
+          >
+        </a>
+
+        <div class="slide-copy">
+
+          <span class="slide-edition">
+            Edition 10
+          </span>
+
+          <h2>
+            The Takeover
+          </h2>
+
+          <p>
+            Every new era has a defining moment.
+          </p>
+
+          <a
+            class="app-button"
+            href="https://khyvv.phrinusomyis.com/magazine/the-takeover"
+            data-app-link="internal"
+          >
+            Read This Edition
+          </a>
+
+        </div>
+
+      </article>
 
     </div>
 
+    <button
+      class="slider-arrow prev"
+      id="previousSlide"
+      type="button"
+      aria-label="Previous magazine"
+    >
+      ‹
+    </button>
+
+    <button
+      class="slider-arrow next"
+      id="nextSlide"
+      type="button"
+      aria-label="Next magazine"
+    >
+      ›
+    </button>
+
   </div>
 
-  <div class="cover-caption">
+  <div class="slider-controls">
 
-    <p>
-      Some changes announce themselves. Others reveal their
-      significance only when their consequences become
-      impossible to ignore.
-    </p>
-
-    <span>
-      Edition 001
+    <span
+      class="slide-counter"
+      id="slideCounter"
+      aria-live="polite"
+    >
+      01 / 10
     </span>
+
+    <button
+      class="autoplay-button"
+      id="autoplayControl"
+      type="button"
+      aria-pressed="true"
+    >
+      Pause Slideshow
+    </button>
 
   </div>
 
 </section>
 
-<!-- STATEMENT -->
+<!-- =====================================================
+     TEN EDITIONS
+====================================================== -->
+
+<section class="app-card app-card-dark" id="editions">
+
+  <p class="section-label">
+    Explore the Collection
+  </p>
+
+  <h2 class="section-heading">
+    Discover all ten editions.
+  </h2>
+
+  <p class="section-intro">
+    Choose an edition to enter its dedicated editorial page.
+  </p>
+
+  <div class="edition-grid">
+
+    <a
+      class="edition-link"
+      href="https://khyvv.phrinusomyis.com/magazine/the-edgewise"
+      data-app-link="internal"
+    >
+      <span class="edition-number">01</span>
+      <span class="edition-name">THE EDGEWISE</span>
+      <span class="edition-arrow">›</span>
+    </a>
+
+    <a
+      class="edition-link"
+      href="https://khyvv.phrinusomyis.com/magazine/the-big-story"
+      data-app-link="internal"
+    >
+      <span class="edition-number">02</span>
+      <span class="edition-name">THE BIG STORY</span>
+      <span class="edition-arrow">›</span>
+    </a>
+
+    <a
+      class="edition-link"
+      href="https://khyvv.phrinusomyis.com/magazine/the-apex"
+      data-app-link="internal"
+    >
+      <span class="edition-number">03</span>
+      <span class="edition-name">THE APEX</span>
+      <span class="edition-arrow">›</span>
+    </a>
+
+    <a
+      class="edition-link"
+      href="https://khyvv.phrinusomyis.com/magazine/the-chronicle"
+      data-app-link="internal"
+    >
+      <span class="edition-number">04</span>
+      <span class="edition-name">THE CHRONICLE</span>
+      <span class="edition-arrow">›</span>
+    </a>
+
+    <a
+      class="edition-link"
+      href="https://khyvv.phrinusomyis.com/magazine/lifeline"
+      data-app-link="internal"
+    >
+      <span class="edition-number">05</span>
+      <span class="edition-name">LIFELINE</span>
+      <span class="edition-arrow">›</span>
+    </a>
+
+    <a
+      class="edition-link"
+      href="https://khyvv.phrinusomyis.com/magazine/the-world-pulse"
+      data-app-link="internal"
+    >
+      <span class="edition-number">06</span>
+      <span class="edition-name">THE WORLD PULSE</span>
+      <span class="edition-arrow">›</span>
+    </a>
+
+    <a
+      class="edition-link"
+      href="https://khyvv.phrinusomyis.com/magazine/the-mominants"
+      data-app-link="internal"
+    >
+      <span class="edition-number">07</span>
+      <span class="edition-name">THE MOMINANTS™</span>
+      <span class="edition-arrow">›</span>
+    </a>
+
+    <a
+      class="edition-link"
+      href="https://khyvv.phrinusomyis.com/magazine/the-snow-journey"
+      data-app-link="internal"
+    >
+      <span class="edition-number">08</span>
+      <span class="edition-name">THE SNOW JOURNEY</span>
+      <span class="edition-arrow">›</span>
+    </a>
+
+    <a
+      class="edition-link"
+      href="https://khyvv.phrinusomyis.com/magazine/the-powershift"
+      data-app-link="internal"
+    >
+      <span class="edition-number">09</span>
+      <span class="edition-name">THE POWERSHIFT</span>
+      <span class="edition-arrow">›</span>
+    </a>
+
+    <a
+      class="edition-link"
+      href="https://khyvv.phrinusomyis.com/magazine/the-takeover"
+      data-app-link="internal"
+    >
+      <span class="edition-number">10</span>
+      <span class="edition-name">THE TAKEOVER</span>
+      <span class="edition-arrow">›</span>
+    </a>
+
+  </div>
+
+</section>
+
+<!-- =====================================================
+     EDITORIAL STATEMENT
+====================================================== -->
 
 <section class="app-statement" id="statement-section">
 
   <p>
-    THE TAKEOVER
+    <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+    Magazine
   </p>
 
   <h2>
-    EVERY NEW ERA HAS A DEFINING MOMENT.
+    THERE IS MORE BEYOND THE COVER.
   </h2>
 
 </section>
 
-<!-- ARTICLE INTRODUCTION -->
+<!-- =====================================================
+     FEATURE ARTICLE
+====================================================== -->
 
 <article
   class="app-card"
-  id="takeover-article"
+  id="feature"
 >
 
-  <header class="article-intro">
+  <header class="feature-header">
 
-    <div class="eyebrow">
-      The Perspective
-    </div>
+    <p class="section-label">
+      The Feature Story
+    </p>
 
-    <h2>
-      What Changes Before the World Notices?
+    <h2 class="section-heading">
+      <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>:
+      The Next Chapter of Competitive Sport
     </h2>
 
-    <p>
-      The most important change is not always the one that
-      attracts the most attention. Sometimes, the real turning
-      point is already taking shape long before the world
-      recognises what it means.
+    <div class="gold-line"></div>
+
+    <p class="feature-lead">
+      Competition is one of humanity's enduring expressions.
+      Across generations, it has reflected our desire to test
+      ability, measure achievement, overcome limits and create
+      moments that remain in collective memory.
     </p>
 
   </header>
 
-</article>
-
-<!-- ARTICLE NAVIGATION -->
-
-<section class="app-card app-card-dark" id="inside-takeover">
-
-  <p class="section-label">
-    Inside The Takeover
-  </p>
-
-  <h2 class="section-heading">
-    Explore the defining moment.
-  </h2>
-
-  <div class="article-navigation">
+  <nav
+    class="article-navigation"
+    aria-label="Feature sections"
+  >
 
     <h3>
-      In This Edition
+      In This Feature
     </h3>
 
-    <a href="#perspective">
-      What Changes Before the World Notices?
+    <a href="#origins">
+      Competition: An Expression of Human Ability
     </a>
 
-    <a href="#result">
-      Reading More Than the Result
+    <a href="#ancient-world">
+      Travel Back to 3000 BC
     </a>
 
-    <a href="#forces">
-      The Forces Behind the Next Era
+    <a href="#modern-sport">
+      Returning to the Present
     </a>
 
-    <a href="#structures">
-      Structures and Ownership
+    <a href="#different-direction">
+      A Different Direction
     </a>
 
-    <a href="#investment">
-      Investment and Infrastructure
+    <a href="#zeaviq-sports">
+      ZEAVIQ SPORTS™
     </a>
 
-    <a href="#audiences">
-      Audiences and Influence
+    <a href="#next-chapter">
+      The Next Chapter
     </a>
 
-    <a href="#opportunity">
-      Opportunity and Direction
+    <a href="#continuing-story">
+      A Story That Continues
     </a>
 
-    <a href="#defining-moment">
-      When the Future Becomes Visible
-    </a>
+  </nav>
+
+  <div class="article-body">
+
+    <section
+      class="article-section"
+      id="origins"
+    >
+
+      <h3>
+        Competition: An Expression of Human Ability
+      </h3>
+
+      <p>
+        Long before the modern stadium, competition was already
+        part of human life. Communities gathered to witness
+        displays of strength, speed, skill, endurance and courage.
+        These contests were more than demonstrations of physical
+        ability. They brought people together, established
+        reputations and created shared experiences.
+      </p>
+
+      <p>
+        As societies changed, the forms of competition changed
+        with them. Rules became more organised, disciplines became
+        more specialised, and sporting contests developed into
+        recognised institutions. What began in many different
+        cultural settings became a worldwide part of public life.
+      </p>
+
+      <p>
+        The history of sport is therefore also a history of people:
+        their ambitions, rivalries, achievements and continuing
+        desire to discover what human ability can accomplish.
+      </p>
+
+    </section>
+
+    <section
+      class="article-section"
+      id="ancient-world"
+    >
+
+      <h3>
+        Travel Back to 3000 BC
+      </h3>
+
+      <p>
+        Imagine travelling back thousands of years, to a world
+        in which organised sporting institutions as we know them
+        today did not exist. Human beings were already testing
+        physical ability, developing skills and gathering to
+        observe acts of strength, speed and coordination.
+      </p>
+
+      <p>
+        Across ancient civilisations, physical contests and
+        displays were connected to everyday life, military
+        preparation, celebrations, cultural traditions and public
+        gatherings. Their forms differed from one society to
+        another, but the human impulse behind them was recognisable.
+      </p>
+
+      <p>
+        People wanted to witness excellence. They wanted to know
+        who could go further, move faster, demonstrate greater
+        control or prevail when challenged.
+      </p>
+
+      <blockquote class="article-quote">
+        The settings have changed. The human desire to compete
+        has remained.
+      </blockquote>
+
+    </section>
+
+    <section
+      class="article-section"
+      id="modern-sport"
+    >
+
+      <h3>
+        Returning to the Present
+      </h3>
+
+      <p>
+        Modern sport has developed into a worldwide system of
+        competitions, governing structures, professional athletes,
+        international audiences and established sporting traditions.
+        It has created defining moments that cross borders and
+        generations.
+      </p>
+
+      <p>
+        From local contests to international championships, sport
+        continues to bring together skill, preparation, discipline,
+        strategy and performance. Its influence reaches far beyond
+        the final result. It shapes communities, creates shared
+        memories and gives audiences moments to anticipate and
+        remember.
+      </p>
+
+      <p>
+        Yet the story of competition is not limited to the
+        structures that already exist. Human creativity continues
+        to make room for new ways to test ability and present
+        sporting performance.
+      </p>
+
+    </section>
+
+    <section
+      class="article-section"
+      id="different-direction"
+    >
+
+      <h3>
+        A Different Direction
+      </h3>
+
+      <p>
+        <strong>
+          <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+          is an international sports organization
+        </strong>
+        that develops, owns and administers sports competitions
+        and ZEAVIQ SPORTS™ worldwide. It creates original sports
+        formats that establish distinctive competitive experiences.
+      </p>
+
+      <p>
+        Its work is centred on the design and administration of
+        competitions, the development of original sporting
+        properties and the presentation of athletic performance
+        through compelling competitive formats.
+      </p>
+
+      <p>
+        This direction recognises that competition can be expressed
+        in more than one way. Different formats can place different
+        demands on participants, introduce new forms of challenge
+        and create new experiences for audiences.
+      </p>
+
+    </section>
+
+    <section
+      class="article-section"
+      id="zeaviq-sports"
+    >
+
+      <h3>
+        ZEAVIQ SPORTS™
+      </h3>
+
+      <p>
+        ZEAVIQ SPORTS™ is a
+        <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+        sports concept that brings athletic performance and live
+        presentation into a distinctive competitive environment.
+        It places emphasis on endurance, control, decision-making
+        under pressure, resilience and discipline.
+      </p>
+
+      <p>
+        Within this concept, competition becomes a sustained test
+        of ability. Participants are challenged not only by the
+        physical demands of performance, but also by the decisions
+        they make, the pressure they experience and their capacity
+        to continue.
+      </p>
+
+      <p>
+        One of the competition identities associated with this
+        direction is <strong>VIKQUATHEL™</strong>. Its name reflects
+        the relationship between inner resolve and the ability to
+        continue through adversity.
+      </p>
+
+      <p>
+        The concept gives sporting performance a setting in which
+        physical ability, mental determination and the unfolding
+        contest all contribute to the experience.
+      </p>
+
+    </section>
+
+    <section
+      class="article-section"
+      id="next-chapter"
+    >
+
+      <h3>
+        The Next Chapter
+      </h3>
+
+      <p>
+        Every established sporting tradition began at a point in
+        history. Over time, its rules, institutions, audiences and
+        identities developed. The world of sport has never been
+        completely still.
+      </p>
+
+      <p>
+        <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+        forms part of that continuing story through its original
+        sports formats, competitions and ZEAVIQ SPORTS™. Its work
+        gives competitive sport another direction to explore while
+        recognising the history and significance of the sporting
+        world that came before it.
+      </p>
+
+      <p>
+        The next chapter of competition is not simply about what
+        takes place on a field, track or court. It is also about
+        the possibilities created when the structure of a contest
+        is reconsidered.
+      </p>
+
+    </section>
+
+    <section
+      class="article-section"
+      id="continuing-story"
+    >
+
+      <h3>
+        A Story That Continues
+      </h3>
+
+      <p>
+        From ancient contests to modern international
+        championships, competition has continued to reflect the
+        ambition of human beings. The names, settings and rules
+        may change, but the desire to test ability and witness
+        achievement remains.
+      </p>
+
+      <p>
+        The story of sport is still being written. And every new
+        competitive expression adds another chapter to that story.
+      </p>
+
+    </section>
 
   </div>
-
-</section>
-
-<!-- COMPLETE ARTICLE -->
-
-<article class="app-card" id="article-body-card">
-
-<!-- THE PERSPECTIVE -->
-
-<section
-  class="article-section"
-  id="perspective"
->
-
-  <span class="article-number">
-    The Perspective
-  </span>
-
-  <h3>
-    What Changes Before the World Notices?
-  </h3>
-
-  <p class="lead">
-    The most important change is not always the one that
-    attracts the most attention. Sometimes, the real turning
-    point is already taking shape long before the world
-    recognises what it means.
-  </p>
-
-  <p>
-    Sport makes this particularly interesting. The public sees
-    the competition, the result, the celebration and the moment
-    that enters the record. But a sporting era is shaped by much
-    more than what happens during the event itself.
-  </p>
-
-  <p>
-    Behind every visible result are decisions, relationships,
-    structures and circumstances. Some determine who
-    participates. Others influence where competitions take
-    place, how they reach audiences, who holds the rights and
-    what possibilities become available next.
-  </p>
-
-  <p>
-    These details can appear separate. In reality, they are
-    connected. A decision made in one part of the sporting
-    world can alter the direction of another. A new structure
-    can change the value of an established property. A
-    different way of reaching an audience can change the
-    relationship between a competition and the people who
-    follow it.
-  </p>
-
-  <p>
-    What appears to be a single development may therefore
-    be part of a much larger movement.
-  </p>
-
-</section>
-
-<!-- READING THE RESULT -->
-
-<section
-  class="article-section"
-  id="result"
->
-
-  <h3>
-    Reading More Than the Result
-  </h3>
-
-  <p>
-    A final score tells us what happened in a competition.
-    It does not explain everything that made the moment
-    possible, or everything that may follow from it.
-  </p>
-
-  <p>
-    The same is true of the wider sporting landscape. A new
-    stadium, a commercial agreement, an emerging competition
-    or a change in ownership can be understood as an isolated
-    event. Yet each may reveal something about the direction
-    in which the industry is moving.
-  </p>
-
-  <p>
-    The significance lies in recognising the relationship
-    between those developments. What is changing? What remains
-    unnoticed? Which decisions are beginning to influence the
-    next stage? And what might the present arrangement look
-    like when viewed from the future?
-  </p>
-
-  <blockquote class="editorial-quote">
-
-    <p>
-      The first sign of change is not always the change itself.
-      Sometimes, it is the detail that makes the future easier
-      to recognise.
-    </p>
-
-  </blockquote>
-
-</section>
-
-<!-- THE WIDER PICTURE -->
-
-<section
-  class="article-section article-section-dark"
-  id="forces"
->
-
-  <span class="article-number">
-    The Wider Picture
-  </span>
-
-  <h3>
-    The Forces Behind the Next Era
-  </h3>
-
-  <p class="lead">
-    Every sporting era is shaped by forces that extend beyond
-    the field of play. Their influence becomes visible through
-    the decisions that define what sport can become.
-  </p>
-
-</section>
-
-<!-- STRUCTURES -->
-
-<section
-  class="article-section article-section-dark"
-  id="structures"
->
-
-  <h3>
-    Structures and Ownership
-  </h3>
-
-  <p>
-    The organisation of sport matters. The way competitions
-    are established, administered and connected to their
-    audiences influences their identity and their long-term
-    possibilities.
-  </p>
-
-  <p>
-    Ownership also determines how rights, responsibilities
-    and value are organised. It affects who makes decisions,
-    how commercial relationships are formed and how the
-    benefits of a sporting property are distributed.
-  </p>
-
-</section>
-
-<!-- INVESTMENT -->
-
-<section
-  class="article-section article-section-dark"
-  id="investment"
->
-
-  <h3>
-    Investment and Infrastructure
-  </h3>
-
-  <p>
-    Investment gives ideas a physical and commercial
-    foundation. Facilities, technology, transport, production
-    and professional services all influence the scale and
-    quality of sporting activity.
-  </p>
-
-  <p>
-    Their importance is not measured only by what they make
-    possible on the day of an event. It is also measured by
-    what remains useful afterwards: the capacity created, the
-    relationships established and the opportunities that
-    continue to exist.
-  </p>
-
-</section>
-
-<!-- AUDIENCE -->
-
-<section
-  class="article-section article-section-dark"
-  id="audiences"
->
-
-  <h3>
-    Audiences and Influence
-  </h3>
-
-  <p>
-    The relationship between sport and its audience is
-    continually changing. People discover competitions through
-    different channels, follow stories across borders and
-    engage with sporting experiences in ways that extend
-    beyond the live event.
-  </p>
-
-  <p>
-    This changes the value of attention. It also changes the
-    responsibility of the organisations that create and
-    administer sporting properties. Relevance is not simply
-    gained by being seen. It is built through the quality of
-    the experience, the strength of the connection and the
-    ability to remain meaningful over time.
-  </p>
-
-</section>
-
-<!-- OPPORTUNITY -->
-
-<section
-  class="article-section article-section-dark"
-  id="opportunity"
->
-
-  <h3>
-    Opportunity and Direction
-  </h3>
-
-  <p>
-    Where these forces meet, new opportunities emerge. They may
-    involve different markets, new forms of participation, new
-    commercial relationships or a different understanding of
-    what a sporting organisation can accomplish.
-  </p>
-
-  <p>
-    Not every opportunity becomes a defining development.
-    The distinction is often found in the decisions made early:
-    the ability to recognise what matters, understand how
-    separate developments connect and act with a clear sense
-    of direction.
-  </p>
-
-</section>
-
-<!-- DEFINING MOMENT -->
-
-<section
-  class="article-section article-section-gold"
-  id="defining-moment"
->
-
-  <span class="article-number">
-    The Defining Moment
-  </span>
-
-  <h3>
-    When the Future Becomes Visible
-  </h3>
-
-  <p class="lead">
-    History often gives a defining moment a name only after
-    its significance has become clear. At the time, it may
-    have looked like one decision among many.
-  </p>
-
-  <p>
-    Looking back, the connections become easier to see.
-    A change in direction, an unfamiliar structure or a
-    decision that once seemed small can reveal itself as
-    the beginning of something much larger.
-  </p>
-
-  <p>
-    This is why the present deserves careful attention. The
-    next era is not formed in a single instant. It takes shape
-    through choices, ideas, relationships and developments
-    that gradually alter the landscape.
-  </p>
-
-  <p>
-    In sport, the defining moment may not be the final whistle,
-    the announcement or the first appearance of a new
-    competition. It may be the earlier point at which the
-    direction changed, the moment when a different possibility
-    became real.
-  </p>
-
-  <p>
-    Recognising that moment requires more than following events
-    as they happen. It requires understanding what they mean,
-    how they connect and what they make possible.
-  </p>
-
-  <p>
-    Every era has a point at which its direction becomes
-    unmistakable. The moment may arrive quietly, but its
-    consequences can shape everything that follows.
-  </p>
-
-  <div class="tagline-conclusion">
-
-    <span class="tagline-label">
-      The Takeover Perspective
-    </span>
-
-    <strong class="final-tagline">
-      Every new era has a defining moment.
-    </strong>
-
-  </div>
-
-</section>
 
 </article>
 
-<!-- SHARE -->
+<!-- =====================================================
+     BEYOND THE COVER
+====================================================== -->
 
-<section
-  class="app-card share-card"
-  id="share-section"
-  aria-label="Share The Takeover"
->
+<section class="app-card app-card-dark" id="beyond-cover">
 
   <p class="section-label">
-    Share The Takeover
+    Beyond the Cover
   </p>
 
   <h2 class="section-heading">
-    Share this story with friends and family.
+    There is more inside.
+  </h2>
+
+  <div class="gold-line"></div>
+
+  <p class="section-intro">
+    Every edition has its own identity, subject and editorial
+    experience. Move beyond the cover to explore the stories,
+    photographs and written content within each magazine.
+  </p>
+
+  <div class="inside-note">
+
+    <strong>
+      The Magazine Collection
+    </strong>
+
+    <p>
+      Select any cover in the slideshow or any edition title
+      above to enter its dedicated editorial page.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- =====================================================
+     SHARE MAGAZINE
+====================================================== -->
+
+<section
+  class="app-card share-magazine-card"
+  id="share-section"
+  aria-label="Share Magazine"
+>
+
+  <p class="section-label">
+    Share Magazine
+  </p>
+
+  <h2 class="section-heading">
+    Share the collection with friends and family.
   </h2>
 
   <p class="section-intro">
-    Share THE TAKEOVER — Edition 001 directly from the app.
+    Share
+    <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+    Magazine Edition 001 directly from the app.
   </p>
 
   <button
     class="app-button"
-    id="shareArticle"
+    id="shareMagazine"
     type="button"
-    aria-label="Share The Takeover Edition 001"
+    aria-label="Share PHRINUSOMYIS Magazine"
   >
 
     <span
@@ -1870,7 +2859,7 @@ html[dir="rtl"] .more-drawer-item {
       </svg>
     </span>
 
-    Share Article
+    Share Magazine
 
   </button>
 
@@ -1880,190 +2869,6 @@ html[dir="rtl"] .more-drawer-item {
     role="status"
     aria-live="polite"
   ></span>
-
-</section>
-
-<!-- EDITION 001 COLLECTION -->
-
-<section class="app-card app-card-dark" id="collection-section">
-
-  <p class="section-label">
-    <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
-    Magazine
-  </p>
-
-  <h2 class="section-heading">
-    Edition 001 Collection.
-  </h2>
-
-  <p class="section-intro">
-    Continue through the ten editorial perspectives of Edition 001.
-  </p>
-
-  <div class="collection-grid">
-
-    <a
-      class="magazine-card"
-      href="https://khyvv.phrinusomyis.com/magazine/the-edgewise"
-      data-app-link="internal"
-    >
-      <img
-        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-EDGEWISE-Edition001.jpg"
-        alt="The Edgewise Edition 001"
-        loading="lazy"
-      >
-      <div class="magazine-card-copy">
-        <span class="magazine-card-title">THE EDGEWISE</span>
-        <span class="magazine-card-edition">Edition 001</span>
-      </div>
-    </a>
-
-    <a
-      class="magazine-card"
-      href="https://khyvv.phrinusomyis.com/magazine/the-big-story"
-      data-app-link="internal"
-    >
-      <img
-        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-BIG-STORY-Edition001.jpg"
-        alt="The Big Story Edition 001"
-        loading="lazy"
-      >
-      <div class="magazine-card-copy">
-        <span class="magazine-card-title">THE BIG STORY</span>
-        <span class="magazine-card-edition">Edition 001</span>
-      </div>
-    </a>
-
-    <a
-      class="magazine-card"
-      href="https://khyvv.phrinusomyis.com/magazine/the-apex"
-      data-app-link="internal"
-    >
-      <img
-        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-APEX-Edition001.jpg"
-        alt="The Apex Edition 001"
-        loading="lazy"
-      >
-      <div class="magazine-card-copy">
-        <span class="magazine-card-title">THE APEX</span>
-        <span class="magazine-card-edition">Edition 001</span>
-      </div>
-    </a>
-
-    <a
-      class="magazine-card"
-      href="https://khyvv.phrinusomyis.com/magazine/the-chronicle"
-      data-app-link="internal"
-    >
-      <img
-        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-CHRONICLE-Edition001.jpg"
-        alt="The Chronicle Edition 001"
-        loading="lazy"
-      >
-      <div class="magazine-card-copy">
-        <span class="magazine-card-title">THE CHRONICLE</span>
-        <span class="magazine-card-edition">Edition 001</span>
-      </div>
-    </a>
-
-    <a
-      class="magazine-card"
-      href="https://khyvv.phrinusomyis.com/magazine/lifeline"
-      data-app-link="internal"
-    >
-      <img
-        src="https://www.phrinusomyis.com/PHRINUSOMYIS-LIFELINE-Edition001.jpg"
-        alt="Lifeline Edition 001"
-        loading="lazy"
-      >
-      <div class="magazine-card-copy">
-        <span class="magazine-card-title">LIFELINE</span>
-        <span class="magazine-card-edition">Edition 001</span>
-      </div>
-    </a>
-
-    <a
-      class="magazine-card"
-      href="https://khyvv.phrinusomyis.com/magazine/the-world-pulse"
-      data-app-link="internal"
-    >
-      <img
-        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-WORLD-PULSE-Edition001.jpg"
-        alt="The World Pulse Edition 001"
-        loading="lazy"
-      >
-      <div class="magazine-card-copy">
-        <span class="magazine-card-title">THE WORLD PULSE</span>
-        <span class="magazine-card-edition">Edition 001</span>
-      </div>
-    </a>
-
-    <a
-      class="magazine-card"
-      href="https://khyvv.phrinusomyis.com/magazine/the-mominants"
-      data-app-link="internal"
-    >
-      <img
-        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-MOMINANTS-Edition001.jpg"
-        alt="The Mominants Edition 001"
-        loading="lazy"
-      >
-      <div class="magazine-card-copy">
-        <span class="magazine-card-title">THE MOMINANTS™</span>
-        <span class="magazine-card-edition">Edition 001</span>
-      </div>
-    </a>
-
-    <a
-      class="magazine-card"
-      href="https://khyvv.phrinusomyis.com/magazine/the-snow-journey"
-      data-app-link="internal"
-    >
-      <img
-        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-SNOW-JOURNEY-Edition001.jpg"
-        alt="The Snow Journey Edition 001"
-        loading="lazy"
-      >
-      <div class="magazine-card-copy">
-        <span class="magazine-card-title">THE SNOW JOURNEY</span>
-        <span class="magazine-card-edition">Edition 001</span>
-      </div>
-    </a>
-
-    <a
-      class="magazine-card"
-      href="https://khyvv.phrinusomyis.com/magazine/the-powershift"
-      data-app-link="internal"
-    >
-      <img
-        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-POWERSHIFT-Edition001.jpg"
-        alt="The Powershift Edition 001"
-        loading="lazy"
-      >
-      <div class="magazine-card-copy">
-        <span class="magazine-card-title">THE POWERSHIFT</span>
-        <span class="magazine-card-edition">Edition 001</span>
-      </div>
-    </a>
-
-    <a
-      class="magazine-card"
-      href="https://khyvv.phrinusomyis.com/magazine/the-takeover"
-      data-app-link="internal"
-      aria-current="page"
-    >
-      <img
-        src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-TAKEOVER-Edition001.jpg"
-        alt="The Takeover Edition 001"
-        loading="lazy"
-      >
-      <div class="magazine-card-copy">
-        <span class="magazine-card-title">THE TAKEOVER</span>
-        <span class="magazine-card-edition">Edition 001</span>
-      </div>
-    </a>
-
-  </div>
 
 </section>
 
@@ -2079,36 +2884,36 @@ html[dir="rtl"] .more-drawer-item {
     </div>
 
     <div class="more-drawer-sections-grid" id="drawerSectionsGrid">
-      <button type="button" class="more-section-btn" data-drawer-target="cover-section">
-        <span>01 · Cover</span>
+      <button type="button" class="more-section-btn" data-drawer-target="intro-section">
+        <span>01 · Overview</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="takeover-article">
-        <span>02 · The Perspective</span>
+      <button type="button" class="more-section-btn" data-drawer-target="magazine-collection">
+        <span>02 · Slideshow</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="result">
-        <span>03 · Beyond the Result</span>
+      <button type="button" class="more-section-btn" data-drawer-target="editions">
+        <span>03 · All 10 Editions</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="forces">
-        <span>04 · Forces Behind Era</span>
+      <button type="button" class="more-section-btn" data-drawer-target="feature">
+        <span>04 · Feature Story</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="structures">
-        <span>05 · Ownership &amp; Scale</span>
+      <button type="button" class="more-section-btn" data-drawer-target="zeaviq-sports">
+        <span>05 · ZEAVIQ SPORTS™</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="defining-moment">
-        <span>06 · Defining Moment</span>
+      <button type="button" class="more-section-btn" data-drawer-target="next-chapter">
+        <span>06 · Next Chapter</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="collection-section">
-        <span>07 · Edition 001</span>
+      <button type="button" class="more-section-btn" data-drawer-target="beyond-cover">
+        <span>07 · Beyond the Cover</span>
         <span class="more-section-chevron">›</span>
       </button>
       <button type="button" class="more-section-btn" data-drawer-target="share-section">
-        <span>08 · Share Story</span>
+        <span>08 · Share Magazine</span>
         <span class="more-section-chevron">›</span>
       </button>
     </div>
@@ -2131,33 +2936,33 @@ html[dir="rtl"] .more-drawer-item {
       <span class="bottom-tab-label">Home</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="cover-section" aria-label="Cover">
+    <button type="button" class="bottom-tab-btn" data-tab-target="magazine-collection" aria-label="Slideshow">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
           <rect x="4" y="3" width="16" height="18" rx="2"/>
           <path d="M8 7h8M8 11h8M8 15h5"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Cover</span>
+      <span class="bottom-tab-label">Slides</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="takeover-article" aria-label="Story">
+    <button type="button" class="bottom-tab-btn" data-tab-target="editions" aria-label="Editions">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
           <circle cx="12" cy="12" r="9"/>
           <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Story</span>
+      <span class="bottom-tab-label">Editions</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="collection-section" aria-label="Editions">
+    <button type="button" class="bottom-tab-btn" data-tab-target="feature" aria-label="Feature">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
           <path d="M4 6h16M4 12h16M4 18h16"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Editions</span>
+      <span class="bottom-tab-label">Feature</span>
     </button>
 
     <button type="button" class="bottom-tab-btn" id="moreTabBtn" data-tab-more="true" aria-label="More" aria-expanded="false">
@@ -2169,16 +2974,6 @@ html[dir="rtl"] .more-drawer-item {
         </svg>
       </span>
       <span class="bottom-tab-label" id="moreTabLabel">More</span>
-    </button>
-
-    <button type="button" class="bottom-tab-btn is-back" id="backTabBtn" aria-label="Back">
-      <span class="bottom-tab-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24">
-          <path d="M19 12H6"/>
-          <path d="M12 6l-6 6 6 6"/>
-        </svg>
-      </span>
-      <span class="bottom-tab-label" id="backTabLabel">Back</span>
     </button>
 
   </div>
@@ -2197,45 +2992,40 @@ html[dir="rtl"] .more-drawer-item {
      PHRINUSOMYIS™ SPECTRUM
   =================================================== */
 
-  function wrapPhrinusomyisText(
-    container
-  ) {
-    if (!container) {
-      return;
-    }
+  function wrapPhrinusomyisText(container) {
+    if (!container) return;
 
     const walker =
       document.createTreeWalker(
         container,
         NodeFilter.SHOW_TEXT,
         {
-          acceptNode:
-            function (node) {
-              const parent =
-                node.parentElement;
+          acceptNode: function (node) {
+            const parent =
+              node.parentElement;
 
-              if (!parent) {
-                return NodeFilter.FILTER_REJECT;
-              }
-
-              if (
-                parent.closest(
-                  ".phrinusomyis-spectrum, script, style, #google_translate_element"
-                )
-              ) {
-                return NodeFilter.FILTER_REJECT;
-              }
-
-              if (
-                /PHRINUSOMYIS™?/i.test(
-                  node.nodeValue
-                )
-              ) {
-                return NodeFilter.FILTER_ACCEPT;
-              }
-
-              return NodeFilter.FILTER_SKIP;
+            if (!parent) {
+              return NodeFilter.FILTER_REJECT;
             }
+
+            if (
+              parent.closest(
+                ".phrinusomyis-spectrum, script, style, #google_translate_element"
+              )
+            ) {
+              return NodeFilter.FILTER_REJECT;
+            }
+
+            if (
+              /PHRINUSOMYIS™?/i.test(
+                node.nodeValue
+              )
+            ) {
+              return NodeFilter.FILTER_ACCEPT;
+            }
+
+            return NodeFilter.FILTER_SKIP;
+          }
         }
       );
 
@@ -2295,6 +3085,7 @@ html[dir="rtl"] .more-drawer-item {
                   part
                 )
               );
+
             }
           }
         );
@@ -2309,13 +3100,9 @@ html[dir="rtl"] .more-drawer-item {
     );
   }
 
-  wrapPhrinusomyisText(
-    document.body
-  );
+  wrapPhrinusomyisText(document.body);
 
-  if (
-    "MutationObserver" in window
-  ) {
+  if ("MutationObserver" in window) {
     const brandObserver =
       new MutationObserver(
         function (mutations) {
@@ -2327,9 +3114,7 @@ html[dir="rtl"] .more-drawer-item {
                     node.nodeType ===
                     Node.ELEMENT_NODE
                   ) {
-                    wrapPhrinusomyisText(
-                      node
-                    );
+                    wrapPhrinusomyisText(node);
 
                   } else if (
                     node.nodeType ===
@@ -2350,62 +3135,312 @@ html[dir="rtl"] .more-drawer-item {
     brandObserver.observe(
       document.body,
       {
-        childList:true,
-        subtree:true
+        childList: true,
+        subtree: true
       }
     );
   }
 
-  /* WITHIN-PAGE SCROLLING */
+  /* ===================================================
+     WITHIN-PAGE SCROLLING
+  =================================================== */
 
   document
-    .querySelectorAll("[data-scroll-target]")
-    .forEach(function (control) {
-      control.addEventListener(
-        "click",
-        function () {
-          const target =
-            document.getElementById(
-              control.dataset.scrollTarget
-            );
+    .querySelectorAll(
+      "[data-scroll-target]"
+    )
+    .forEach(
+      function (control) {
+        control.addEventListener(
+          "click",
+          function () {
+            const target =
+              document.getElementById(
+                control.dataset.scrollTarget
+              );
 
-          if (!target) {
-            return;
+            if (!target) return;
+
+            target.scrollIntoView({
+              behavior:
+                reducedMotion.matches
+                  ? "auto"
+                  : "smooth",
+
+              block: "start"
+            });
           }
+        );
+      }
+    );
 
-          target.scrollIntoView({
-            behavior:
-              reducedMotion.matches
-                ? "auto"
-                : "smooth",
-
-            block:"start"
-          });
-        }
-      );
-    });
-
-  /* INTERNAL COLLECTION LINKS */
+  /* ===================================================
+     INTERNAL LINKS
+  =================================================== */
 
   document
     .querySelectorAll(
       'a[data-app-link="internal"]'
     )
-    .forEach(function (link) {
-      link.addEventListener(
-        "click",
-        function () {
-          try {
-            sessionStorage.setItem(
-              "phrinusomyis_last_internal_page",
-              link.href
-            );
-          } catch (error) {
-            /* Storage is optional. */
+    .forEach(
+      function (link) {
+        link.addEventListener(
+          "click",
+          function () {
+            try {
+              sessionStorage.setItem(
+                "phrinusomyis_last_internal_page",
+                link.href
+              );
+            } catch (error) {
+              /* Storage is optional. */
+            }
           }
-        }
+        );
+      }
+    );
+
+  /* ===================================================
+     MOBILE SLIDESHOW
+  =================================================== */
+
+  const track =
+    document.getElementById(
+      "sliderTrack"
+    );
+
+  const frame =
+    document.getElementById(
+      "sliderFrame"
+    );
+
+  const slides =
+    Array.from(
+      track.querySelectorAll(
+        ".magazine-slide"
+      )
+    );
+
+  const previous =
+    document.getElementById(
+      "previousSlide"
+    );
+
+  const next =
+    document.getElementById(
+      "nextSlide"
+    );
+
+  const autoplayButton =
+    document.getElementById(
+      "autoplayControl"
+    );
+
+  const slideCounter =
+    document.getElementById(
+      "slideCounter"
+    );
+
+  let current = 0;
+  let timer = null;
+  let touchStartX = 0;
+  let touchStartY = 0;
+
+  let playing =
+    !reducedMotion.matches;
+
+  function updateCounter() {
+    slideCounter.textContent =
+      String(current + 1).padStart(
+        2,
+        "0"
+      ) +
+      " / " +
+      String(slides.length).padStart(
+        2,
+        "0"
       );
-    });
+  }
+
+  function showSlide(index) {
+    current =
+      (
+        index +
+        slides.length
+      ) %
+      slides.length;
+
+    const direction =
+      document.documentElement.dir ===
+      "rtl"
+        ? 1
+        : -1;
+
+    track.style.transform =
+      "translateX(" +
+      (
+        direction *
+        current *
+        100
+      ) +
+      "%)";
+
+    slides.forEach(
+      function (slide,index) {
+        slide.setAttribute(
+          "aria-hidden",
+          index === current
+            ? "false"
+            : "true"
+        );
+      }
+    );
+
+    updateCounter();
+  }
+
+  function stopAutoplay() {
+    if (timer !== null) {
+      window.clearInterval(timer);
+
+      timer = null;
+    }
+  }
+
+  function updateAutoplay() {
+    stopAutoplay();
+
+    autoplayButton.textContent =
+      playing
+        ? "Pause Slideshow"
+        : "Play Slideshow";
+
+    autoplayButton.setAttribute(
+      "aria-pressed",
+      String(playing)
+    );
+
+    if (
+      !playing ||
+      reducedMotion.matches ||
+      document.hidden
+    ) {
+      return;
+    }
+
+    timer =
+      window.setInterval(
+        function () {
+          showSlide(
+            current + 1
+          );
+        },
+        6500
+      );
+  }
+
+  previous.addEventListener(
+    "click",
+    function () {
+      showSlide(
+        current - 1
+      );
+
+      updateAutoplay();
+    }
+  );
+
+  next.addEventListener(
+    "click",
+    function () {
+      showSlide(
+        current + 1
+      );
+
+      updateAutoplay();
+    }
+  );
+
+  autoplayButton.addEventListener(
+    "click",
+    function () {
+      playing = !playing;
+
+      updateAutoplay();
+    }
+  );
+
+  frame.addEventListener(
+    "touchstart",
+    function (event) {
+      const touch =
+        event.changedTouches[0];
+
+      touchStartX =
+        touch.clientX;
+
+      touchStartY =
+        touch.clientY;
+
+      stopAutoplay();
+    },
+    {
+      passive: true
+    }
+  );
+
+  frame.addEventListener(
+    "touchend",
+    function (event) {
+      const touch =
+        event.changedTouches[0];
+
+      const differenceX =
+        touch.clientX -
+        touchStartX;
+
+      const differenceY =
+        touch.clientY -
+        touchStartY;
+
+      if (
+        Math.abs(differenceX) > 48 &&
+        Math.abs(differenceX) >
+          Math.abs(differenceY)
+      ) {
+        const rtl =
+          document.documentElement.dir ===
+          "rtl";
+
+        if (differenceX < 0) {
+          showSlide(
+            rtl
+              ? current - 1
+              : current + 1
+          );
+        } else {
+          showSlide(
+            rtl
+              ? current + 1
+              : current - 1
+          );
+        }
+      }
+
+      updateAutoplay();
+    },
+    {
+      passive: true
+    }
+  );
+
+  document.addEventListener(
+    "visibilitychange",
+    updateAutoplay
+  );
+
+  showSlide(0);
+  updateAutoplay();
 
   /* ===================================================
      21 LANGUAGES DATA
@@ -2466,7 +3501,7 @@ html[dir="rtl"] .more-drawer-item {
   }
 
   /* ===================================================
-     MOBILE BOTTOM TAP NAVIGATION, BACK BUTTON & DRAWER
+     MOBILE BOTTOM TAP NAVIGATION & DRAWER
   =================================================== */
 
   (function initBottomTapMenu() {
@@ -2596,7 +3631,7 @@ html[dir="rtl"] .more-drawer-item {
         if (window.history.length > 1) {
           window.history.back();
         } else {
-          window.location.href = "https://khyvv.phrinusomyis.com/";
+          window.location.href = "https://www.phrinusomyis.com/";
         }
       });
     }
@@ -2615,7 +3650,7 @@ html[dir="rtl"] .more-drawer-item {
       }
     });
 
-    const trackedSections = ["home", "cover-section", "takeover-article", "collection-section"];
+    const trackedSections = ["home", "magazine-collection", "editions", "feature"];
     if ("IntersectionObserver" in window) {
       const tabObserver = new IntersectionObserver(function (entries) {
         if (drawer && drawer.classList.contains("is-open")) return;
@@ -2635,7 +3670,9 @@ html[dir="rtl"] .more-drawer-item {
     }
   })();
 
-  /* LANGUAGE SYNCHRONISATION */
+  /* ===================================================
+     LANGUAGE SYNCHRONISATION & GOOGLE TRANSLATE
+  =================================================== */
 
   const parameters =
     new URLSearchParams(
@@ -2696,9 +3733,13 @@ html[dir="rtl"] .more-drawer-item {
     const entry =
       document.cookie
         .split("; ")
-        .find(function (item) {
-          return item.indexOf(prefix) === 0;
-        });
+        .find(
+          function (item) {
+            return (
+              item.indexOf(prefix) === 0
+            );
+          }
+        );
 
     if (!entry) {
       return "";
@@ -2706,7 +3747,9 @@ html[dir="rtl"] .more-drawer-item {
 
     try {
       return decodeURIComponent(
-        entry.substring(prefix.length)
+        entry.substring(
+          prefix.length
+        )
       );
     } catch (error) {
       return "";
@@ -2720,13 +3763,21 @@ html[dir="rtl"] .more-drawer-item {
     return parts.length >= 2 ? parts[parts.length - 1] : "";
   }
 
-  function normaliseLanguage(language) {
+  function normaliseLanguage(
+    language
+  ) {
     const value =
-      String(language || "")
+      String(
+        language || ""
+      )
         .trim()
         .toLowerCase();
 
-    if (!SUPPORTED_LANGUAGES.has(value)) {
+    if (
+      !SUPPORTED_LANGUAGES.has(
+        value
+      )
+    ) {
       return DEFAULT_LANGUAGE;
     }
 
@@ -2771,7 +3822,9 @@ html[dir="rtl"] .more-drawer-item {
     });
   }
 
-  function saveLanguage(language) {
+  function saveLanguage(
+    language
+  ) {
     setCookieAcrossDomains(LANGUAGE_COOKIE, language, 31536000);
     if (language !== DEFAULT_LANGUAGE) {
       setCookieAcrossDomains("googtrans", "/en/" + language, 31536000);
@@ -2790,22 +3843,20 @@ html[dir="rtl"] .more-drawer-item {
       lang;
 
     document.documentElement.dir =
-      RTL_LANGUAGES.has(baseLanguage)
+      RTL_LANGUAGES.has(
+        baseLanguage
+      )
         ? "rtl"
         : "ltr";
-  }
 
-  /* GOOGLE TRANSLATE */
-
-  function getGoogleLanguageSelect() {
-    return document.querySelector(
-      "#google_translate_element select.goog-te-combo"
-    );
+    showSlide(current);
   }
 
   function applyGoogleLanguage(lang) {
     const select =
-      getGoogleLanguageSelect();
+      document.querySelector(
+        "#google_translate_element select.goog-te-combo"
+      );
 
     if (!select) {
       return false;
@@ -2827,8 +3878,8 @@ html[dir="rtl"] .more-drawer-item {
       new Event(
         "change",
         {
-          bubbles:true,
-          cancelable:true
+          bubbles: true,
+          cancelable: true
         }
       )
     );
@@ -2838,7 +3889,9 @@ html[dir="rtl"] .more-drawer-item {
   }
 
   function waitForGoogleTranslate(lang) {
-    if (translateTimer !== null) {
+    if (
+      translateTimer !== null
+    ) {
       window.clearInterval(
         translateTimer
       );
@@ -2859,8 +3912,7 @@ html[dir="rtl"] .more-drawer-item {
               translateTimer
             );
 
-            translateTimer =
-              null;
+            translateTimer = null;
           }
         },
         250
@@ -2900,7 +3952,9 @@ html[dir="rtl"] .more-drawer-item {
     parameters.get("lang");
 
   const storedLanguage =
-    readCookie(LANGUAGE_COOKIE);
+    readCookie(
+      LANGUAGE_COOKIE
+    );
 
   const googTransLanguage =
     readGoogTransCookie();
@@ -2915,7 +3969,9 @@ html[dir="rtl"] .more-drawer-item {
 
   selectedLanguage = requestedLanguage;
 
-  saveLanguage(requestedLanguage);
+  saveLanguage(
+    requestedLanguage
+  );
 
   applyDirection(requestedLanguage);
   updateLanguageMenuUI(requestedLanguage);
@@ -2925,17 +3981,23 @@ html[dir="rtl"] .more-drawer-item {
       if (
         !window.google ||
         !window.google.translate ||
-        !window.google.translate.TranslateElement
+        !window.google.translate
+          .TranslateElement
       ) {
         return;
       }
 
       new window.google.translate.TranslateElement(
         {
-          pageLanguage:DEFAULT_LANGUAGE,
-          includedLanguages:INCLUDED_LANGUAGES,
-          autoDisplay:false
+          pageLanguage:
+            DEFAULT_LANGUAGE,
+
+          includedLanguages:
+            INCLUDED_LANGUAGES,
+
+          autoDisplay: false
         },
+
         "google_translate_element"
       );
 
@@ -2949,44 +4011,58 @@ html[dir="rtl"] .more-drawer-item {
       }
     };
 
-  /* GOOGLE LAYOUT PROTECTION */
+  /* ===================================================
+     PREVENT GOOGLE TRANSLATE PAGE OFFSET
+  =================================================== */
 
   function restoreWebViewPosition() {
-    document.documentElement.style.setProperty(
-      "top",
-      "0",
-      "important"
-    );
+    document.documentElement
+      .style
+      .setProperty(
+        "top",
+        "0",
+        "important"
+      );
 
-    document.documentElement.style.setProperty(
-      "margin-top",
-      "0",
-      "important"
-    );
+    document.documentElement
+      .style
+      .setProperty(
+        "margin-top",
+        "0",
+        "important"
+      );
 
-    document.documentElement.style.setProperty(
-      "padding-top",
-      "0",
-      "important"
-    );
+    document.documentElement
+      .style
+      .setProperty(
+        "padding-top",
+        "0",
+        "important"
+      );
 
-    document.body.style.setProperty(
-      "top",
-      "0",
-      "important"
-    );
+    document.body
+      .style
+      .setProperty(
+        "top",
+        "0",
+        "important"
+      );
 
-    document.body.style.setProperty(
-      "margin-top",
-      "0",
-      "important"
-    );
+    document.body
+      .style
+      .setProperty(
+        "margin-top",
+        "0",
+        "important"
+      );
 
-    document.body.style.setProperty(
-      "padding-top",
-      "0",
-      "important"
-    );
+    document.body
+      .style
+      .setProperty(
+        "padding-top",
+        "0",
+        "important"
+      );
   }
 
   if ("MutationObserver" in window) {
@@ -2998,10 +4074,11 @@ html[dir="rtl"] .more-drawer-item {
     translationObserver.observe(
       document.documentElement,
       {
-        childList:true,
-        subtree:true,
-        attributes:true,
-        attributeFilter:[
+        childList: true,
+        subtree: true,
+        attributes: true,
+
+        attributeFilter: [
           "style",
           "class"
         ]
@@ -3013,24 +4090,26 @@ html[dir="rtl"] .more-drawer-item {
     "load",
     restoreWebViewPosition,
     {
-      once:true
+      once: true
     }
   );
 
-  /* SHARE */
+  /* ===================================================
+     SHARE MAGAZINE
+  =================================================== */
 
-  const PUBLIC_ARTICLE_URL =
-    "https://phrinusomyis.com/magazine/the-takeover/";
+  const PUBLIC_MAGAZINE_URL =
+    "https://phrinusomyis.com/magazine/news/";
 
   const SHARE_TITLE =
-    "THE TAKEOVER — Edition 001 | PHRINUSOMYIS™ Magazine";
+    "PHRINUSOMYIS™ Magazine | Edition 001";
 
   const SHARE_TEXT =
-    "THE TAKEOVER — Every new era has a defining moment.";
+    "Explore PHRINUSOMYIS™ Magazine Edition 001.";
 
-  const shareArticle =
+  const shareMagazine =
     document.getElementById(
-      "shareArticle"
+      "shareMagazine"
     );
 
   const shareStatus =
@@ -3038,31 +4117,34 @@ html[dir="rtl"] .more-drawer-item {
       "shareStatus"
     );
 
-  function showShareStatus(message) {
+  function showShareStatus(
+    message
+  ) {
     if (shareStatus) {
       shareStatus.textContent =
         message;
     }
   }
 
-  async function copyPublicArticleLink() {
+  async function copyMagazineLink() {
     try {
       await navigator.clipboard.writeText(
-        PUBLIC_ARTICLE_URL
+        PUBLIC_MAGAZINE_URL
       );
 
       showShareStatus(
-        "Article link copied."
+        "Magazine link copied."
       );
 
     } catch (error) {
+
       const temporaryInput =
         document.createElement(
           "textarea"
         );
 
       temporaryInput.value =
-        PUBLIC_ARTICLE_URL;
+        PUBLIC_MAGAZINE_URL;
 
       temporaryInput.setAttribute(
         "readonly",
@@ -3090,22 +4172,27 @@ html[dir="rtl"] .more-drawer-item {
 
       showShareStatus(
         copied
-          ? "Article link copied."
+          ? "Magazine link copied."
           : "Sharing is unavailable on this device."
       );
     }
   }
 
-  if (shareArticle) {
-    shareArticle.addEventListener(
+  if (shareMagazine) {
+    shareMagazine.addEventListener(
       "click",
       async function () {
         if (navigator.share) {
           try {
             await navigator.share({
-              title:SHARE_TITLE,
-              text:SHARE_TEXT,
-              url:PUBLIC_ARTICLE_URL
+              title:
+                SHARE_TITLE,
+
+              text:
+                SHARE_TEXT,
+
+              url:
+                PUBLIC_MAGAZINE_URL
             });
 
             showShareStatus("");
@@ -3116,12 +4203,12 @@ html[dir="rtl"] .more-drawer-item {
               error.name !==
                 "AbortError"
             ) {
-              await copyPublicArticleLink();
+              await copyMagazineLink();
             }
           }
 
         } else {
-          await copyPublicArticleLink();
+          await copyMagazineLink();
         }
       }
     );
