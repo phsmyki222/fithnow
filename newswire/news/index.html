@@ -8,7 +8,7 @@
   content="width=device-width, initial-scale=1, viewport-fit=cover"
 >
 
-<title>Copyright &amp; Intellectual Property | PHRINUSOMYIS™</title>
+<title>Accessibility &amp; Inclusive Participation | PHRINUSOMYIS™</title>
 
 <meta
   name="robots"
@@ -41,41 +41,20 @@
   --surface:#25241f;
   --surface-soft:#302e28;
   --surface-deep:#10100f;
-
   --ivory:#f2eee5;
-
   --gold:#c5a36b;
   --gold-light:#e4c58c;
   --bronze:#a9824d;
-
   --muted:#bcb5a9;
   --text-soft:#c9c2b6;
-
   --line:rgba(197,163,107,.24);
   --line-strong:rgba(197,163,107,.48);
-
   --radius:22px;
   --small-radius:17px;
-
   --shadow:0 14px 34px rgba(0,0,0,.28);
-
-  --heading-font:
-    "Aptos Display",
-    "Segoe UI",
-    Arial,
-    sans-serif;
-
-  --body-font:
-    "Aptos",
-    "Segoe UI",
-    Arial,
-    sans-serif;
-
-  --editorial-font:
-    Georgia,
-    "Times New Roman",
-    serif;
-
+  --heading-font:"Aptos Display","Segoe UI",Arial,sans-serif;
+  --body-font:"Aptos","Segoe UI",Arial,sans-serif;
+  --editorial-font:Georgia,"Times New Roman",serif;
   --page-gap:14px;
 }
 
@@ -87,234 +66,148 @@ html {
   width:100%;
   min-height:100%;
   margin:0;
-
-  background:
-    var(--background);
-
+  background:var(--background);
   color-scheme:dark;
-
   scroll-behavior:smooth;
   scroll-padding-top:12px;
-
   overflow-y:auto;
   overflow-x:clip;
   touch-action:pan-y pinch-zoom;
   -webkit-overflow-scrolling:touch;
-
   -webkit-text-size-adjust:100%;
   text-size-adjust:100%;
 }
 
 body {
   position:relative;
-
   width:100%;
   min-width:0;
   min-height:100vh;
-
   margin:0;
-
   padding:
     env(safe-area-inset-top)
     0
-    calc(84px + env(safe-area-inset-bottom));
-
+    calc(76px + env(safe-area-inset-bottom));
   overflow-x:clip;
   overflow-y:visible;
   touch-action:pan-y pinch-zoom;
   -webkit-overflow-scrolling:touch;
-
-  background:
-    var(--background);
-
-  color:
-    var(--ivory);
-
-  font-family:
-    var(--body-font);
-
+  background:var(--background);
+  color:var(--ivory);
+  font-family:var(--body-font);
   font-size:16px;
   line-height:1.55;
-
-  -webkit-font-smoothing:
-    antialiased;
-
-  text-rendering:
-    optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
 }
 
 a {
   color:inherit;
   text-decoration:none;
-
-  -webkit-tap-highlight-color:
-    transparent;
+  -webkit-tap-highlight-color:transparent;
 }
 
 button {
   font:inherit;
-
-  -webkit-tap-highlight-color:
-    transparent;
+  -webkit-tap-highlight-color:transparent;
 }
 
 button:focus-visible,
 a:focus-visible {
-  outline:
-    2px solid var(--gold);
-
-  outline-offset:
-    4px;
+  outline:2px solid var(--gold);
+  outline-offset:4px;
 }
 
 img {
   display:block;
-
   width:100%;
   max-width:100%;
-
   height:auto;
+  object-fit:contain;
+  object-position:center;
 }
 
-/* =========================================
-   PHRINUSOMYIS™ SPECTRUM
-========================================= */
+/* PHRINUSOMYIS™ SPECTRUM */
 
 .phrinusomyis-spectrum {
   display:inline-block;
-
   font-weight:850;
-
-  background-image:
-    linear-gradient(
-      90deg,
-
-      #ff1e1e 0%,
-      #ff7a00 10%,
-      #ffd700 20%,
-      #1be845 30%,
-      #00e5ff 40%,
-      #1e5eff 50%,
-      #8b2eff 60%,
-      #ff5ec4 70%,
-      #ff1476 78%,
-      #00d4c8 86%,
-      #b678ff 93%,
-      #ffd700 100%,
-      #ff1e1e 110%
-    );
-
-  background-size:
-    240% 100%;
-
-  background-position:
-    0 50%;
-
-  -webkit-background-clip:
-    text;
-
-  background-clip:
-    text;
-
-  color:
-    transparent;
-
-  -webkit-text-fill-color:
-    transparent;
-
-  animation:
-    phrinusomyisSpectrum
-    7s
-    ease-in-out
-    infinite;
+  background-image:linear-gradient(
+    90deg,
+    #ff1e1e 0%,
+    #ff7a00 10%,
+    #ffd700 20%,
+    #1be845 30%,
+    #00e5ff 40%,
+    #1e5eff 50%,
+    #8b2eff 60%,
+    #ff5ec4 70%,
+    #ff1476 78%,
+    #00d4c8 86%,
+    #b678ff 93%,
+    #ffd700 100%,
+    #ff1e1e 110%
+  );
+  background-size:240% 100%;
+  background-position:0 50%;
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+  animation:phrinusomyisBreathing 7s ease-in-out infinite;
+  will-change:background-position,filter;
 }
 
-@keyframes phrinusomyisSpectrum {
-
+@keyframes phrinusomyisBreathing {
   0%,
   100% {
-    background-position:
-      0 50%;
-
+    background-position:0 50%;
     filter:
-      brightness(.95);
+      brightness(.95)
+      drop-shadow(0 0 0 rgba(255,215,0,0));
   }
 
   50% {
-    background-position:
-      100% 50%;
-
+    background-position:100% 50%;
     filter:
       brightness(1.18)
-      drop-shadow(
-        0 0 6px
-        rgba(197,163,107,.32)
-      );
+      drop-shadow(0 0 6px rgba(197,163,107,.32));
   }
 }
 
-/* =========================================
-   APP LAYOUT
-========================================= */
+/* MOBILE WEBVIEW */
 
 .app-view {
   width:100%;
-
   margin:0;
-
   padding:
     10px
-    max(
-      12px,
-      env(safe-area-inset-right)
-    )
-    max(
-      30px,
-      env(safe-area-inset-bottom)
-    )
-    max(
-      12px,
-      env(safe-area-inset-left)
-    );
-
+    max(12px,env(safe-area-inset-right))
+    max(30px,env(safe-area-inset-bottom))
+    max(12px,env(safe-area-inset-left));
   display:grid;
-
-  grid-template-columns:
-    minmax(0,1fr);
-
-  gap:
-    var(--page-gap);
-
+  grid-template-columns:minmax(0,1fr);
+  gap:var(--page-gap);
   touch-action:pan-y pinch-zoom;
 }
 
-/* =========================================
-   APP CARDS
-========================================= */
+/* CARDS */
 
-.app-card {
+.app-card,
+.app-statement {
   position:relative;
-
   width:100%;
   min-width:0;
-
   margin:0;
-
-  padding:18px;
-
   overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  background:var(--surface);
+  box-shadow:var(--shadow);
+}
 
-  border:
-    1px solid var(--line);
-
-  border-radius:
-    var(--radius);
-
-  background:
-    var(--surface);
-
-  box-shadow:
-    var(--shadow);
+.app-card {
+  padding:18px;
 }
 
 .app-card-dark {
@@ -327,211 +220,124 @@ img {
     var(--surface);
 }
 
-/* =========================================
-   TYPOGRAPHY
-========================================= */
+/* TYPOGRAPHY */
 
-.section-label {
-  display:block;
-
-  margin:
-    0 0 9px;
-
-  color:
-    var(--gold);
-
-  font-size:
-    10px;
-
-  font-weight:
-    850;
-
-  line-height:
-    1.35;
-
-  letter-spacing:
-    2.1px;
-
-  text-transform:
-    uppercase;
+.section-label,
+.eyebrow {
+  margin:0 0 9px;
+  color:var(--gold);
+  font-size:10px;
+  font-weight:850;
+  line-height:1.35;
+  letter-spacing:2.2px;
+  text-transform:uppercase;
 }
 
 .section-heading {
   margin:0;
-
-  color:
-    var(--ivory);
-
-  font-family:
-    var(--heading-font);
-
-  font-size:
-    clamp(
-      28px,
-      8.5vw,
-      39px
-    );
-
-  font-weight:
-    800;
-
-  line-height:
-    1.08;
-
-  letter-spacing:
-    -1px;
-
-  overflow-wrap:
-    anywhere;
+  color:var(--ivory);
+  font-family:var(--heading-font);
+  font-size:clamp(28px,8.5vw,39px);
+  font-weight:800;
+  line-height:1.08;
+  letter-spacing:-1px;
+  overflow-wrap:anywhere;
 }
 
 .section-intro {
-  margin:
-    14px 0 0;
-
-  color:
-    var(--muted);
-
-  font-size:
-    15px;
-
-  line-height:
-    1.7;
+  margin:14px 0 0;
+  color:var(--muted);
+  font-size:15px;
+  line-height:1.65;
 }
 
-/* =========================================
-   BUTTON
-========================================= */
+/* BUTTONS */
 
 .app-button {
   min-height:50px;
-
   display:inline-flex;
-
   align-items:center;
   justify-content:center;
-
-  gap:8px;
-
+  gap:9px;
   margin-top:18px;
-
-  padding:
-    13px 19px;
-
-  border:
-    1px solid var(--gold);
-
-  border-radius:
-    999px;
-
-  background:
-    var(--gold);
-
-  color:
-    var(--background);
-
-  font-size:
-    11px;
-
-  font-weight:
-    850;
-
-  line-height:
-    1.15;
-
-  letter-spacing:
-    1px;
-
+  padding:13px 19px;
+  border:1px solid var(--gold);
+  border-radius:999px;
+  background:var(--gold);
+  color:var(--background);
+  font-size:11px;
+  font-weight:850;
+  line-height:1.15;
+  letter-spacing:1.1px;
   text-align:center;
-
-  text-transform:
-    uppercase;
-
+  text-transform:uppercase;
   cursor:pointer;
-
-  touch-action:
-    manipulation;
+  touch-action:manipulation;
 }
 
 .app-button:active {
-  transform:
-    scale(.97);
+  transform:scale(.97);
+  background:var(--bronze);
 }
 
-/* =========================================
-   HERO
-========================================= */
+.app-button svg {
+  width:18px;
+  height:18px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+}
 
-.legal-hero {
+/* HERO */
+
+.accessibility-hero {
   position:relative;
-
-  min-height:
-    min(625px,84svh);
-
+  min-height:min(640px,86svh);
   padding:0;
-
   isolation:isolate;
-
   background:
     radial-gradient(
-      circle at 88% 10%,
-      rgba(197,163,107,.20),
-      transparent 35%
+      circle at 86% 12%,
+      rgba(197,163,107,.22),
+      transparent 34%
     ),
     linear-gradient(
       145deg,
       #302e28,
-      #171715 68%
+      #171715 67%
     );
 }
 
-.legal-hero::before,
-.legal-hero::after {
+.accessibility-hero::before,
+.accessibility-hero::after {
   content:"";
-
   position:absolute;
-
   z-index:-1;
-
-  border:
-    1px solid
-    rgba(197,163,107,.20);
-
-  border-radius:
-    50%;
-
+  border:1px solid rgba(197,163,107,.20);
+  border-radius:50%;
   pointer-events:none;
 }
 
-.legal-hero::before {
+.accessibility-hero::before {
   width:390px;
   height:390px;
-
-  top:-100px;
+  top:-90px;
   right:-175px;
 }
 
-.legal-hero::after {
+.accessibility-hero::after {
   width:255px;
   height:255px;
-
-  top:-20px;
-  right:-105px;
+  top:-16px;
+  right:-108px;
 }
 
 .hero-content {
-  min-height:
-    min(625px,84svh);
-
+  min-height:min(640px,86svh);
   display:flex;
-
   flex-direction:column;
-
-  justify-content:
-    flex-end;
-
-  padding:
-    28px 20px 25px;
+  justify-content:flex-end;
+  padding:28px 20px 25px;
 }
 
 .hero-logo-wrap {
@@ -543,348 +349,144 @@ img {
 
 .hero-logo {
   width:140px;
-
-  margin:
-    0 0 18px;
-
+  height:auto;
+  margin:0 0 18px;
   padding:7px;
-
-  border-radius:
-    10px;
-
-  background:
-    var(--ivory);
+  border-radius:10px;
+  background:var(--ivory);
 }
 
 .hero-kicker {
-  margin:
-    0 0 11px;
-
-  color:
-    var(--gold);
-
-  font-size:
-    10px;
-
-  font-weight:
-    850;
-
-  letter-spacing:
-    2.2px;
-
-  text-transform:
-    uppercase;
+  margin:0 0 11px;
+  color:var(--gold);
+  font-size:10px;
+  font-weight:850;
+  letter-spacing:2.2px;
+  text-transform:uppercase;
 }
 
-.legal-hero h1 {
+.accessibility-hero h1 {
   margin:0;
-
-  color:
-    var(--ivory);
-
-  font-family:
-    var(--heading-font);
-
-  font-size:
-    clamp(
-      38px,
-      10.8vw,
-      60px
-    );
-
-  font-weight:
-    850;
-
-  line-height:
-    .97;
-
-  letter-spacing:
-    -1.7px;
-
-  overflow-wrap:
-    anywhere;
+  color:var(--ivory);
+  font-family:var(--heading-font);
+  font-size:clamp(38px,11vw,61px);
+  font-weight:850;
+  line-height:.97;
+  letter-spacing:-1.7px;
+  overflow-wrap:anywhere;
 }
 
-.legal-hero h1 span {
+.accessibility-hero h1 span {
   display:block;
-
-  color:
-    var(--gold-light);
+  color:var(--gold-light);
 }
 
 .hero-tagline {
-  margin:
-    16px 0 0;
+  margin:16px 0 0;
+  color:var(--gold-light);
+  font-family:var(--editorial-font);
+  font-size:21px;
+  font-style:italic;
+  line-height:1.35;
+}
 
-  color:
-    var(--gold-light);
+.hero-meta {
+  margin:14px 0 0;
+  padding:12px 14px;
+  border:1px solid var(--line);
+  border-inline-start:3px solid var(--gold);
+  border-radius:12px;
+  background:rgba(16,16,15,.55);
+  color:var(--text-soft);
+  font-size:12px;
+  line-height:1.65;
+}
 
-  font-family:
-    var(--editorial-font);
-
-  font-size:
-    20px;
-
-  font-style:
-    italic;
-
-  line-height:
-    1.4;
+.hero-meta strong {
+  color:var(--gold-light);
+  font-weight:800;
 }
 
 .hero-description {
-  margin:
-    13px 0 0;
-
-  color:
-    #ddd6ca;
-
-  font-size:
-    14px;
-
-  line-height:
-    1.65;
+  margin:13px 0 0;
+  color:#ddd6ca;
+  font-size:14px;
+  line-height:1.65;
 }
 
 .hero-index {
   position:absolute;
-
   right:18px;
   bottom:18px;
-
-  color:
-    rgba(197,163,107,.15);
-
-  font-family:
-    var(--editorial-font);
-
-  font-size:
-    70px;
-
-  line-height:
-    1;
-
-  pointer-events:
-    none;
+  color:rgba(197,163,107,.15);
+  font-family:var(--editorial-font);
+  font-size:70px;
+  line-height:1;
+  pointer-events:none;
 }
 
-/* =========================================
-   DOCUMENT STATUS
-========================================= */
+/* OVERVIEW */
 
-.legal-meta {
+.overview-grid {
   display:grid;
-
-  grid-template-columns:
-    1fr;
-
-  gap:9px;
-
-  margin-top:
-    17px;
+  grid-template-columns:1fr;
+  gap:10px;
+  margin-top:18px;
 }
 
-.meta-item {
-  padding:
-    13px 14px;
-
-  border:
-    1px solid var(--line);
-
-  border-radius:
-    12px;
-
-  background:
-    var(--background);
+.overview-item {
+  padding:16px;
+  border:1px solid var(--line);
+  border-inline-start:3px solid var(--gold);
+  border-radius:13px;
+  background:var(--background);
 }
 
-.meta-item span {
+.overview-item span {
   display:block;
-
-  color:
-    var(--gold);
-
-  font-size:
-    8px;
-
-  font-weight:
-    850;
-
-  letter-spacing:
-    1.5px;
-
-  text-transform:
-    uppercase;
+  margin-bottom:7px;
+  color:var(--gold);
+  font-size:9px;
+  font-weight:850;
+  letter-spacing:1.6px;
+  text-transform:uppercase;
 }
 
-.meta-item strong {
-  display:block;
-
-  margin-top:
-    5px;
-
-  color:
-    var(--text-soft);
-
-  font-size:
-    12px;
-
-  line-height:
-    1.45;
-}
-
-/* =========================================
-   LEGAL INTRO
-========================================= */
-
-.legal-intro {
-  padding:
-    18px;
-
-  border:
-    1px solid var(--line);
-
-  border-inline-start:
-    3px solid var(--gold);
-
-  border-radius:
-    var(--small-radius);
-
-  background:
-    var(--background);
-}
-
-.legal-intro h2 {
-  margin:
-    10px 0 0;
-
-  color:
-    var(--ivory);
-
-  font-family:
-    var(--heading-font);
-
-  font-size:
-    29px;
-
-  font-weight:
-    800;
-
-  line-height:
-    1.12;
-}
-
-.legal-intro p {
-  margin:
-    15px 0 0;
-
-  color:
-    var(--text-soft);
-
-  font-family:
-    var(--editorial-font);
-
-  font-size:
-    16px;
-
-  line-height:
-    1.72;
-}
-
-.highlight-panel {
-  margin-top:
-    18px;
-
-  padding:
-    18px;
-
-  border:
-    1px solid var(--line-strong);
-
-  border-inline-start:
-    4px solid var(--gold);
-
-  border-radius:
-    13px;
-
-  background:
-    rgba(197,163,107,.09);
-}
-
-.highlight-panel p {
+.overview-item p {
   margin:0;
-
-  color:
-    var(--gold-light);
-
-  font-size:
-    13px;
-
-  line-height:
-    1.78;
+  color:var(--text-soft);
+  font-size:13px;
+  line-height:1.65;
 }
 
-/* =========================================
-   PAGE NAVIGATION
-========================================= */
+/* PAGE NAVIGATION */
 
 .page-navigation {
   padding:18px;
-
-  border:
-    1px solid var(--line);
-
-  border-radius:
-    var(--small-radius);
-
-  background:
-    var(--background);
+  border:1px solid var(--line);
+  border-radius:var(--small-radius);
+  background:var(--background);
 }
 
 .page-navigation h3 {
-  margin:
-    0 0 9px;
-
-  color:
-    var(--gold);
-
-  font-size:
-    10px;
-
-  font-weight:
-    850;
-
-  letter-spacing:
-    1.8px;
-
-  text-transform:
-    uppercase;
+  margin:0 0 9px;
+  color:var(--gold);
+  font-size:10px;
+  font-weight:850;
+  letter-spacing:1.8px;
+  text-transform:uppercase;
 }
 
 .page-navigation a {
   min-height:44px;
-
   display:flex;
-
   align-items:center;
-
   gap:10px;
-
-  padding:
-    10px 0;
-
-  border-bottom:
-    1px solid
-    rgba(197,163,107,.15);
-
-  color:
-    var(--muted);
-
-  font-size:
-    13px;
-
-  line-height:
-    1.4;
+  padding:10px 0;
+  border-bottom:1px solid rgba(197,163,107,.15);
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.4;
 }
 
 .page-navigation a:last-child {
@@ -893,138 +495,66 @@ img {
 
 .page-navigation a::after {
   content:"›";
-
-  margin-inline-start:
-    auto;
-
-  color:
-    var(--gold);
-
-  font-size:
-    20px;
+  margin-inline-start:auto;
+  color:var(--gold);
+  font-size:20px;
 }
 
-/* =========================================
-   LEGAL SECTIONS
-========================================= */
+/* CONTENT SECTIONS */
 
-.legal-section {
-  scroll-margin-top:
-    12px;
+.content-section {
+  scroll-margin-top:12px;
 }
 
-.legal-section +
-.legal-section {
-  margin-top:
-    38px;
+.content-section + .content-section {
+  margin-top:38px;
 }
 
-.legal-number {
+.section-number {
   display:block;
-
-  margin-bottom:
-    10px;
-
-  color:
-    var(--gold);
-
-  font-size:
-    9px;
-
-  font-weight:
-    850;
-
-  letter-spacing:
-    1.7px;
-
-  text-transform:
-    uppercase;
+  margin-bottom:10px;
+  color:var(--gold);
+  font-size:9px;
+  font-weight:850;
+  letter-spacing:1.7px;
+  text-transform:uppercase;
 }
 
-.legal-section h2 {
-  margin:
-    0 0 15px;
-
-  color:
-    var(--gold-light);
-
-  font-family:
-    var(--heading-font);
-
-  font-size:
-    25px;
-
-  font-weight:
-    800;
-
-  line-height:
-    1.18;
+.content-section h2 {
+  margin:0 0 15px;
+  color:var(--gold-light);
+  font-family:var(--heading-font);
+  font-size:27px;
+  font-weight:800;
+  line-height:1.17;
 }
 
-.legal-section p {
-  margin:
-    0 0 17px;
-
-  color:
-    var(--text-soft);
-
-  font-size:
-    14px;
-
-  line-height:
-    1.82;
+.content-section p {
+  margin:0 0 17px;
+  color:var(--text-soft);
+  font-size:15px;
+  line-height:1.82;
 }
 
-.legal-section p:last-child {
+.content-section p:last-child {
   margin-bottom:0;
 }
 
-.legal-section ul {
-  margin:
-    17px 0;
-
-  padding-left:
-    21px;
-
-  color:
-    var(--text-soft);
+.content-section strong {
+  color:var(--ivory);
+  font-weight:750;
 }
 
-.legal-section li {
-  margin-bottom:
-    11px;
-
-  padding-left:
-    3px;
-
-  font-size:
-    14px;
-
-  line-height:
-    1.72;
-}
-
-.legal-section li::marker {
-  color:
-    var(--gold);
-}
-
-.legal-section-dark,
-.legal-section-gold {
+.content-section-dark,
+.content-section-gold {
   margin-right:-18px;
   margin-left:-18px;
-
-  padding:
-    25px 18px;
-
-  border-top:
-    1px solid var(--line);
-
-  border-bottom:
-    1px solid var(--line);
+  padding:25px 18px;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
 }
 
-.legal-section-dark {
+.content-section-dark {
   background:
     radial-gradient(
       circle at 88% 7%,
@@ -1038,103 +568,216 @@ img {
     );
 }
 
-.legal-section-gold {
-  background:
-    linear-gradient(
-      145deg,
-      rgba(197,163,107,.12),
-      rgba(197,163,107,.03)
-    );
-
-  border-color:
-    var(--line-strong);
+.content-section-gold {
+  background:linear-gradient(
+    145deg,
+    rgba(197,163,107,.12),
+    rgba(197,163,107,.03)
+  );
+  border-color:var(--line-strong);
 }
 
-/* =========================================
-   RIGHTS SUMMARY
-========================================= */
+/* IMAGE FEATURE */
 
-.rights-summary {
-  text-align:center;
-
-  padding:
-    28px 20px;
-
+.image-feature {
+  padding:0;
   background:
     radial-gradient(
-      circle at 50% 115%,
-      rgba(197,163,107,.18),
-      transparent 53%
+      circle at 90% 4%,
+      rgba(197,163,107,.13),
+      transparent 38%
     ),
     var(--surface-deep);
 }
 
-.rights-summary h2 {
-  margin:
-    8px 0 0;
-
-  color:
-    var(--ivory);
-
-  font-family:
-    var(--heading-font);
-
-  font-size:
-    27px;
-
-  font-weight:
-    800;
-
-  line-height:
-    1.12;
+.image-feature-header {
+  padding:20px 18px 0;
 }
 
-.rights-summary p {
-  margin:
-    16px auto 0;
-
-  color:
-    var(--text-soft);
-
-  font-family:
-    var(--editorial-font);
-
-  font-size:
-    16px;
-
-  line-height:
-    1.7;
+.image-feature-header h2 {
+  margin:8px 0 0;
+  color:var(--ivory);
+  font-family:var(--heading-font);
+  font-size:28px;
+  font-weight:800;
+  line-height:1.12;
 }
 
-.rights-summary strong {
+.image-grid {
+  display:grid;
+  grid-template-columns:1fr;
+  gap:12px;
+  padding:18px;
+}
+
+.image-card {
+  margin:0;
+  overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:var(--small-radius);
+  background:var(--surface);
+}
+
+.image-frame {
+  position:relative;
+  overflow:hidden;
+  background:var(--surface-soft);
+}
+
+.image-frame::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    to top,
+    rgba(23,23,21,.28),
+    transparent 45%
+  );
+  pointer-events:none;
+}
+
+.image-card img {
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  filter:saturate(.82) contrast(1.04);
+}
+
+.image-card figcaption {
+  padding:18px;
+  color:var(--text-soft);
+  font-size:13px;
+  line-height:1.7;
+}
+
+.image-card figcaption strong {
   display:block;
-
-  margin-top:
-    18px;
-
-  color:
-    var(--gold-light);
-
-  font-family:
-    var(--editorial-font);
-
-  font-size:
-    22px;
-
-  line-height:
-    1.4;
+  margin-bottom:8px;
+  color:var(--gold-light);
+  font-size:10px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
 }
 
-/* =========================================
-   CONTACT
-========================================= */
+.image-disclaimer {
+  margin:0;
+  padding:0 18px 21px;
+  color:var(--muted);
+  font-size:11px;
+  line-height:1.7;
+}
+
+/* SPECIFICATION GRID */
+
+.spec-grid {
+  display:grid;
+  grid-template-columns:1fr;
+  gap:10px;
+  margin-top:22px;
+}
+
+.spec-box {
+  padding:18px;
+  border:1px solid var(--line);
+  border-radius:13px;
+  background:var(--background);
+}
+
+.spec-box::before {
+  content:"";
+  display:block;
+  width:30px;
+  height:2px;
+  margin-bottom:16px;
+  background:var(--gold);
+}
+
+.spec-box h3 {
+  margin:0 0 9px;
+  color:var(--gold-light);
+  font-size:12px;
+  font-weight:850;
+  letter-spacing:1.2px;
+  text-transform:uppercase;
+}
+
+.spec-box p {
+  margin:0;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.75;
+}
+
+/* NOTICE */
+
+.notice {
+  margin-top:22px;
+  padding:18px;
+  border:1px solid var(--line);
+  border-inline-start:4px solid var(--gold);
+  border-radius:13px;
+  background:rgba(197,163,107,.08);
+}
+
+.notice h3 {
+  margin:0 0 9px;
+  color:var(--gold);
+  font-size:10px;
+  font-weight:850;
+  letter-spacing:1.7px;
+  text-transform:uppercase;
+}
+
+.notice p {
+  margin:0;
+  color:var(--text-soft);
+  font-size:13px;
+  line-height:1.75;
+}
+
+/* VIEWING LIST */
+
+.viewing-list {
+  list-style:none;
+  margin:22px 0;
+  padding:0;
+  border-top:1px solid var(--line);
+}
+
+.viewing-list li {
+  position:relative;
+  margin:0;
+  padding:14px 0 14px 34px;
+  border-bottom:1px solid var(--line);
+  color:var(--text-soft);
+  font-size:13px;
+  line-height:1.6;
+}
+
+.viewing-list li::before {
+  content:"✓";
+  position:absolute;
+  top:14px;
+  left:4px;
+  color:var(--gold);
+  font-weight:850;
+}
+
+html[dir="rtl"] .viewing-list li {
+  padding-right:34px;
+  padding-left:0;
+}
+
+html[dir="rtl"] .viewing-list li::before {
+  right:4px;
+  left:auto;
+}
+
+/* CONTACT */
 
 .contact-card {
-  padding:
-    30px 20px;
-
+  padding:30px 20px;
   text-align:center;
-
   background:
     radial-gradient(
       circle at 50% 110%,
@@ -1149,90 +792,49 @@ img {
 }
 
 .contact-card h2 {
-  margin:
-    10px 0 0;
-
-  color:
-    var(--ivory);
-
-  font-family:
-    var(--heading-font);
-
-  font-size:
-    29px;
-
-  font-weight:
-    800;
-
-  line-height:
-    1.12;
+  margin:10px 0 0;
+  color:var(--ivory);
+  font-family:var(--heading-font);
+  font-size:30px;
+  font-weight:800;
+  line-height:1.12;
 }
 
 .contact-card p {
-  margin:
-    16px auto 0;
-
-  color:
-    var(--text-soft);
-
-  font-size:
-    14px;
-
-  line-height:
-    1.75;
+  margin:16px auto 0;
+  color:var(--text-soft);
+  font-size:14px;
+  line-height:1.75;
 }
 
 .contact-card .app-button {
   width:100%;
 }
 
-/* =========================================
-   FINAL ORGANISATION CARD
-========================================= */
+/* APP INFORMATION */
 
 .app-information {
   text-align:center;
 }
 
 .app-information p {
-  margin:
-    14px 0 0;
-
-  color:
-    var(--muted);
-
-  font-size:
-    13px;
-
-  line-height:
-    1.75;
+  margin:14px 0 0;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.75;
 }
 
 .app-motto {
   display:block;
-
-  margin-top:
-    18px;
-
-  color:
-    var(--gold);
-
-  font-size:
-    9px;
-
-  font-weight:
-    850;
-
-  letter-spacing:
-    2px;
-
-  text-transform:
-    uppercase;
+  margin-top:18px;
+  color:var(--gold);
+  font-size:9px;
+  font-weight:850;
+  letter-spacing:2px;
+  text-transform:uppercase;
 }
 
-/* =========================================
-   BOTTOM MOBILE TAP MENU (WITH BACK)
-========================================= */
+/* BOTTOM MOBILE TAP MENU */
 
 .bottom-tab-bar {
   position:fixed;
@@ -1251,13 +853,13 @@ img {
 
 .bottom-tab-inner {
   width:100%;
-  max-width:860px;
+  max-width:760px;
   margin:0 auto;
   display:grid;
   grid-template-columns:repeat(6, minmax(0, 1fr));
   align-items:center;
-  gap:2px;
-  padding:5px 6px;
+  gap:4px;
+  padding:6px 8px;
 }
 
 .bottom-tab-btn {
@@ -1269,7 +871,7 @@ img {
   align-items:center;
   justify-content:center;
   gap:4px;
-  padding:6px 2px;
+  padding:6px 4px;
   border:1px solid transparent;
   border-radius:13px;
   background:transparent;
@@ -1284,9 +886,40 @@ img {
 }
 
 .bottom-tab-btn.is-active {
-  background:rgba(197, 163, 107, 0.18);
-  border-color:rgba(197, 163, 107, 0.32);
+  background:rgba(197, 163, 107, 0.20);
+  border-color:rgba(197, 163, 107, 0.34);
   color:var(--gold);
+}
+
+.bottom-tab-btn.back-tab-btn {
+  width:52px;
+  height:52px;
+  min-width:52px;
+  min-height:52px;
+  margin:0 auto;
+  padding:0;
+  border-radius:50%;
+  border:1px solid var(--gold);
+  background:radial-gradient(circle at 35% 30%, rgba(197, 163, 107, 0.22), rgba(16, 16, 15, 0.95));
+  color:var(--gold);
+  box-shadow:0 4px 14px rgba(0, 0, 0, 0.45);
+  gap:2px;
+}
+
+.bottom-tab-btn.back-tab-btn .bottom-tab-icon {
+  width:18px;
+  height:18px;
+}
+
+.bottom-tab-btn.back-tab-btn .bottom-tab-icon svg {
+  width:17px;
+  height:17px;
+}
+
+.bottom-tab-btn.back-tab-btn .bottom-tab-label {
+  font-size:9.5px;
+  font-weight:800;
+  color:var(--muted);
 }
 
 .bottom-tab-icon {
@@ -1312,81 +945,13 @@ img {
   overflow:hidden;
   text-overflow:ellipsis;
   white-space:nowrap;
-  font-size:10.5px;
+  font-size:11px;
   font-weight:700;
   line-height:1.15;
   color:inherit;
 }
 
-.bottom-back-btn {
-  position:relative;
-  min-width:0;
-  width:52px;
-  height:52px;
-  margin:0 auto;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  gap:2px;
-  padding:4px;
-  border-radius:999px;
-  border:1.5px solid rgba(197, 163, 107, 0.72);
-  background:radial-gradient(circle at 50% 35%, rgba(44, 42, 34, 0.96), rgba(17, 17, 15, 0.99));
-  color:var(--gold);
-  box-shadow:0 0 0 2px rgba(197, 163, 107, 0.14), 0 4px 14px rgba(0, 0, 0, 0.55);
-  cursor:pointer;
-  touch-action:manipulation;
-  transition:transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease;
-}
-
-.bottom-back-btn::before {
-  content:"‹";
-  position:absolute;
-  top:-6px;
-  left:50%;
-  transform:translateX(-50%) rotate(90deg);
-  font-size:11px;
-  line-height:1;
-  color:var(--gold);
-  opacity:0.85;
-  pointer-events:none;
-}
-
-.bottom-back-btn:active {
-  transform:scale(0.93);
-  border-color:var(--gold-light);
-}
-
-.bottom-back-arrow {
-  width:18px;
-  height:18px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-}
-
-.bottom-back-arrow svg {
-  width:17px;
-  height:17px;
-  fill:none;
-  stroke:currentColor;
-  stroke-width:2.1;
-  stroke-linecap:round;
-  stroke-linejoin:round;
-}
-
-.bottom-back-label {
-  font-size:9.5px;
-  font-weight:800;
-  line-height:1;
-  letter-spacing:0.2px;
-  color:var(--gold-light);
-}
-
-/* =========================================
-   DRAWER SHEET (SECTIONS + 21 LANGUAGES)
-========================================= */
+/* DRAWER SHEET (SECTIONS + 21 LANGUAGES) */
 
 .more-drawer-backdrop {
   position:fixed;
@@ -1409,10 +974,10 @@ img {
   position:fixed;
   left:0;
   right:0;
-  bottom:calc(68px + env(safe-area-inset-bottom));
+  bottom:calc(66px + env(safe-area-inset-bottom));
   z-index:945;
   width:100%;
-  max-width:860px;
+  max-width:760px;
   margin:0 auto;
   padding:0 12px 10px;
   transform:translateY(24px);
@@ -1565,9 +1130,7 @@ img {
   color:var(--gold);
 }
 
-/* =========================================
-   CHRISTMAS CAP, WRAPPED LIGHTS, MULTI-SIZE TREES & 2PX SNOWDROPS
-========================================= */
+/* CHRISTMAS CAP, WRAPPED LIGHTS, MULTI-SIZE TREES & 2PX SNOWDROPS */
 
 .xmas-cap-svg {
   position:absolute;
@@ -1744,81 +1307,194 @@ img {
   100% { margin-left:var(--drift, 18px); }
 }
 
-/* =========================================
-   GOOGLE TRANSLATE (OFF-SCREEN & CLEAN)
-========================================= */
+/* FULL GOOGLE TRANSLATE CSS */
+
+html, body {
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  margin-top: 0 !important;
+  transform: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: clip !important;
+}
 
 #google_translate_element {
-  display:block !important;
-  position:fixed !important;
-  top:0 !important;
-  left:-10000px !important;
-  width:1px !important;
-  height:1px !important;
-  max-width:1px !important;
-  max-height:1px !important;
-  overflow:hidden !important;
-  opacity:0.001 !important;
-  pointer-events:none !important;
-  z-index:-1 !important;
+  display: block !important;
+  position: fixed !important;
+  left: -10000px !important;
+  top: 0 !important;
+  width: 1px !important;
+  height: 1px !important;
+  max-width: 1px !important;
+  max-height: 1px !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  z-index: -1 !important;
+}
+
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame,
+.goog-te-gadget,
+.goog-te-gadget-icon,
+.goog-te-gadget-simple,
+.goog-te-menu-value,
+.goog-logo-link,
+.goog-te-balloon-frame,
+#goog-gt-tt,
+.goog-tooltip,
+.goog-tooltip:hover,
+.goog-te-spinner-pos,
+.goog-te-menu-frame,
+.goog-te-menu2,
+.goog-te-menu2-item,
+iframe[src*="translate.google"],
+iframe[src*="translate.googleapis"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  height: 0 !important;
+  max-height: 0 !important;
+  border: 0 !important;
 }
 
 .goog-te-banner-frame,
 iframe.goog-te-banner-frame,
 .goog-te-menu-frame,
+.goog-te-balloon-frame,
+#goog-gt-tt {
+  position: fixed !important;
+  top: -10000px !important;
+  left: -10000px !important;
+  width: 1px !important;
+  overflow: hidden !important;
+}
+
+.goog-text-highlight {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  color: inherit !important;
+}
+
+body > .skiptranslate {
+  display: none !important;
+  position: fixed !important;
+  top: -10000px !important;
+  left: -10000px !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+html.translated-ltr,
+html.translated-rtl,
+html body,
+body.translated-ltr,
+body.translated-rtl {
+  top: 0 !important;
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+#google_translate_element .goog-te-gadget {
+  display: block !important;
+  color: transparent !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+}
+
+#google_translate_element .goog-te-gadget .goog-te-combo {
+  display: block !important;
+  font-size: 14px !important;
+  line-height: normal !important;
+}
+
+.goog-te-menu-frame,
 iframe.goog-te-menu-frame,
 .goog-te-balloon-frame,
 iframe.goog-te-balloon-frame,
-#goog-gt-tt,
-.goog-te-tooltip-container,
-.goog-tooltip,
 .VIpgJd-ZVi9od-ORHb-OEVmcd,
 .VIpgJd-ZVi9od-ORHb,
 .VIpgJd-ZVi9od-ORHb-KE6vqe,
 .VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
-body > .skiptranslate {
-  display:none !important;
-
-  visibility:hidden !important;
-
-  opacity:0 !important;
-
-  pointer-events:none !important;
+.VIpgJd-ZVi9od-l4eHX,
+.VIpgJd-yAWNEb-L7lbkb,
+.VIpgJd-ZVi9od-vH1Gmf,
+.VIpgJd-ZVi9od-xl07Ob,
+.VIpgJd-ZVi9od-SmfZ {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  position: fixed !important;
+  left: -10000px !important;
+  top: -10000px !important;
+  width: 0 !important;
+  height: 0 !important;
+  max-width: 0 !important;
+  max-height: 0 !important;
+  z-index: -9999 !important;
 }
 
-.goog-text-highlight {
-  background:transparent !important;
+.goog-logo-link,
+.goog-te-gadget-icon,
+.goog-te-spinner-pos,
+.goog-te-ftab,
+.goog-te-ftab-link,
+.goog-te-menu2,
+.goog-te-menu2-item {
+  display: none !important;
+  visibility: hidden !important;
+}
 
-  border:0 !important;
-
-  box-shadow:none !important;
-
-  color:inherit !important;
+.goog-te-gadget {
+  color: transparent !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
 }
 
 html,
-html.translated-ltr,
-html.translated-rtl,
 body,
 body.translated-ltr,
 body.translated-rtl {
-  top:0 !important;
-
-  margin-top:0 !important;
-
-  padding-top:0 !important;
+  top: 0 !important;
+  margin-top: 0 !important;
+  padding-top: 0 !important;
 }
 
-/* =========================================
-   RTL
-========================================= */
+body {
+  position: relative !important;
+}
+
+body.translated-ltr,
+body.translated-rtl {
+  top: 0 !important;
+  position: relative !important;
+}
+
+/* RTL */
 
 html[dir="rtl"] body {
   direction:rtl;
-
   text-align:right;
-
   line-height:1.68;
+}
+
+html[dir="rtl"] .section-heading,
+html[dir="rtl"] .section-intro,
+html[dir="rtl"] .hero-description,
+html[dir="rtl"] .content-section,
+html[dir="rtl"] .notice {
+  text-align:right;
 }
 
 html[dir="rtl"] .hero-content {
@@ -1827,7 +1503,6 @@ html[dir="rtl"] .hero-content {
 
 html[dir="rtl"] .hero-logo {
   margin-right:0;
-
   margin-left:auto;
 }
 
@@ -1835,49 +1510,28 @@ html[dir="rtl"] .page-navigation a::after {
   transform:scaleX(-1);
 }
 
-html[dir="rtl"] .legal-section ul {
-  padding-right:21px;
-  padding-left:0;
-}
-
 html[dir="rtl"] .more-section-btn,
 html[dir="rtl"] .more-drawer-item {
   text-align:right;
 }
 
-html[dir="rtl"] .hero-kicker,
 html[dir="rtl"] .section-label,
-html[dir="rtl"] .legal-number {
+html[dir="rtl"] .eyebrow,
+html[dir="rtl"] .hero-kicker,
+html[dir="rtl"] .section-number {
   letter-spacing:.8px;
 }
 
-html[dir="rtl"] .legal-hero h1,
+html[dir="rtl"] .accessibility-hero h1,
 html[dir="rtl"] .section-heading,
-html[dir="rtl"] .legal-section h2 {
+html[dir="rtl"] .content-section h2 {
   letter-spacing:0;
   line-height:1.18;
 }
 
-/* =========================================
-   VERY SMALL MOBILE
-========================================= */
+/* SMALL PHONES */
 
-@media(max-width:380px) {
-  .bottom-tab-label {
-    font-size:9px;
-  }
-
-  .bottom-back-btn {
-    width:44px;
-    height:44px;
-  }
-
-  .bottom-back-label {
-    font-size:8.5px;
-  }
-}
-
-@media(max-width:350px) {
+@media (max-width:350px) {
   :root {
     --page-gap:11px;
   }
@@ -1891,12 +1545,8 @@ html[dir="rtl"] .legal-section h2 {
     padding:15px;
   }
 
-  .legal-hero,
   .hero-content {
-    min-height:min(560px,84svh);
-  }
-
-  .hero-content {
+    min-height:min(570px,84svh);
     padding:22px 16px 20px;
   }
 
@@ -1905,21 +1555,35 @@ html[dir="rtl"] .legal-section h2 {
     margin-bottom:13px;
   }
 
-  .legal-hero h1 {
-    font-size:34px;
+  .accessibility-hero h1 {
+    font-size:35px;
   }
 
   .hero-tagline {
     font-size:18px;
   }
 
-  .legal-section h2 {
-    font-size:22px;
+  .content-section h2 {
+    font-size:23px;
   }
 
-  .legal-section p,
-  .legal-section li {
-    font-size:13px;
+  .content-section p {
+    font-size:14px;
+  }
+
+  .image-card img {
+    height:220px;
+  }
+
+  .bottom-tab-label {
+    font-size:9.5px;
+  }
+
+  .bottom-tab-btn.back-tab-btn {
+    width:46px;
+    height:46px;
+    min-width:46px;
+    min-height:46px;
   }
 
   .more-drawer-sections-grid,
@@ -1935,12 +1599,10 @@ html[dir="rtl"] .legal-section h2 {
   }
 }
 
-/* =========================================
-   LANDSCAPE
-========================================= */
+/* LANDSCAPE */
 
-@media(orientation:landscape) and (max-height:600px) {
-  .legal-hero,
+@media (orientation:landscape) and (max-height:600px) {
+  .accessibility-hero,
   .hero-content {
     min-height:470px;
   }
@@ -1954,7 +1616,7 @@ html[dir="rtl"] .legal-section h2 {
     margin-bottom:11px;
   }
 
-  .legal-hero h1 {
+  .accessibility-hero h1 {
     font-size:clamp(38px,7vw,56px);
   }
 
@@ -1963,11 +1625,9 @@ html[dir="rtl"] .legal-section h2 {
   }
 }
 
-/* =========================================
-   REDUCED MOTION
-========================================= */
+/* REDUCED MOTION */
 
-@media(prefers-reduced-motion:reduce) {
+@media (prefers-reduced-motion:reduce) {
   *,
   *::before,
   *::after {
@@ -1989,18 +1649,14 @@ html[dir="rtl"] .legal-section h2 {
 
 <div
   id="google_translate_element"
-  class="notranslate"
-  translate="no"
   aria-hidden="true"
 ></div>
 
 <main class="app-view">
 
-<!-- ========================================
-     HERO
-========================================= -->
+<!-- HERO -->
 
-<header class="app-card legal-hero" id="home">
+<header class="app-card accessibility-hero" id="home">
 
   <div class="hero-content">
 
@@ -2015,170 +1671,114 @@ html[dir="rtl"] .legal-section h2 {
     </div>
 
     <p class="hero-kicker">
-      <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
-      Official Organisational Notice
+      <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>
+      Official Organisational Policy
     </p>
 
     <h1>
-      Copyright &amp;
-      <span>Intellectual Property</span>
+      Accessibility &amp; Inclusive
+      <span>Participation</span>
     </h1>
 
     <p class="hero-tagline">
-      Ownership. Protection. Authorised Use.
+      Access. Dignity. Participation.
+    </p>
+
+    <div class="hero-meta">
+      <div><strong>DOCUMENT REFERENCE:</strong> AIP/01</div>
+      <div><strong>ISSUING ORGANISATION:</strong> PHRINUSOMYIS™</div>
+      <div><strong>DOCUMENT STATUS:</strong> Official Organisational Policy</div>
+      <div><strong>EFFECTIVE DATE:</strong> 6 December 2026</div>
+    </div>
+
+    <p class="hero-description">
+      Accessibility forms part of the responsible planning, administration and presentation of activities conducted by PHRINUSOMYIS™.
     </p>
 
     <p class="hero-description">
-      PHRINUSOMYIS™ establishes, develops, administers and
-      protects sporting, commercial, creative, production,
-      technological and institutional properties under its
-      organisational identity.
+      The Organisation recognises that individuals may have different mobility, sensory, communication and other access requirements. These requirements shall receive appropriate consideration in the planning and delivery of activities within the Organisation's authority, having regard to individual circumstances, the nature of the activity, safety, operational requirements and applicable law.
+    </p>
+
+    <p class="hero-description">
+      Accessibility extends beyond physical entry. It concerns the ability of individuals to receive information, navigate environments, participate in activities and experience organisational properties with dignity and appropriate consideration.
+    </p>
+
+    <p class="hero-description">
+      PHRINUSOMYIS™ applies these principles across sporting activities, competitions, events, spectator experiences, communications, publications, audiovisual productions and other activities for which the Organisation has relevant responsibility.
+    </p>
+
+    <p class="hero-description">
+      This policy establishes the principles governing the Organisation's approach to accessibility and inclusive participation. Its application shall be determined according to the circumstances of each activity, the authority of the Organisation, the facilities and arrangements available, the responsibilities of other parties and applicable legal requirements.
     </p>
 
     <button
       class="app-button"
       type="button"
-      data-scroll-target="copyright-content"
+      data-scroll-target="accessibility-content"
     >
-      Read Official Notice
+      Explore Policy
     </button>
 
   </div>
 
-  <div
-    class="hero-index notranslate"
-    translate="no"
-    aria-hidden="true"
-  >
-    IP/01
+  <div class="hero-index" aria-hidden="true">
+    AIP/01
   </div>
 
 </header>
 
-<!-- ========================================
-     DOCUMENT STATUS
-========================================= -->
+<!-- OVERVIEW -->
 
-<section class="app-card app-card-dark" id="status-section">
+<section class="app-card app-card-dark" id="overview">
 
   <p class="section-label">
-    Official Organisational Notice
+    Policy Overview
   </p>
 
   <h2 class="section-heading">
-    Copyright &amp; Intellectual Property.
+    Access. Dignity. Participation.
   </h2>
 
-  <div class="legal-meta">
+  <div class="overview-grid">
 
-    <div class="meta-item">
-      <span>Document Reference</span>
-      <strong>IP/01</strong>
+    <div class="overview-item">
+      <span>01 · Principles &amp; Participation</span>
+      <p>
+        Equal consideration, dignity and responsible accessibility across sporting activities, athletes, officials and events.
+      </p>
     </div>
 
-    <div class="meta-item">
-      <span>Issuing Organisation</span>
-      <strong class="notranslate" translate="no">PHRINUSOMYIS™</strong>
+    <div class="overview-item">
+      <span>02 · Audiovisual &amp; Language Access</span>
+      <p>
+        Captions, subtitles, transcripts and multilingual communication across publications, broadcasts and productions.
+      </p>
     </div>
 
-    <div class="meta-item">
-      <span>Document Status</span>
-      <strong>Official Organisational Notice</strong>
-    </div>
-
-    <div class="meta-item">
-      <span>Effective Date</span>
-      <strong>6 December 2026</strong>
+    <div class="overview-item">
+      <span>03 · Venues, Safety &amp; Correspondence</span>
+      <p>
+        Reasonable adjustments, venue coordination, emergency access and official organisational enquiries.
+      </p>
     </div>
 
   </div>
 
 </section>
 
-<!-- ========================================
-     INTRODUCTION
-========================================= -->
+<!-- PAGE NAVIGATION -->
 
 <section
   class="app-card"
-  id="copyright-content"
+  id="accessibility-content"
 >
 
-  <div class="legal-intro">
-
-    <span class="section-label">
-      Institutional Scope
-    </span>
-
-    <h2>
-      Ownership, protection, administration and authorised use.
-    </h2>
-
-    <p>
-      PHRINUSOMYIS™ establishes, develops, administers and
-      protects sporting, commercial, creative, production,
-      technological and institutional properties under its
-      organisational identity.
-    </p>
-
-    <p>
-      The PHRINUSOMYIS™ name and identity, together with the
-      Organisation's marks, sporting properties, competition
-      and event identities, production works, publications,
-      designs, digital properties, original materials and
-      associated intellectual property, form part of its
-      institutional and commercial interests.
-    </p>
-
-    <p>
-      This notice establishes the Organisation's position
-      concerning the ownership, protection, administration and
-      authorised use of those interests. It applies to
-      intellectual property owned by PHRINUSOMYIS™ and to
-      rights acquired, assigned, commissioned, licensed or
-      otherwise lawfully placed under its control.
-    </p>
-
-    <p>
-      Publication, disclosure, distribution, transmission,
-      sale, exhibition or other public availability of a
-      protected property does not, by itself, grant any right
-      to reproduce, adapt, register, distribute, license,
-      broadcast, commercially exploit or otherwise use that
-      property.
-    </p>
-
-    <p>
-      No right, title, licence, authority or permission shall
-      arise except by operation of law or by the express
-      authority of the relevant rights holder.
-    </p>
-
-  </div>
-
-  <div class="highlight-panel">
-
-    <p>
-      All rights belonging to PHRINUSOMYIS™ or lawfully under
-      its control and not expressly granted are reserved.
-    </p>
-
-  </div>
-
-</section>
-
-<!-- ========================================
-     NAVIGATION
-========================================= -->
-
-<section class="app-card app-card-dark" id="contents-section">
-
   <p class="section-label">
-    Inside This Notice
+    Inside Accessibility &amp; Inclusive Participation
   </p>
 
   <h2 class="section-heading">
-    Sections 01 through 15.
+    Explore policy sections and enquiries.
   </h2>
 
   <div class="page-navigation">
@@ -2187,67 +1787,59 @@ html[dir="rtl"] .legal-section h2 {
       On This Page
     </h3>
 
-    <a href="#section-01">
-      01 · Intellectual Property
+    <a href="#sec-01">
+      01 · Organisational Principles
     </a>
 
-    <a href="#section-02">
-      02 · Organisational Name, Marks and Identity
+    <a href="#sec-02">
+      02 · Sporting Participation
     </a>
 
-    <a href="#section-03">
-      03 · Sporting Properties and ZEAVIQ SPORTS™
+    <a href="#sec-03">
+      03 · Competitions and Events
     </a>
 
-    <a href="#section-04">
-      04 · Competitions and Flagship Events
+    <a href="#sec-04">
+      04 · Accessible Spectator Experience
     </a>
 
-    <a href="#section-05">
-      05 · Studio, Film and Production Works
+    <a href="#sec-05">
+      05 · Communication and Information
     </a>
 
-    <a href="#section-06">
-      06 · Commercial and Merchandising Properties
+    <a href="#sec-06">
+      06 · Audiovisual Accessibility
     </a>
 
-    <a href="#section-07">
-      07 · Product, Fragrance and Design Properties
+    <a href="#sec-07">
+      07 · International and Language Access
     </a>
 
-    <a href="#section-08">
-      08 · News, Magazines and Publications
+    <a href="#sec-08">
+      08 · Accessibility in Productions and Publications
     </a>
 
-    <a href="#section-09">
-      09 · Software and Digital Technology
+    <a href="#sec-09">
+      09 · Reasonable Adjustments and Individual Requirements
     </a>
 
-    <a href="#section-10">
-      10 · Photography, Audiovisual and Creative Works
+    <a href="#sec-10">
+      10 · Host Venues and External Partners
     </a>
 
-    <a href="#section-11">
-      11 · Licensing and Authorisation
+    <a href="#sec-11">
+      11 · Safety, Emergency and Operational Access
     </a>
 
-    <a href="#section-12">
-      12 · Third-Party Rights
+    <a href="#sec-12">
+      12 · Accessibility Enquiries, Requests and Feedback
     </a>
 
-    <a href="#section-13">
-      13 · Protection and Enforcement
+    <a href="#sec-13">
+      13 · Administration, Application and Review
     </a>
 
-    <a href="#section-14">
-      14 · Reservation of Rights
-    </a>
-
-    <a href="#section-15">
-      15 · Administration and Amendment
-    </a>
-
-    <a href="#rights-summary">
+    <a href="#final-declaration">
       Final Declaration
     </a>
 
@@ -2259,63 +1851,50 @@ html[dir="rtl"] .legal-section h2 {
 
 </section>
 
-<!-- ========================================
-     COMPLETE LEGAL NOTICE
-========================================= -->
+<!-- SECTIONS 01 TO 05 -->
 
-<article class="app-card" id="notice-article">
+<article class="app-card" id="commitment-article">
 
 <!-- 01 -->
 
 <section
-  class="legal-section"
-  id="section-01"
+  class="content-section"
+  id="sec-01"
 >
 
-  <span class="legal-number">
-    Section 01
+  <span class="section-number">
+    01 · Organisational Principles
   </span>
 
   <h2>
-    Intellectual Property
+    Access, Dignity and Equal Consideration
   </h2>
 
   <p>
-    The intellectual property interests of PHRINUSOMYIS™
-    encompass rights recognised under applicable law in
-    connection with the Organisation's sporting, institutional,
-    creative, technological and commercial activities.
+    PHRINUSOMYIS™ recognises dignity, independence, equal consideration and meaningful access as central principles in its approach to accessibility.
   </p>
 
   <p>
-    Such interests include copyright, trademarks, service
-    marks, trade names, designs, competition and event
-    identities, audiovisual works, publications, software,
-    digital properties, creative works, commercial identities
-    and other rights capable of legal protection.
+    The Organisation's approach shall be guided by:
+  </p>
+
+  <ul class="viewing-list">
+    <li>Respect for individual dignity and independence.</li>
+    <li>Equal consideration in access to organisational activities.</li>
+    <li>Recognition of different mobility, sensory and communication requirements.</li>
+    <li>Appropriate consideration of reasonable adjustments.</li>
+    <li>Identification and reduction of avoidable barriers.</li>
+    <li>Clear communication concerning established accessibility arrangements.</li>
+    <li>Responsible consideration of individual accessibility requirements.</li>
+    <li>Compliance with applicable accessibility, equality and non-discrimination requirements.</li>
+  </ul>
+
+  <p>
+    Equal consideration does not require every person, activity or environment to be treated or operated identically. Accessibility measures may differ according to individual circumstances, the nature of the activity, available facilities, safety requirements and the legal and operational conditions governing delivery.
   </p>
 
   <p>
-    Rights may arise through creation, registration,
-    assignment, acquisition, commission, employment, licence,
-    contractual arrangement or other lawful means.
-  </p>
-
-  <p>
-    PHRINUSOMYIS™ reserves and exercises the rights that it
-    owns or is legally authorised to control. The nature,
-    extent, duration and territorial scope of individual
-    rights shall be determined by applicable law,
-    registration, ownership records, agreements and other
-    governing instruments.
-  </p>
-
-  <p>
-    No publication, communication, announcement, product
-    release, broadcast, exhibition or public presentation by
-    the Organisation shall constitute an assignment,
-    abandonment, waiver or licence of intellectual property
-    unless expressly established otherwise.
+    PHRINUSOMYIS™ shall administer accessibility matters within its authority in a manner consistent with these principles.
   </p>
 
 </section>
@@ -2323,68 +1902,40 @@ html[dir="rtl"] .legal-section h2 {
 <!-- 02 -->
 
 <section
-  class="legal-section legal-section-dark"
-  id="section-02"
+  class="content-section content-section-dark"
+  id="sec-02"
 >
 
-  <span class="legal-number">
-    Section 02
+  <span class="section-number">
+    02 · Sporting Participation
   </span>
 
   <h2>
-    Organisational Name, Marks and Identity
+    Athletes, Officials and Sporting Personnel
   </h2>
 
   <p>
-    The name PHRINUSOMYIS™, together with the Organisation's
-    logos, marks, symbols, insignia, slogans, visual systems
-    and other distinctive identifiers, constitutes the
-    identity of the Organisation.
+    Accessibility considerations extend to athletes, officials and other sporting personnel participating in activities administered by PHRINUSOMYIS™.
   </p>
 
   <p>
-    The PHRINUSOMYIS™ name is the identity of the
-    Organisation as a whole and is not limited to any
-    individual sporting property, competition, event, product,
-    service or field of activity.
+    Relevant considerations may include access to sporting and operational areas, movement within designated facilities, communication, supporting personnel, equipment requirements and reasonable adjustments directly related to participation.
   </p>
 
   <p>
-    The adoption, registration, reproduction or commercial
-    use of the PHRINUSOMYIS™ name or a protected
-    organisational identifier by another person or entity
-    remains subject to the Organisation's established rights
-    and the laws applicable in the relevant territory.
+    The Organisation recognises that sporting activities may involve distinct physical, sensory, functional, technical and safety requirements.
   </p>
 
   <p>
-    No person or entity may use the PHRINUSOMYIS™ name, an
-    identical or confusingly similar name, or a protected
-    organisational identifier in a manner that infringes the
-    Organisation's rights, unlawfully takes advantage of its
-    identity or creates a false or misleading impression of
-    association with the Organisation.
+    Participation remains governed by the rules applicable to the relevant sporting property or competition, including eligibility provisions, technical regulations, competition requirements and safety standards.
   </p>
 
   <p>
-    No unauthorised use may represent or imply recognition,
-    affiliation, appointment, sponsorship, partnership,
-    licensing, endorsement, approval or other official status
-    in relation to PHRINUSOMYIS™.
+    Where an accessibility requirement affects participation, the matter shall be considered in accordance with the circumstances concerned, the applicable sporting rules, the Organisation's authority and applicable law.
   </p>
 
   <p>
-    An authorised use of the Organisation's name, mark or
-    identity is limited to the purpose and conditions for
-    which that authority was granted. Such permission does not
-    confer ownership of the relevant property or establish
-    rights beyond the terms of the applicable authorisation.
-  </p>
-
-  <p>
-    PHRINUSOMYIS™ reserves and administers its rights in its
-    name, marks and organisational identity in accordance with
-    their legal status in each applicable territory.
+    Accessibility shall be administered consistently with legitimate competition, technical and safety requirements and shall not, by itself, alter sporting eligibility or the rules governing a competition.
   </p>
 
 </section>
@@ -2392,58 +1943,47 @@ html[dir="rtl"] .legal-section h2 {
 <!-- 03 -->
 
 <section
-  class="legal-section"
-  id="section-03"
+  class="content-section"
+  id="sec-03"
 >
 
-  <span class="legal-number">
-    Section 03
+  <span class="section-number">
+    03 · Competitions and Events
   </span>
 
   <h2>
-    Sporting Properties and ZEAVIQ SPORTS™
+    Accessibility in Event Planning and Operations
   </h2>
 
   <p>
-    PHRINUSOMYIS™ establishes, develops and administers
-    sporting properties, including properties operated or
-    developed under ZEAVIQ SPORTS™.
+    Accessibility shall be considered in the planning and administration of competitions, flagship events and other organised activities for which PHRINUSOMYIS™ holds relevant responsibility.
   </p>
 
   <p>
-    These properties may comprise sporting identities,
-    competition identities, rules and official materials,
-    marks, logos, graphics, publications, promotional works,
-    audiovisual materials and associated commercial properties.
+    Depending on the nature and location of an activity, event planning may address:
+  </p>
+
+  <ul class="viewing-list">
+    <li>Routes to and through designated event areas.</li>
+    <li>Entrances and access points.</li>
+    <li>Movement within event facilities.</li>
+    <li>Accessible sanitary facilities.</li>
+    <li>Directional information and signage.</li>
+    <li>Communication of confirmed accessibility arrangements.</li>
+    <li>Assistance procedures within the authority of the organiser.</li>
+    <li>Coordination with venues and service providers responsible for accessible facilities.</li>
+  </ul>
+
+  <p>
+    The accessibility arrangements for an event shall reflect the venue, physical infrastructure, event design, safety requirements, local conditions and responsibilities of the parties involved.
   </p>
 
   <p>
-    Intellectual property arising in connection with a
-    sporting property remains subject to its individual
-    ownership, registration, licensing and contractual
-    arrangements.
+    Where PHRINUSOMYIS™ does not own or operate a venue, facilities and services under the control of the venue remain subject to the responsibilities of the relevant operator as established by law, contract or other governing arrangements.
   </p>
 
   <p>
-    The inclusion or participation of athletes, officials,
-    clubs, teams, creators, commercial partners, broadcasters
-    or other persons or organisations in a PHRINUSOMYIS™
-    sporting activity does not, by itself, transfer their
-    independent intellectual property rights to the
-    Organisation.
-  </p>
-
-  <p>
-    Equally, participation in or association with an activity
-    administered by PHRINUSOMYIS™ does not confer a general
-    right to use the Organisation's protected identities or
-    properties.
-  </p>
-
-  <p>
-    Protected sporting properties may be used only to the
-    extent authorised by their respective rights holders or
-    otherwise permitted by applicable law.
+    Confirmed event-specific accessibility information should be communicated through the appropriate official event channels before attendance wherever practicable.
   </p>
 
 </section>
@@ -2451,53 +1991,47 @@ html[dir="rtl"] .legal-section h2 {
 <!-- 04 -->
 
 <section
-  class="legal-section legal-section-dark"
-  id="section-04"
+  class="content-section content-section-gold"
+  id="sec-04"
 >
 
-  <span class="legal-number">
-    Section 04
+  <span class="section-number">
+    04 · Accessible Spectator Experience
   </span>
 
   <h2>
-    Competitions and Flagship Events
+    Attendance, Viewing and Engagement
   </h2>
 
   <p>
-    Competitions and flagship events administered by
-    PHRINUSOMYIS™ may possess distinct names, identities,
-    marks, insignia, visual systems, official materials,
-    original productions and associated commercial properties.
+    PHRINUSOMYIS™ recognises that spectators may have different requirements when attending, navigating and experiencing a competition or organised event.
   </p>
 
   <p>
-    Rights associated with those properties may extend, where
-    legally applicable, to official event identities, marks,
-    graphics, artwork, publications, promotional campaigns,
-    audiovisual productions, recordings and other original
-    works created for or in connection with an event.
+    Depending on the event and venue, spectator accessibility arrangements may include:
+  </p>
+
+  <ul class="viewing-list">
+    <li>Wheelchair-accessible spectator positions.</li>
+    <li>Seating with reduced physical access barriers.</li>
+    <li>Companion or support arrangements.</li>
+    <li>Accessible routes connecting entrances, seating and essential facilities.</li>
+    <li>Appropriate viewing arrangements.</li>
+    <li>Assistance arrangements.</li>
+    <li>Consideration of sensory access requirements.</li>
+    <li>Accessible information concerning attendance and venue arrangements.</li>
+  </ul>
+
+  <p>
+    The specific facilities, ticketing arrangements, eligibility requirements and support provisions available at an event shall be determined by the arrangements established for that event and venue.
   </p>
 
   <p>
-    The announcement, promotion, staging, broadcast or public
-    presentation of a competition or event does not place its
-    protected properties in the public domain or constitute a
-    relinquishment of any applicable intellectual property
-    right.
+    Accessibility information should identify confirmed facilities and applicable conditions with sufficient clarity to support informed attendance.
   </p>
 
   <p>
-    Access to an event, accreditation, participation,
-    commercial involvement or receipt of official materials
-    does not independently confer a licence to exploit a
-    protected competition or event property.
-  </p>
-
-  <p>
-    Commercial reproduction, adaptation, registration,
-    distribution or exploitation of protected event properties
-    requires the appropriate rights or authorisation except to
-    the extent otherwise permitted by law.
+    No facility, service or accommodation shall be represented as available unless its provision has been established or confirmed by the responsible party.
   </p>
 
 </section>
@@ -2505,167 +2039,260 @@ html[dir="rtl"] .legal-section h2 {
 <!-- 05 -->
 
 <section
-  class="legal-section legal-section-gold"
-  id="section-05"
+  class="content-section"
+  id="sec-05"
 >
 
-  <span class="legal-number">
-    Section 05
+  <span class="section-number">
+    05 · Communication and Information
   </span>
 
   <h2>
-    Studio, Film and Production Works
+    Accessible Organisational Communication
   </h2>
 
   <p>
-    PHRINUSOMYIS™ may create, commission, finance, produce,
-    co-produce, acquire, license, distribute or otherwise
-    participate in films, documentaries, programmes and other
-    audiovisual or creative productions.
+    PHRINUSOMYIS™ recognises accessible communication as an important part of enabling people to understand and engage with its activities.
   </p>
 
   <p>
-    Production properties may include scripts, screenplays,
-    treatments, recordings, cinematographic works,
-    photography, artwork, graphics, animation, sound
-    materials, production designs and other original elements.
+    Organisational communication may include official publications, announcements, competition materials, event information, safety information, audiovisual productions and other authorised communications.
   </p>
 
   <p>
-    Rights associated with individual productions may include
-    copyright and related rights together with contractual,
-    licensing, distribution, performance and other legally
-    recognised interests.
+    The Organisation shall give appropriate consideration to:
+  </p>
+
+  <ul class="viewing-list">
+    <li>Clear and understandable written information.</li>
+    <li>Consistent presentation of essential information.</li>
+    <li>Accessible presentation of important announcements.</li>
+    <li>Alternative formats where appropriate and available.</li>
+    <li>Appropriate terminology.</li>
+    <li>Different communication requirements among intended audiences.</li>
+    <li>Accurate description of established accessibility arrangements.</li>
+  </ul>
+
+  <p>
+    Information concerning an activity shall distinguish, where necessary, between confirmed provisions, arrangements subject to specific conditions or availability, and facilities that are not provided.
   </p>
 
   <p>
-    Ownership and exploitation rights shall be determined by
-    the agreements, assignments, licences and laws applicable
-    to each production.
-  </p>
-
-  <p>
-    Participation by an actor, presenter, writer, director,
-    producer, composer, photographer, designer, performer,
-    production company or other contributor does not, by
-    itself, determine ownership of a production or transfer
-    rights beyond those established by law or agreement.
-  </p>
-
-  <p>
-    The Organisation shall not claim ownership of
-    independently held rights solely because protected
-    third-party material appears within an authorised
-    PHRINUSOMYIS™ production.
+    PHRINUSOMYIS™ shall seek to ensure that official information concerning accessibility accurately reflects the arrangements established for the relevant activity.
   </p>
 
 </section>
 
+</article>
+
+<!-- IMAGE FEATURE -->
+
+<section
+  class="app-card image-feature"
+  id="media-feature"
+  aria-label="Accessible viewing examples"
+>
+
+  <div class="image-feature-header">
+
+    <span class="section-label">
+      Communication &amp; Participation
+    </span>
+
+    <h2>
+      Accessible Viewing Experiences
+    </h2>
+
+  </div>
+
+  <div class="image-grid">
+
+    <figure class="image-card">
+
+      <div class="image-frame">
+
+        <img
+          src="https://www.phrinusomyis.com/PHRINUSOMYIS-Inclusive-Communication.jpg"
+          alt="PHRINUSOMYIS inclusive communication"
+          loading="lazy"
+        >
+
+      </div>
+
+      <figcaption>
+
+        <strong>
+          Accessible Digital Experiences
+        </strong>
+
+        Information and media should be presented with
+        different audience needs in mind.
+
+      </figcaption>
+
+    </figure>
+
+    <figure class="image-card">
+
+      <div class="image-frame">
+
+        <img
+          src="https://www.phrinusomyis.com/PHRINUSOMYIS-THE-BIG-STORY-Edition001.jpg"
+          alt="PHRINUSOMYIS The Big Story Magazine Edition 001"
+          loading="lazy"
+        >
+
+      </div>
+
+      <figcaption>
+
+        <strong>
+          Inclusive Communication
+        </strong>
+
+        Clear communication helps audiences engage with
+        information across different environments.
+
+      </figcaption>
+
+    </figure>
+
+  </div>
+
+  <p class="image-disclaimer">
+    These photographs illustrate human-centred communication.
+    They are illustrative images and do not represent a
+    specific PHRINUSOMYIS™ event or production.
+  </p>
+
+</section>
+
+<!-- SECTIONS 06 TO 13 & FINAL DECLARATION -->
+
+<article class="app-card" id="details-article">
+
 <!-- 06 -->
 
 <section
-  class="legal-section"
-  id="section-06"
+  class="content-section content-section-dark"
+  id="sec-06"
 >
 
-  <span class="legal-number">
-    Section 06
+  <span class="section-number">
+    06 · Audiovisual Accessibility
   </span>
 
   <h2>
-    Commercial and Merchandising Properties
+    Captions, Subtitles, Transcripts and Related Access
   </h2>
 
   <p>
-    PHRINUSOMYIS™ may develop, commission, acquire, license
-    and administer merchandise and other commercial properties
-    associated with its activities.
+    PHRINUSOMYIS™ recognises the importance of accessible presentation in audiovisual and audio communications.
   </p>
 
   <p>
-    Such properties may include product identities, marks,
-    labels, packaging, artwork, graphics, promotional
-    materials and distinctive commercial presentations.
+    According to the nature of the production, intended audience, distribution arrangements and available resources, accessibility measures may include captions, subtitles, transcripts, translation and other suitable means of presenting spoken or relevant audio information.
   </p>
 
-  <p>
-    The manufacture, reproduction, distribution, marketing or
-    sale of goods bearing protected PHRINUSOMYIS™ properties
-    requires the rights and authorisations applicable to that
-    use.
-  </p>
+  <div class="spec-grid">
 
-  <p>
-    A manufacturer, distributor, retailer, supplier, sponsor,
-    licensee or other commercial party receives only the rights
-    expressly granted under the governing agreement or
-    authority.
-  </p>
+    <div class="spec-box">
 
-  <p>
-    A commercial relationship with PHRINUSOMYIS™ shall not be
-    interpreted as transferring ownership of the
-    Organisation's intellectual property or granting any right
-    beyond the scope of the applicable arrangement.
-  </p>
+      <h3>
+        Captions
+      </h3>
 
-  <p>
-    The termination or expiry of an authorisation shall be
-    governed by its terms and applicable law, including any
-    provisions governing continued use, existing materials or
-    remaining commercial obligations.
-  </p>
+      <p>
+        Captions provide a written representation of dialogue and may also identify speakers and relevant non-speech sounds, including music and sound effects.
+      </p>
+
+    </div>
+
+    <div class="spec-box">
+
+      <h3>
+        Subtitles
+      </h3>
+
+      <p>
+        Subtitles present spoken dialogue in written form. They may include translated dialogue where an appropriate translation is available.
+      </p>
+
+    </div>
+
+    <div class="spec-box">
+
+      <h3>
+        Transcripts
+      </h3>
+
+      <p>
+        Transcripts provide a written version of spoken material and may be made available for suitable audio or audiovisual productions.
+      </p>
+
+    </div>
+
+    <div class="spec-box">
+
+      <h3>
+        Language Availability
+      </h3>
+
+      <p>
+        The accessibility features available for an individual production shall be determined by the production and distribution arrangements applicable to that material.
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="notice">
+
+    <h3>
+      Third-Party Distribution &amp; Availability
+    </h3>
+
+    <p>
+      Where content is distributed through an independent broadcaster, media platform, production partner or other third-party service, accessibility features controlled by that provider remain subject to its facilities, technical capabilities and responsibilities. Information concerning available accessibility features should accurately reflect what has been established for the relevant production.
+    </p>
+
+  </div>
 
 </section>
 
 <!-- 07 -->
 
 <section
-  class="legal-section legal-section-dark"
-  id="section-07"
+  class="content-section"
+  id="sec-07"
 >
 
-  <span class="legal-number">
-    Section 07
+  <span class="section-number">
+    07 · International and Language Access
   </span>
 
   <h2>
-    Product, Fragrance and Design Properties
+    Communication Across Language Communities
   </h2>
 
   <p>
-    Product, fragrance and design properties associated with
-    PHRINUSOMYIS™ may include product names, marks,
-    packaging, containers, bottle designs, labels, artwork,
-    visual identities, industrial designs and other
-    distinctive creative or commercial elements.
+    PHRINUSOMYIS™ operates with an international outlook and recognises that its audiences may engage with organisational activities through different languages and communication environments.
   </p>
 
   <p>
-    Protection may arise, according to the nature of the
-    property and applicable law, through copyright,
-    trademarks, design rights, trade dress, confidentiality,
-    contract or other recognised rights.
+    Where relevant to an activity, the Organisation may provide or arrange translated information, multilingual materials, subtitles, interpretation or other language-support measures.
   </p>
 
   <p>
-    The development, manufacture, release, sale, exhibition
-    or distribution of a product does not, by itself, abandon
-    or transfer intellectual property associated with that
-    product.
+    Language availability shall be determined according to the activity concerned, the intended audience, the nature and importance of the information and the translation or interpretation arrangements established for that activity.
   </p>
 
   <p>
-    Where product development involves an external designer,
-    manufacturer, laboratory, supplier or commercial partner,
-    ownership and permitted use shall be determined by the
-    applicable agreement and law.
+    A translation, subtitle track, multilingual publication or interpretation service shall be represented as available only where it has been provided or confirmed.
   </p>
 
   <p>
-    PHRINUSOMYIS™ reserves all rights that it owns or is
-    lawfully authorised to exercise in connection with its
-    product, fragrance and design properties.
+    Where translated material concerns official competition rules, legal information, safety instructions or another governing document, the authoritative version shall be identified or determined according to the applicable official arrangement.
   </p>
 
 </section>
@@ -2673,56 +2300,41 @@ html[dir="rtl"] .legal-section h2 {
 <!-- 08 -->
 
 <section
-  class="legal-section"
-  id="section-08"
+  class="content-section content-section-dark"
+  id="sec-08"
 >
 
-  <span class="legal-number">
-    Section 08
+  <span class="section-number">
+    08 · Accessibility in Productions and Publications
   </span>
 
   <h2>
-    News, Magazines and Publications
+    Creative and Editorial Consideration
   </h2>
 
   <p>
-    PHRINUSOMYIS™ may create, commission, publish and
-    distribute news, magazines, reports, editorial works and
-    other publications.
+    Accessibility shall be considered, as appropriate to the format and intended use, in the development and presentation of PHRINUSOMYIS™ publications, films, documentaries, programmes, recordings and other creative works.
   </p>
 
   <p>
-    Publication properties may include names, mastheads,
-    titles, articles, photography, illustrations, covers,
-    layouts, artwork, graphics, editorial materials and
-    associated visual identities.
+    Relevant considerations may include:
+  </p>
+
+  <ul class="viewing-list">
+    <li>Caption and subtitle provision.</li>
+    <li>Readable presentation of essential information.</li>
+    <li>Appropriate treatment of relevant visual and audio information.</li>
+    <li>Alternative textual information where suitable.</li>
+    <li>Accessibility considerations during production and editorial planning.</li>
+    <li>Accurate communication of available accessibility features.</li>
+  </ul>
+
+  <p>
+    The measures appropriate to an individual work shall reflect its format, purpose, audience, production requirements and method of distribution.
   </p>
 
   <p>
-    Original material owned by or lawfully controlled by
-    PHRINUSOMYIS™ remains subject to the applicable
-    intellectual property rights.
-  </p>
-
-  <p>
-    Reproduction, republication, adaptation, redistribution
-    or commercial exploitation of protected publication
-    materials requires the applicable permission except where
-    the proposed use is otherwise permitted by law.
-  </p>
-
-  <p>
-    The inclusion of material supplied by a journalist,
-    photographer, illustrator, agency, contributor, publisher
-    or other third party does not, by itself, transfer
-    ownership of that material to PHRINUSOMYIS™.
-  </p>
-
-  <p>
-    Authorship, copyright, licensing and attribution
-    requirements applicable to third-party contributions remain
-    governed by their respective legal and contractual
-    arrangements.
+    Where a production or publication involves independent broadcasters, publishers, distributors, production companies or other rights holders, accessibility responsibilities shall be determined according to the authority of the parties, applicable agreements and governing requirements.
   </p>
 
 </section>
@@ -2730,57 +2342,40 @@ html[dir="rtl"] .legal-section h2 {
 <!-- 09 -->
 
 <section
-  class="legal-section legal-section-dark"
-  id="section-09"
+  class="content-section"
+  id="sec-09"
 >
 
-  <span class="legal-number">
-    Section 09
+  <span class="section-number">
+    09 · Reasonable Adjustments and Individual Requirements
   </span>
 
   <h2>
-    Software and Digital Technology
+    Individual Consideration
   </h2>
 
   <p>
-    Software and digital properties developed, commissioned,
-    acquired, licensed or administered by PHRINUSOMYIS™ may
-    include software systems, source code, object code,
-    interfaces, graphical elements, documentation, databases,
-    digital products and related technological materials.
+    PHRINUSOMYIS™ recognises that general accessibility arrangements may not address the circumstances of every individual.
   </p>
 
   <p>
-    PHRINUSOMYIS™ reserves the intellectual property rights
-    that it owns or is authorised to exercise in relation to
-    such properties.
+    Requests for reasonable adjustments relating to an activity within the Organisation's responsibility shall be considered according to the circumstances concerned, the nature of the request, available facilities, operational requirements, safety considerations and applicable law.
   </p>
 
   <p>
-    Original software code, documentation, graphical works and
-    other eligible materials may be protected in accordance
-    with applicable law. Product names, marks, logos and
-    other distinctive identities may be separately protected
-    where applicable.
+    A request may concern sporting participation, event attendance, communication, physical access or another matter directly connected with an organisational activity.
   </p>
 
   <p>
-    Third-party software, open-source components, libraries,
-    frameworks, technologies and other licensed materials
-    remain subject to their respective ownership and licence
-    conditions.
+    Consideration of an individual request shall take account of both the requirement identified and the authority of PHRINUSOMYIS™ over the activity, facility, service or arrangement concerned.
   </p>
 
   <p>
-    Incorporation of third-party technology into, or
-    interoperability with, a PHRINUSOMYIS™ product does not
-    transfer ownership of that technology to the
-    Organisation.
+    Where responsibility rests with a venue operator, broadcaster, ticketing provider, event partner or other independent party, the matter may need to be directed to the party responsible.
   </p>
 
   <p>
-    Nothing in this notice overrides a licence governing
-    third-party or open-source software.
+    Submission of a request does not, by itself, establish entitlement to a particular arrangement or confirm that the requested measure can be provided. Each request shall be considered according to the applicable circumstances and requirements.
   </p>
 
 </section>
@@ -2788,49 +2383,40 @@ html[dir="rtl"] .legal-section h2 {
 <!-- 10 -->
 
 <section
-  class="legal-section"
-  id="section-10"
+  class="content-section content-section-gold"
+  id="sec-10"
 >
 
-  <span class="legal-number">
-    Section 10
+  <span class="section-number">
+    10 · Host Venues and External Partners
   </span>
 
   <h2>
-    Photography, Audiovisual and Creative Works
+    Responsibility and Coordination
   </h2>
 
   <p>
-    Photographs, films, videos, recordings, animations,
-    illustrations, graphics, sound recordings, artwork and
-    other original creative materials may form part of the
-    activities and properties of PHRINUSOMYIS™.
+    PHRINUSOMYIS™ recognises that the accessibility of an organisational activity may depend in part on facilities, services and operational arrangements controlled by independent parties.
   </p>
 
   <p>
-    Where the applicable rights are owned by or lawfully
-    controlled by the Organisation, reproduction, adaptation,
-    publication, distribution, broadcasting and commercial
-    exploitation remain subject to those rights.
+    These parties may include host venues, stadium operators, event contractors, transport providers, broadcasters, ticketing providers, production partners and other service providers.
   </p>
 
   <p>
-    Where a work belongs to an independent photographer,
-    filmmaker, artist, author, performer, producer, agency or
-    other creator or rights holder, those independent rights
-    remain recognised according to applicable law and
-    agreement.
+    Each party remains responsible for accessibility matters falling within its authority and for obligations imposed upon it by applicable law, contract or other governing arrangements.
   </p>
 
   <p>
-    Commission, accreditation, access, publication or display
-    does not alone determine ownership of a creative work.
+    PHRINUSOMYIS™ shall address accessibility matters falling within its own authority and, where appropriate, coordinate with relevant parties concerning arrangements affecting the delivery of an organisational activity.
   </p>
 
   <p>
-    The public availability of a photograph, recording or
-    other work does not constitute unrestricted permission for
-    its reproduction, alteration or commercial exploitation.
+    The involvement of PHRINUSOMYIS™ in an activity does not transfer to the Organisation the independent legal or operational responsibilities of a venue, provider, partner or other third party.
+  </p>
+
+  <p>
+    Equally, the involvement of an external party does not remove responsibilities that properly remain with PHRINUSOMYIS™.
   </p>
 
 </section>
@@ -2838,55 +2424,46 @@ html[dir="rtl"] .legal-section h2 {
 <!-- 11 -->
 
 <section
-  class="legal-section legal-section-gold"
-  id="section-11"
+  class="content-section"
+  id="sec-11"
 >
 
-  <span class="legal-number">
-    Section 11
+  <span class="section-number">
+    11 · Safety, Emergency and Operational Access
   </span>
 
   <h2>
-    Licensing and Authorisation
+    Safe and Appropriate Arrangements
   </h2>
 
   <p>
-    Rights in property owned by or lawfully controlled by
-    PHRINUSOMYIS™ may be licensed or otherwise authorised in
-    accordance with terms determined by the Organisation or
-    the applicable rights holder.
+    Accessibility and safety shall be considered together in the planning and administration of organisational activities.
   </p>
 
   <p>
-    An authorisation may define the property concerned,
-    permitted purpose, territory, duration, media, platform,
-    manner of presentation, commercial conditions and other
-    limitations or obligations.
+    According to the activity concerned, planning may address:
+  </p>
+
+  <ul class="viewing-list">
+    <li>Accessible emergency information.</li>
+    <li>Emergency routes and evacuation arrangements.</li>
+    <li>Movement through designated areas.</li>
+    <li>Assistance procedures.</li>
+    <li>Clear emergency announcements.</li>
+    <li>Venue-specific requirements.</li>
+    <li>Coordination with responsible venue, safety and emergency personnel.</li>
+  </ul>
+
+  <p>
+    Safety arrangements shall be determined by the nature and location of the activity, applicable requirements, responsible authorities and operational arrangements in force.
   </p>
 
   <p>
-    A licence grants only the rights stated or necessarily
-    arising under its governing terms. It does not transfer
-    ownership unless a transfer is expressly established.
+    Accessibility measures shall be implemented consistently with legitimate safety requirements.
   </p>
 
   <p>
-    Permission granted for one property, territory, purpose,
-    medium or period does not automatically extend to another.
-  </p>
-
-  <p>
-    No approval, affiliation, sponsorship, partnership,
-    appointment, endorsement, representation, licence or
-    other official relationship with PHRINUSOMYIS™ may be
-    inferred merely from a reference to the Organisation,
-    participation in one of its activities or the existence of
-    a separate commercial relationship.
-  </p>
-
-  <p>
-    Any representation of official status must correspond to
-    authority actually granted.
+    No emergency or accessibility arrangement shall be represented as available unless its provision has been established or confirmed by the party responsible for it.
   </p>
 
 </section>
@@ -2894,59 +2471,50 @@ html[dir="rtl"] .legal-section h2 {
 <!-- 12 -->
 
 <section
-  class="legal-section"
-  id="section-12"
+  class="content-section content-section-dark"
+  id="sec-12"
 >
 
-  <span class="legal-number">
-    Section 12
+  <span class="section-number">
+    12 · Accessibility Enquiries, Requests and Feedback
   </span>
 
   <h2>
-    Third-Party Rights
+    Organisational Correspondence
   </h2>
 
   <p>
-    PHRINUSOMYIS™ recognises the intellectual property rights
-    of independent organisations, athletes, creators,
-    photographers, broadcasters, producers, developers,
-    publishers, licensors, commercial partners, institutions
-    and other rights holders.
+    Accessibility-related enquiries, requests and feedback concerning activities within the responsibility of <strong>PHRINUSOMYIS™</strong> may be directed to the Organisation through its official correspondence channels.
   </p>
 
   <p>
-    Third-party names, marks, logos, images, music, footage,
-    publications, software, technologies and other protected
-    properties remain subject to the rights of their
-    respective owners.
+    Correspondence may concern:
+  </p>
+
+  <ul class="viewing-list">
+    <li>Confirmed accessibility arrangements.</li>
+    <li>Event and spectator access.</li>
+    <li>Participation requirements.</li>
+    <li>Captions, subtitles and language resources.</li>
+    <li>Reasonable adjustments.</li>
+    <li>Barriers affecting access or participation.</li>
+    <li>Accessibility arrangements associated with an organisational activity.</li>
+  </ul>
+
+  <p>
+    Correspondence should identify the competition, event, production, publication or other activity concerned and provide sufficient information for the matter to be understood and directed appropriately.
   </p>
 
   <p>
-    Reference to, appearance of or authorised use of a
-    third-party property in connection with PHRINUSOMYIS™ does
-    not, by itself, transfer ownership of that property to
-    the Organisation.
+    Where a matter falls within the responsibility of a venue, service provider, broadcaster, platform or other independent party, PHRINUSOMYIS™ may identify or direct the matter to the appropriate responsible party where practicable.
   </p>
 
   <p>
-    Nor shall such reference, appearance or use
-    independently establish sponsorship, endorsement,
-    affiliation, partnership or another institutional
-    relationship.
+    The Organisation shall consider matters within its authority according to their circumstances, applicable arrangements and legal requirements.
   </p>
 
   <p>
-    PHRINUSOMYIS™ claims no right in third-party property
-    beyond the rights acquired or otherwise available to it
-    under applicable law, licence, agreement or other lawful
-    authority.
-  </p>
-
-  <p>
-    Where the rights of PHRINUSOMYIS™ and those of another
-    rights holder apply to the same activity or production,
-    each remains governed by its respective legal and
-    contractual basis.
+    Feedback concerning accessibility may also inform the Organisation's review of future policies, planning and operational arrangements.
   </p>
 
 </section>
@@ -2954,242 +2522,88 @@ html[dir="rtl"] .legal-section h2 {
 <!-- 13 -->
 
 <section
-  class="legal-section legal-section-dark"
-  id="section-13"
+  class="content-section"
+  id="sec-13"
 >
 
-  <span class="legal-number">
-    Section 13
+  <span class="section-number">
+    13 · Administration, Application and Review
   </span>
 
   <h2>
-    Protection and Enforcement
+    Organisational Responsibility
   </h2>
 
   <p>
-    PHRINUSOMYIS™ reserves the right to protect and enforce
-    intellectual property rights owned by it or lawfully under
-    its control.
+    This policy establishes the general institutional position of PHRINUSOMYIS™ concerning accessibility and inclusive participation across its organisational activities.
   </p>
 
   <p>
-    Where appropriate and in accordance with applicable law,
-    action may be taken in respect of infringement,
-    unauthorised reproduction or registration,
-    misappropriation, counterfeiting, unlawful commercial
-    exploitation or false or misleading representations of
-    affiliation or authority.
+    Its implementation may be supported by competition regulations, event-specific accessibility arrangements, operational procedures, venue requirements, production agreements and other governing documents.
   </p>
 
   <p>
-    Available measures shall be determined according to the
-    rights concerned, applicable law, contractual
-    arrangements and the circumstances of the matter.
+    Individual activities may require separate or additional accessibility provisions according to their nature, location, scale, facilities, audience and operational requirements.
   </p>
 
   <p>
-    The Organisation may require an unauthorised use to cease,
-    exercise contractual rights, pursue available
-    administrative procedures or seek other remedies available
-    to the relevant rights holder.
+    Where a specific regulation, agreement or legally controlling instrument establishes particular accessibility responsibilities or requirements, that instrument shall govern the relevant matter.
   </p>
 
   <p>
-    No failure or delay in exercising a right or remedy
-    shall, by itself, constitute an abandonment of
-    intellectual property or permission for continuing or
-    subsequent use.
+    PHRINUSOMYIS™ may review, revise or replace this policy as its activities, operations, responsibilities and applicable requirements develop.
   </p>
 
   <p>
-    Nothing in this notice constitutes a waiver of any right
-    or remedy available to PHRINUSOMYIS™ or another lawful
-    rights holder.
+    Amendments shall take effect in accordance with the effective date established for the revised policy and any applicable legal requirements.
+  </p>
+
+  <p>
+    The official version in force constitutes the Organisation's current published position on the matters addressed by this policy.
   </p>
 
 </section>
 
-<!-- 14 -->
+<!-- FINAL DECLARATION -->
 
 <section
-  class="legal-section"
-  id="section-14"
+  class="content-section content-section-gold"
+  id="final-declaration"
 >
 
-  <span class="legal-number">
-    Section 14
+  <span class="section-number">
+    Final Declaration
   </span>
 
   <h2>
-    Reservation of Rights
+    Access. Dignity. Equal Consideration. Sporting Participation. Inclusive Events. Responsible Communication.
   </h2>
 
   <p>
-    All intellectual property rights belonging to PHRINUSOMYIS™
-    or lawfully under its control remain reserved except to
-    the extent expressly granted or otherwise provided by
-    applicable law.
+    PHRINUSOMYIS™ regards accessibility as an <strong>integral consideration</strong> in the planning, administration and presentation of its sporting, institutional, creative and commercial activities.
   </p>
 
   <p>
-    No publication, disclosure, exhibition, sale, broadcast,
-    transmission, distribution or other availability of a
-    protected property shall, by itself:
-  </p>
-
-  <ul>
-    <li>
-      transfer ownership;
-    </li>
-
-    <li>
-      create an implied licence;
-    </li>
-
-    <li>
-      authorise registration;
-    </li>
-
-    <li>
-      permit commercial exploitation;
-    </li>
-
-    <li>
-      establish sponsorship, affiliation, endorsement or
-      official status; or
-    </li>
-
-    <li>
-      waive any intellectual property right.
-    </li>
-  </ul>
-
-  <p>
-    An express authorisation operates only within its lawful
-    and agreed scope.
+    Accessibility extends beyond physical entry. It concerns the ability of individuals to receive information, navigate environments, participate in activities and experience organisational properties with dignity and appropriate consideration.
   </p>
 
   <p>
-    Rights belonging to third parties remain reserved to
-    their respective rights holders.
+    The Organisation's approach is guided by respect for individual dignity and independence, recognition of different access requirements, responsible consideration of reasonable adjustments and the reduction of avoidable barriers within its authority.
   </p>
 
   <p>
-    Nothing in this notice expands the rights of
-    PHRINUSOMYIS™ beyond those that the Organisation owns,
-    lawfully controls or is otherwise legally entitled to
-    exercise.
-  </p>
-
-</section>
-
-<!-- 15 -->
-
-<section
-  class="legal-section legal-section-gold"
-  id="section-15"
->
-
-  <span class="legal-number">
-    Section 15
-  </span>
-
-  <h2>
-    Administration and Amendment
-  </h2>
-
-  <p>
-    This notice constitutes the general institutional position
-    of PHRINUSOMYIS™ concerning copyright, intellectual
-    property, authorised use and the administration of
-    protected organisational properties.
+    Accessibility arrangements shall be administered according to the nature and circumstances of each activity, the responsibilities of the parties involved, applicable safety and operational requirements and governing law.
   </p>
 
   <p>
-    Individual properties may additionally be governed by
-    registrations, ownership records, policies, competition
-    rules, production agreements, licences, commercial
-    contracts, terms of use or property-specific notices.
-  </p>
-
-  <p>
-    Where a specific agreement or legally controlling
-    instrument governs a property or authorised use, that
-    instrument determines the rights and obligations arising
-    under it.
-  </p>
-
-  <p>
-    PHRINUSOMYIS™ may revise, replace or update this notice
-    to reflect changes affecting its properties, activities,
-    operations or legal requirements.
-  </p>
-
-  <p>
-    Any amendment shall apply in accordance with its stated
-    effective date and subject to applicable law and existing
-    contractual rights.
-  </p>
-
-  <p>
-    The official version in force constitutes the
-    Organisation's current published statement on the matters
-    addressed by this notice.
+    PHRINUSOMYIS™ shall continue to consider accessibility as its activities, events, productions and organisational responsibilities develop.
   </p>
 
 </section>
 
 </article>
 
-<!-- ========================================
-     FINAL DECLARATION
-========================================= -->
-
-<section class="app-card rights-summary" id="rights-summary">
-
-  <span class="section-label">
-    Final Declaration
-  </span>
-
-  <h2>
-    Protected Identity. Sporting Properties. Competition Properties. Studio Productions. Publications. Technology. Designs. Original Works. Commercial Interests.
-  </h2>
-
-  <p>
-    PHRINUSOMYIS™ maintains its intellectual property as an
-    integral part of the Organisation's institutional,
-    sporting, creative, technological and commercial
-    interests.
-  </p>
-
-  <p>
-    The Organisation reserves and administers its rights
-    through its established ownership, registrations,
-    licences, authorisations and other applicable legal
-    protections.
-  </p>
-
-  <p>
-    No person or entity is authorised to represent,
-    register, reproduce, license, use or commercially exploit
-    a protected PHRINUSOMYIS™ property beyond the rights
-    lawfully held or expressly granted.
-  </p>
-
-  <p>
-    Rights belonging to third parties remain reserved to
-    their respective lawful owners.
-  </p>
-
-  <strong>
-    © PHRINUSOMYIS™. All Rights Reserved.
-  </strong>
-
-</section>
-
-<!-- ========================================
-     OFFICIAL ORGANISATIONAL ENQUIRIES
-========================================= -->
+<!-- OFFICIAL ORGANISATIONAL ENQUIRIES -->
 
 <section
   class="app-card contact-card"
@@ -3197,53 +2611,45 @@ html[dir="rtl"] .legal-section h2 {
 >
 
   <span class="section-label">
-    <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
-    Official Organisational Enquiries
+    OFFICIAL ORGANISATIONAL ENQUIRIES
   </span>
 
   <h2>
-    Corporate and Intellectual Property Affairs
+    Accessibility and Inclusive Participation
   </h2>
 
   <p>
-    Matters concerning intellectual property ownership,
-    trademarks, copyright, licensing, permissions,
-    authorised reproduction, commercial use, production
-    rights, digital properties and other intellectual
-    property matters may be directed to PHRINUSOMYIS™
-    through its official organisational correspondence
-    channels.
+    Matters concerning accessibility arrangements, inclusive participation, event access, spectator requirements, reasonable adjustments, captions, subtitles, language resources and other accessibility matters may be directed to PHRINUSOMYIS™ through its official organisational correspondence channels.
   </p>
 
   <a
     class="app-button"
-    href="https://khyvv.phrinusomyis.com/contact"
-    data-app-link="internal"
+    href="mailto:info@phrinusomyis.com?subject=Accessibility%20and%20Inclusive%20Participation"
+    aria-label="Send an official organisational enquiry regarding Accessibility and Inclusive Participation"
   >
-    Official Contact Page
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="2.5" y="4.5" width="19" height="15" rx="1"></rect>
+      <path d="m3 6 9 7 9-7"></path>
+    </svg>
+
+    Official Organisational Enquiries
+
   </a>
 
 </section>
 
-<!-- ========================================
-     ORGANISATION
-========================================= -->
+<!-- ORGANISATION INFORMATION -->
 
-<section class="app-card app-information" id="organisation-section">
+<section class="app-card app-information" id="org-info">
 
   <p class="section-label">
-    <span class="phrinusomyis-spectrum notranslate" translate="no">PHRINUSOMYIS™</span>
+    <span class="phrinusomyis-spectrum">PHRINUSOMYIS™</span>
   </p>
 
   <h2 class="section-heading">
-    Copyright &amp; Intellectual Property.
+    PHRINUSOMYIS™
   </h2>
-
-  <p>
-    Official organisational notice IP/01 concerning
-    ownership, protection, administration and authorised use
-    of PHRINUSOMYIS™ properties.
-  </p>
 
   <span class="app-motto">
     COMMANDING THE WORLD STAGE™
@@ -3263,36 +2669,68 @@ html[dir="rtl"] .legal-section h2 {
     </div>
 
     <div class="more-drawer-sections-grid" id="drawerSectionsGrid">
-      <button type="button" class="more-section-btn" data-drawer-target="copyright-content">
-        <span>00 · Scope &amp; Overview</span>
+      <button type="button" class="more-section-btn" data-drawer-target="overview">
+        <span>Overview</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="section-01">
-        <span>01 · Intellectual Property</span>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-01">
+        <span>01 · Principles</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="section-02">
-        <span>02 · Name &amp; Identity</span>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-02">
+        <span>02 · Sporting</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="section-03">
-        <span>03 · ZEAVIQ SPORTS™</span>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-03">
+        <span>03 · Competitions</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="section-08">
-        <span>08 · Publications</span>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-04">
+        <span>04 · Spectators</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="section-09">
-        <span>09 · Software &amp; Tech</span>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-05">
+        <span>05 · Communication</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="section-11">
-        <span>11 · Licensing</span>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-06">
+        <span>06 · Audiovisual</span>
         <span class="more-section-chevron">›</span>
       </button>
-      <button type="button" class="more-section-btn" data-drawer-target="section-13">
-        <span>13 · Enforcement</span>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-07">
+        <span>07 · Languages</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-08">
+        <span>08 · Productions</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-09">
+        <span>09 · Adjustments</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-10">
+        <span>10 · Host Venues</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-11">
+        <span>11 · Safety</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-12">
+        <span>12 · Enquiries</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="sec-13">
+        <span>13 · Administration</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="final-declaration">
+        <span>Final Declaration</span>
+        <span class="more-section-chevron">›</span>
+      </button>
+      <button type="button" class="more-section-btn" data-drawer-target="contact">
+        <span>Official Enquiries</span>
         <span class="more-section-chevron">›</span>
       </button>
     </div>
@@ -3315,34 +2753,34 @@ html[dir="rtl"] .legal-section h2 {
       <span class="bottom-tab-label">Home</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="copyright-content" aria-label="Notice">
+    <button type="button" class="bottom-tab-btn" data-tab-target="sec-01" aria-label="Principles">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
           <path d="M12 3 4 6.5V12c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6.5L12 3Z"/>
-          <path d="M9.5 10.5a3 3 0 1 1 0 3"/>
+          <path d="m9.5 12 1.8 1.8 3.4-3.6"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Notice</span>
+      <span class="bottom-tab-label">Principles</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="rights-summary" aria-label="Rights">
+    <button type="button" class="bottom-tab-btn" data-tab-target="sec-06" aria-label="Audiovisual">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
-          <rect x="3" y="11" width="18" height="10" rx="2"/>
-          <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          <rect x="3" y="5" width="18" height="14" rx="2"/>
+          <path d="M7 13h4M13 13h4M7 16h10"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Rights</span>
+      <span class="bottom-tab-label">Audiovisual</span>
     </button>
 
-    <button type="button" class="bottom-tab-btn" data-tab-target="contact" aria-label="Contact">
+    <button type="button" class="bottom-tab-btn" data-tab-target="contact" aria-label="Enquiries">
       <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
           <rect x="2.5" y="4.5" width="19" height="15" rx="2"/>
           <path d="m3 6 9 7 9-7"/>
         </svg>
       </span>
-      <span class="bottom-tab-label">Contact</span>
+      <span class="bottom-tab-label">Enquiries</span>
     </button>
 
     <button type="button" class="bottom-tab-btn" id="moreTabBtn" data-tab-more="true" aria-label="More" aria-expanded="false">
@@ -3356,14 +2794,14 @@ html[dir="rtl"] .legal-section h2 {
       <span class="bottom-tab-label" id="moreTabLabel">More</span>
     </button>
 
-    <button type="button" class="bottom-back-btn" id="bottomBackBtn" aria-label="Back">
-      <span class="bottom-back-arrow" aria-hidden="true">
+    <button type="button" class="bottom-tab-btn back-tab-btn" id="backTabBtn" aria-label="Back">
+      <span class="bottom-tab-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24">
           <path d="M19 12H5"/>
-          <path d="m11 6-6 6 6 6"/>
+          <path d="m12 19-7-7 7-7"/>
         </svg>
       </span>
-      <span class="bottom-back-label" id="bottomBackLabel">Back</span>
+      <span class="bottom-tab-label">Back</span>
     </button>
 
   </div>
@@ -3378,20 +2816,14 @@ html[dir="rtl"] .legal-section h2 {
       "(prefers-reduced-motion: reduce)"
     );
 
-  /* ======================================
-     WITHIN-PAGE SCROLLING
-  ====================================== */
+  /* WITHIN-PAGE SCROLLING */
 
   document
-    .querySelectorAll(
-      "[data-scroll-target]"
-    )
+    .querySelectorAll("[data-scroll-target]")
     .forEach(function (control) {
-
       control.addEventListener(
         "click",
         function () {
-
           const target =
             document.getElementById(
               control.dataset.scrollTarget
@@ -3409,68 +2841,34 @@ html[dir="rtl"] .legal-section h2 {
 
             block:"start"
           });
-
         }
       );
-
     });
 
-  /* ======================================
-     INTERNAL LINKS
-  ====================================== */
-
-  document
-    .querySelectorAll(
-      'a[data-app-link="internal"]'
-    )
-    .forEach(function (link) {
-
-      link.addEventListener(
-        "click",
-        function () {
-
-          try {
-
-            sessionStorage.setItem(
-              "phrinusomyis_last_internal_page",
-              link.href
-            );
-
-          } catch (error) {
-            /* Storage is optional. */
-          }
-
-        }
-      );
-
-    });
-
-  /* ======================================
-     21 LANGUAGES DATA
-  ====================================== */
+  /* 21 LANGUAGES DATA */
 
   const TWENTY_ONE_LANGUAGES = [
-    { code: "en", name: "English", native: "English", menuTitle: "21 LANGUAGES", moreLabel: "More", backLabel: "Back" },
-    { code: "fr", name: "French", native: "Français", menuTitle: "21 LANGUES", moreLabel: "Plus", backLabel: "Retour" },
-    { code: "es", name: "Spanish", native: "Español", menuTitle: "21 IDIOMAS", moreLabel: "Más", backLabel: "Atrás" },
-    { code: "de", name: "German", native: "Deutsch", menuTitle: "21 SPRACHEN", moreLabel: "Mehr", backLabel: "Zurück" },
-    { code: "ar", name: "Arabic", native: "العربية", menuTitle: "21 لغة", moreLabel: "المزيد", backLabel: "رجوع" },
-    { code: "zh-CN", name: "Chinese", native: "简体中文", menuTitle: "21 种语言", moreLabel: "更多", backLabel: "返回" },
-    { code: "ru", name: "Russian", native: "Русский", menuTitle: "21 ЯЗЫК", moreLabel: "Ещё", backLabel: "Назад" },
-    { code: "pt", name: "Portuguese", native: "Português", menuTitle: "21 IDIOMAS", moreLabel: "Mais", backLabel: "Voltar" },
-    { code: "ja", name: "Japanese", native: "日本語", menuTitle: "21言語", moreLabel: "その他", backLabel: "戻る" },
-    { code: "ko", name: "Korean", native: "한국어", menuTitle: "21개 언어", moreLabel: "더보기", backLabel: "뒤로" },
-    { code: "it", name: "Italian", native: "Italiano", menuTitle: "21 LINGUE", moreLabel: "Altro", backLabel: "Indietro" },
-    { code: "nl", name: "Dutch", native: "Nederlands", menuTitle: "21 TALEN", moreLabel: "Meer", backLabel: "Terug" },
-    { code: "tr", name: "Turkish", native: "Türkçe", menuTitle: "21 DİL", moreLabel: "Daha", backLabel: "Geri" },
-    { code: "hi", name: "Hindi", native: "हिन्दी", menuTitle: "21 भाषाएं", moreLabel: "अधिक", backLabel: "पीछे" },
-    { code: "id", name: "Indonesian", native: "Bahasa Indonesia", menuTitle: "21 BAHASA", moreLabel: "Lainnya", backLabel: "Kembali" },
-    { code: "vi", name: "Vietnamese", native: "Tiếng Việt", menuTitle: "21 NGÔN NGỮ", moreLabel: "Thêm", backLabel: "Quay lại" },
-    { code: "th", name: "Thai", native: "ไทย", menuTitle: "21 ภาษา", moreLabel: "เพิ่มเติม", backLabel: "กลับ" },
-    { code: "pl", name: "Polish", native: "Polski", menuTitle: "21 JĘZYKÓW", moreLabel: "Więcej", backLabel: "Wstecz" },
-    { code: "sv", name: "Swedish", native: "Svenska", menuTitle: "21 SPRÅK", moreLabel: "Mer", backLabel: "Tillbaka" },
-    { code: "fi", name: "Finnish", native: "Suomi", menuTitle: "21 KIELTÄ", moreLabel: "Lisää", backLabel: "Takaisin" },
-    { code: "da", name: "Danish", native: "Dansk", menuTitle: "21 SPROG", moreLabel: "Mere", backLabel: "Tilbage" }
+    { code: "en", name: "English", native: "English", menuTitle: "21 LANGUAGES", moreLabel: "More" },
+    { code: "fr", name: "French", native: "Français", menuTitle: "21 LANGUES", moreLabel: "Plus" },
+    { code: "es", name: "Spanish", native: "Español", menuTitle: "21 IDIOMAS", moreLabel: "Más" },
+    { code: "de", name: "German", native: "Deutsch", menuTitle: "21 SPRACHEN", moreLabel: "Mehr" },
+    { code: "ar", name: "Arabic", native: "العربية", menuTitle: "21 لغة", moreLabel: "المزيد" },
+    { code: "zh-CN", name: "Chinese", native: "简体中文", menuTitle: "21 种语言", moreLabel: "更多" },
+    { code: "ru", name: "Russian", native: "Русский", menuTitle: "21 ЯЗЫК", moreLabel: "Ещё" },
+    { code: "pt", name: "Portuguese", native: "Português", menuTitle: "21 IDIOMAS", moreLabel: "Mais" },
+    { code: "ja", name: "Japanese", native: "日本語", menuTitle: "21言語", moreLabel: "その他" },
+    { code: "ko", name: "Korean", native: "한국어", menuTitle: "21개 언어", moreLabel: "더보기" },
+    { code: "it", name: "Italian", native: "Italiano", menuTitle: "21 LINGUE", moreLabel: "Altro" },
+    { code: "nl", name: "Dutch", native: "Nederlands", menuTitle: "21 TALEN", moreLabel: "Meer" },
+    { code: "tr", name: "Turkish", native: "Türkçe", menuTitle: "21 DİL", moreLabel: "Daha" },
+    { code: "hi", name: "Hindi", native: "हिन्दी", menuTitle: "21 भाषाएं", moreLabel: "अधिक" },
+    { code: "id", name: "Indonesian", native: "Bahasa Indonesia", menuTitle: "21 BAHASA", moreLabel: "Lainnya" },
+    { code: "vi", name: "Vietnamese", native: "Tiếng Việt", menuTitle: "21 NGÔN NGỮ", moreLabel: "Thêm" },
+    { code: "th", name: "Thai", native: "ไทย", menuTitle: "21 ภาษา", moreLabel: "เพิ่มเติม" },
+    { code: "pl", name: "Polish", native: "Polski", menuTitle: "21 JĘZYKÓW", moreLabel: "Więcej" },
+    { code: "sv", name: "Swedish", native: "Svenska", menuTitle: "21 SPRÅK", moreLabel: "Mer" },
+    { code: "fi", name: "Finnish", native: "Suomi", menuTitle: "21 KIELTÄ", moreLabel: "Lisää" },
+    { code: "da", name: "Danish", native: "Dansk", menuTitle: "21 SPROG", moreLabel: "Mere" }
   ];
 
   function updateLanguageMenuUI(langCode) {
@@ -3488,11 +2886,6 @@ html[dir="rtl"] .legal-section h2 {
       moreLabelEl.textContent = activeLang.moreLabel;
     }
 
-    const backLabelEl = document.getElementById("bottomBackLabel");
-    if (backLabelEl) {
-      backLabelEl.textContent = activeLang.backLabel;
-    }
-
     const gridEl = document.getElementById("languageMenuGrid");
     if (gridEl) {
       Array.from(gridEl.querySelectorAll(".more-drawer-item")).forEach(function (btn) {
@@ -3503,18 +2896,27 @@ html[dir="rtl"] .legal-section h2 {
     }
   }
 
-  /* ======================================
-     MOBILE BOTTOM TAP NAVIGATION, BACK & DRAWER
-  ====================================== */
+  /* MOBILE BOTTOM TAP NAVIGATION & DRAWER (SECTIONS + 21 LANGUAGES) */
 
   (function initBottomTapMenu() {
     const tabButtons = Array.from(document.querySelectorAll(".bottom-tab-btn[data-tab-target]"));
     const moreBtn = document.getElementById("moreTabBtn");
-    const backBtn = document.getElementById("bottomBackBtn");
+    const backBtn = document.getElementById("backTabBtn");
     const backdrop = document.getElementById("moreDrawerBackdrop");
     const drawer = document.getElementById("moreDrawerSheet");
     const closeBtn = document.getElementById("closeMoreDrawer");
     const gridEl = document.getElementById("languageMenuGrid");
+
+    if (backBtn) {
+      backBtn.addEventListener("click", function () {
+        closeMoreDrawer();
+        if (window.history.length > 1) {
+          window.history.back();
+        } else {
+          window.location.href = "https://www.phrinusomyis.com/";
+        }
+      });
+    }
 
     if (gridEl && !gridEl.children.length) {
       TWENTY_ONE_LANGUAGES.forEach(function (lang) {
@@ -3628,24 +3030,6 @@ html[dir="rtl"] .legal-section h2 {
       });
     }
 
-    if (backBtn) {
-      backBtn.addEventListener("click", function () {
-        if (drawer && drawer.classList.contains("is-open")) {
-          closeMoreDrawer();
-          return;
-        }
-
-        if (window.history.length > 1) {
-          window.history.back();
-        } else {
-          window.scrollTo({
-            top:0,
-            behavior:reducedMotion.matches ? "auto" : "smooth"
-          });
-        }
-      });
-    }
-
     if (closeBtn) {
       closeBtn.addEventListener("click", closeMoreDrawer);
     }
@@ -3660,7 +3044,7 @@ html[dir="rtl"] .legal-section h2 {
       }
     });
 
-    const trackedSections = ["home", "copyright-content", "rights-summary", "contact"];
+    const trackedSections = ["home", "sec-01", "sec-06", "contact"];
     if ("IntersectionObserver" in window) {
       const tabObserver = new IntersectionObserver(function (entries) {
         if (drawer && drawer.classList.contains("is-open")) return;
@@ -3680,9 +3064,7 @@ html[dir="rtl"] .legal-section h2 {
     }
   })();
 
-  /* ======================================
-     CHRISTMAS TREES, WRAPPED LIGHTS, CAPS & 2PX SNOWDROPS
-  ====================================== */
+  /* CHRISTMAS TREES, WRAPPED LIGHTS, CAPS & 2PX SNOWDROPS */
 
   (function initChristmasDecorations() {
     const SVG_NS = "http://www.w3.org/2000/svg";
@@ -3850,13 +3232,13 @@ html[dir="rtl"] .legal-section h2 {
     }
 
     const cardConfigs = [
-      { id:"status-section", trees:[["medium", "phase-a", true, 0.2], ["small", "phase-b", false, 0.8]], left:false },
-      { id:"copyright-content", trees:[["small", "phase-c", false, 0.5], ["big", "phase-a", true, 0.1]], left:true },
-      { id:"contents-section", trees:[["big", "phase-b", false, 0.4], ["small", "phase-a", true, 1.1]], left:false },
-      { id:"notice-article", trees:[["big", "phase-a", true, 0.1], ["medium", "phase-c", false, 0.9]], left:false },
-      { id:"rights-summary", trees:[["medium", "phase-c", false, 0.7], ["small", "phase-a", true, 0.3]], left:true },
-      { id:"contact", trees:[["medium", "phase-b", true, 0.4], ["small", "phase-a", false, 1.0]], left:false },
-      { id:"organisation-section", trees:[["small", "phase-c", false, 0.6], ["big", "phase-a", true, 0.2]], left:true }
+      { id:"overview", trees:[["medium", "phase-a", true, 0.2], ["small", "phase-b", false, 0.8]], left:false },
+      { id:"accessibility-content", trees:[["small", "phase-c", false, 0.5], ["big", "phase-a", true, 0.1]], left:true },
+      { id:"commitment-article", trees:[["big", "phase-b", false, 0.4], ["small", "phase-a", true, 1.1]], left:false },
+      { id:"media-feature", trees:[["medium", "phase-c", true, 0.6], ["small", "phase-b", false, 0.2]], left:false },
+      { id:"details-article", trees:[["big", "phase-a", true, 0.1], ["medium", "phase-c", false, 0.9]], left:false },
+      { id:"contact", trees:[["medium", "phase-b", true, 0.4], ["small", "phase-a", false, 1.0]], left:true },
+      { id:"org-info", trees:[["small", "phase-c", false, 0.7], ["big", "phase-a", true, 0.3]], left:false }
     ];
 
     cardConfigs.forEach(function (cfg) {
@@ -3893,90 +3275,40 @@ html[dir="rtl"] .legal-section h2 {
     }
   })();
 
-  /* ======================================
-     LANGUAGE SYNCHRONISATION & GOOGLE TRANSLATE
-  ====================================== */
+  /* FULL GOOGLE TRANSLATE & LANGUAGE SYNCHRONISATION JAVASCRIPT */
 
-  const parameters =
-    new URLSearchParams(
-      window.location.search
-    );
-
-  const DEFAULT_LANGUAGE =
-    "en";
-
-  const LANGUAGE_COOKIE =
-    "phrinusomyis_lang";
+  const parameters = new URLSearchParams(window.location.search);
+  const DEFAULT_LANGUAGE = "en";
+  const LANGUAGE_COOKIE = "phrinusomyis_lang";
 
   const INCLUDED_LANGUAGES =
-    "en,fr,es,de,ar,zh-CN,ru,pt,ja,ko,it,nl,tr,hi,id,vi,th,pl,sv,fi,da";
+    "fr,es,de,ar,zh-CN,ru,pt,ja,ko,it,nl,tr,hi,id,vi,th,pl,sv,fi,da";
 
-  const SUPPORTED_LANGUAGES =
-    new Set([
-      "en",
-      "fr",
-      "es",
-      "de",
-      "ar",
-      "zh",
-      "zh-cn",
-      "ru",
-      "pt",
-      "ja",
-      "ko",
-      "it",
-      "nl",
-      "tr",
-      "hi",
-      "id",
-      "vi",
-      "th",
-      "pl",
-      "sv",
-      "fi",
-      "da"
-    ]);
+  const SUPPORTED_LANGUAGES = new Set([
+    "en","fr","es","de","ar","zh","zh-cn",
+    "ru","pt","ja","ko","it","nl","tr","hi",
+    "id","vi","th","pl","sv","fi","da"
+  ]);
 
-  const RTL_LANGUAGES =
-    new Set([
-      "ar",
-      "fa",
-      "he",
-      "ur"
-    ]);
+  const RTL_LANGUAGES = new Set(["ar","fa","he","ur"]);
 
   let selectedLanguage = DEFAULT_LANGUAGE;
+  let translateWaitTimer = null;
   let translateAttempts = 0;
-  let translateTimer = null;
 
   function readCookie(name) {
+    const prefix = name + "=";
+    const entry = document.cookie.split("; ").find(function (item) {
+      return item.indexOf(prefix) === 0;
+    });
 
-    const prefix =
-      name + "=";
-
-    const entry =
-      document.cookie
-        .split("; ")
-        .find(function (item) {
-          return item.indexOf(prefix) === 0;
-        });
-
-    if (!entry) {
-      return "";
-    }
+    if (!entry) return "";
 
     try {
-
-      return decodeURIComponent(
-        entry.substring(prefix.length)
-      );
-
+      return decodeURIComponent(entry.substring(prefix.length));
     } catch (error) {
-
       return "";
-
     }
-
   }
 
   function readGoogTransCookie() {
@@ -3987,330 +3319,250 @@ html[dir="rtl"] .legal-section h2 {
   }
 
   function normaliseLanguage(language) {
-
-    const value =
-      String(language || "")
-        .trim()
-        .toLowerCase();
+    const value = String(language || "").trim().toLowerCase();
 
     if (!SUPPORTED_LANGUAGES.has(value)) {
       return DEFAULT_LANGUAGE;
     }
 
-    if (
-      value === "zh" ||
-      value === "zh-cn"
-    ) {
-      return "zh-CN";
-    }
-
+    if (value === "zh" || value === "zh-cn") return "zh-CN";
     return value;
   }
 
-  function getCookieDomains() {
-    const domains = [""];
-    const host = window.location.hostname || "";
-    if (!host) return domains;
+  function clearGoogleTranslateCookies() {
+    const hostname = window.location.hostname || "";
+    const hostnameParts = hostname ? hostname.split(".") : [];
+    const domains = hostname ? [hostname] : [];
 
-    domains.push(host);
-    const parts = host.split(".");
-    if (parts.length > 1) {
-      domains.push("." + parts.slice(-2).join("."));
+    if (hostnameParts.length > 1) {
+      domains.push("." + hostnameParts.slice(-2).join("."));
     }
-    if (host.indexOf("phrinusomyis.com") !== -1) {
-      domains.push(".phrinusomyis.com");
-    }
-    return Array.from(new Set(domains));
-  }
 
-  function setCookieAcrossDomains(name, value, maxAgeSeconds) {
-    const isSecure = window.location.protocol === "https:" ? "; Secure" : "";
-    const ageClause = typeof maxAgeSeconds === "number"
-      ? "; Max-Age=" + maxAgeSeconds
-      : "; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+    const cookieNames = ["googtrans", LANGUAGE_COOKIE];
+    const expiry = "expires=Thu, 01 Jan 1970 00:00:00 GMT";
 
-    getCookieDomains().forEach(function (domain) {
-      const domainClause = domain ? "; Domain=" + domain : "";
+    cookieNames.forEach(function (cookieName) {
       try {
-        document.cookie =
-          name + "=" + encodeURIComponent(value) + "; Path=/" + domainClause + ageClause + "; SameSite=Lax" + isSecure;
+        document.cookie = cookieName + "=; " + expiry + "; path=/";
       } catch (e) {}
+
+      domains.forEach(function (domain) {
+        try {
+          document.cookie = cookieName + "=; " + expiry + "; path=/; domain=" + domain;
+        } catch (e) {}
+      });
     });
   }
 
-  function saveLanguage(language) {
-    setCookieAcrossDomains(LANGUAGE_COOKIE, language, 31536000);
+  function saveLanguageCookies(language) {
+    const maxAge = "; Max-Age=31536000; SameSite=Lax";
+    const host = window.location.hostname || "";
+    const isSecure = window.location.protocol === "https:" ? "; Secure" : "";
+    const domainAttr =
+      host && host.indexOf("phrinusomyis.com") !== -1
+        ? "; Domain=.phrinusomyis.com"
+        : "";
+
+    try {
+      document.cookie =
+        LANGUAGE_COOKIE + "=" + encodeURIComponent(language) + "; Path=/" + domainAttr + maxAge + isSecure;
+    } catch (e) {}
+
+    try {
+      document.cookie =
+        LANGUAGE_COOKIE + "=" + encodeURIComponent(language) + "; Path=/" + maxAge + isSecure;
+    } catch (e) {}
+
     if (language !== DEFAULT_LANGUAGE) {
-      setCookieAcrossDomains("googtrans", "/en/" + language, 31536000);
-    } else {
-      setCookieAcrossDomains("googtrans", "", null);
+      const gtVal = "/en/" + language;
+      try {
+        document.cookie = "googtrans=" + gtVal + "; Path=/" + domainAttr + maxAge + isSecure;
+      } catch (e) {}
+      try {
+        document.cookie = "googtrans=" + gtVal + "; Path=/" + maxAge + isSecure;
+      } catch (e) {}
     }
   }
 
-  function applyDirection(lang) {
-    const baseLanguage =
-      String(lang || DEFAULT_LANGUAGE)
-        .toLowerCase()
-        .split("-")[0];
+  function restorePagePosition() {
+    const htmlEl = document.documentElement;
+    const bodyEl = document.body;
 
-    document.documentElement.lang =
-      lang;
+    if (!htmlEl || !bodyEl) return;
 
-    document.documentElement.dir =
-      RTL_LANGUAGES.has(
-        baseLanguage
-      )
-        ? "rtl"
-        : "ltr";
+    if (htmlEl.style.top !== "0px") {
+      htmlEl.style.setProperty("top", "0px", "important");
+    }
+    if (htmlEl.style.marginTop !== "0px") {
+      htmlEl.style.setProperty("margin-top", "0px", "important");
+    }
+    if (htmlEl.style.paddingTop !== "0px") {
+      htmlEl.style.setProperty("padding-top", "0px", "important");
+    }
+    if (bodyEl.style.top !== "0px") {
+      bodyEl.style.setProperty("top", "0px", "important");
+    }
+    if (bodyEl.style.marginTop !== "0px") {
+      bodyEl.style.setProperty("margin-top", "0px", "important");
+    }
+    if (bodyEl.style.paddingTop !== "0px") {
+      bodyEl.style.setProperty("padding-top", "0px", "important");
+    }
   }
 
-  function applyGoogleLanguage(lang) {
+  function removeGooglePopouts() {
+    const unwantedSelectors = [
+      "iframe.goog-te-banner-frame",
+      ".goog-te-banner-frame",
+      ".goog-te-balloon-frame",
+      "#goog-gt-tt",
+      ".goog-tooltip"
+    ];
 
-    const googleSelect =
-      document.querySelector(
-        "#google_translate_element select.goog-te-combo"
-      );
-
-    if (!googleSelect) {
-      return false;
-    }
-
-    const targetValue = lang === DEFAULT_LANGUAGE ? "en" : lang;
-    const optionExists = Array.from(googleSelect.options || []).some(function (opt) {
-      return opt.value === targetValue;
+    unwantedSelectors.forEach(function (selector) {
+      document.querySelectorAll(selector).forEach(function (element) {
+        if (!element.closest("#google_translate_element")) {
+          element.remove();
+        }
+      });
     });
 
-    if (!optionExists) {
-      return false;
-    }
+    restorePagePosition();
+  }
 
-    googleSelect.value = targetValue;
+  removeGooglePopouts();
 
-    googleSelect.dispatchEvent(
-      new Event(
-        "change",
-        {
-          bubbles:true,
-          cancelable:true
-        }
-      )
-    );
+  if ("MutationObserver" in window) {
+    const googleInterfaceObserver = new MutationObserver(function () {
+      removeGooglePopouts();
+    });
 
-    window.setTimeout(restoreWebViewPosition, 120);
+    googleInterfaceObserver.observe(document.documentElement, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["style", "class"]
+    });
+  }
+
+  window.addEventListener("load", removeGooglePopouts);
+  window.addEventListener("resize", removeGooglePopouts);
+  window.addEventListener("scroll", restorePagePosition);
+
+  function getGoogleSelect() {
+    return document.querySelector("#google_translate_element select.goog-te-combo");
+  }
+
+  function setGoogleLanguage(language) {
+    const googleSelect = getGoogleSelect();
+    if (!googleSelect) return false;
+
+    googleSelect.value = language;
+    if (googleSelect.value !== language) return false;
+
+    googleSelect.dispatchEvent(new Event("change", { bubbles: true }));
+    window.setTimeout(removeGooglePopouts, 150);
     return true;
   }
 
-  function waitForGoogleTranslate(lang) {
-
-    if (
-      translateTimer !== null
-    ) {
-
-      window.clearInterval(
-        translateTimer
-      );
-
+  function waitForGoogleTranslate(language) {
+    if (translateWaitTimer) {
+      window.clearInterval(translateWaitTimer);
     }
 
-    translateAttempts =
-      0;
+    translateAttempts = 0;
 
-    translateTimer =
-      window.setInterval(
-        function () {
+    translateWaitTimer = window.setInterval(function () {
+      translateAttempts++;
 
-          translateAttempts++;
+      if (setGoogleLanguage(language)) {
+        window.clearInterval(translateWaitTimer);
+        translateWaitTimer = null;
+        return;
+      }
 
-          if (
-            applyGoogleLanguage(lang) ||
-            translateAttempts >= 40
-          ) {
+      if (translateAttempts >= 40) {
+        window.clearInterval(translateWaitTimer);
+        translateWaitTimer = null;
+      }
+    }, 500);
+  }
 
-            window.clearInterval(
-              translateTimer
-            );
-
-            translateTimer =
-              null;
-
-          }
-
-        },
-        250
-      );
-
+  function applyDirectionForLang(language) {
+    const baseLang = String(language || DEFAULT_LANGUAGE).toLowerCase().split("-")[0];
+    document.documentElement.lang = language;
+    document.documentElement.dir = RTL_LANGUAGES.has(baseLang) ? "rtl" : "ltr";
   }
 
   function changeWebsiteLanguage(language) {
     const norm = normaliseLanguage(language);
     selectedLanguage = norm;
-    applyDirection(norm);
+    applyDirectionForLang(norm);
     updateLanguageMenuUI(norm);
-    saveLanguage(norm);
 
     if (norm === DEFAULT_LANGUAGE) {
-      const switched = applyGoogleLanguage(DEFAULT_LANGUAGE);
-      if (
-        !switched &&
-        (document.body.classList.contains("translated-ltr") ||
-          document.body.classList.contains("translated-rtl") ||
-          document.documentElement.classList.contains("translated-ltr") ||
-          document.documentElement.classList.contains("translated-rtl"))
-      ) {
+      const wasTranslated =
+        document.cookie.indexOf("googtrans=") !== -1 ||
+        document.body.classList.contains("translated-ltr") ||
+        document.body.classList.contains("translated-rtl") ||
+        document.documentElement.classList.contains("translated-ltr") ||
+        document.documentElement.classList.contains("translated-rtl");
+
+      clearGoogleTranslateCookies();
+
+      if (wasTranslated) {
         window.location.reload();
       }
-      window.setTimeout(restoreWebViewPosition, 120);
       return;
     }
 
-    if (!applyGoogleLanguage(norm)) {
+    saveLanguageCookies(norm);
+
+    if (!setGoogleLanguage(norm)) {
       waitForGoogleTranslate(norm);
     }
   }
 
   window.changeWebsiteLanguage = changeWebsiteLanguage;
 
-  const URL_LANGUAGE =
-    parameters.get("lang");
-
-  const storedLanguage =
-    readCookie(
-      LANGUAGE_COOKIE
-    );
-
-  const googTransLanguage =
-    readGoogTransCookie();
-
-  const requestedLanguage =
-    normaliseLanguage(
-      URL_LANGUAGE ||
-      storedLanguage ||
-      googTransLanguage ||
-      DEFAULT_LANGUAGE
-    );
-
-  selectedLanguage = requestedLanguage;
-
-  saveLanguage(
-    requestedLanguage
-  );
-
-  applyDirection(requestedLanguage);
-  updateLanguageMenuUI(requestedLanguage);
-
-  window.googleTranslateElementInit =
-    function () {
-
-      if (
-        !window.google ||
-        !window.google.translate ||
-        !window.google.translate.TranslateElement
-      ) {
-        return;
-      }
-
-      new window.google.translate.TranslateElement(
-        {
-          pageLanguage:
-            DEFAULT_LANGUAGE,
-
-          includedLanguages:
-            INCLUDED_LANGUAGES,
-
-          autoDisplay:
-            false
-        },
-
-        "google_translate_element"
-      );
-
-      if (
-        selectedLanguage !==
-        DEFAULT_LANGUAGE
-      ) {
-
-        waitForGoogleTranslate(selectedLanguage);
-
-      } else {
-        restoreWebViewPosition();
-      }
-
-    };
-
-  /* ======================================
-     GOOGLE LAYOUT PROTECTION
-  ====================================== */
-
-  function restoreWebViewPosition() {
-
-    document.documentElement.style.setProperty(
-      "top",
-      "0",
-      "important"
-    );
-
-    document.documentElement.style.setProperty(
-      "margin-top",
-      "0",
-      "important"
-    );
-
-    document.documentElement.style.setProperty(
-      "padding-top",
-      "0",
-      "important"
-    );
-
-    document.body.style.setProperty(
-      "top",
-      "0",
-      "important"
-    );
-
-    document.body.style.setProperty(
-      "margin-top",
-      "0",
-      "important"
-    );
-
-    document.body.style.setProperty(
-      "padding-top",
-      "0",
-      "important"
-    );
-
-  }
-
-  if ("MutationObserver" in window) {
-
-    const translationObserver =
-      new MutationObserver(
-        restoreWebViewPosition
-      );
-
-    translationObserver.observe(
-      document.documentElement,
-      {
-        childList:true,
-        subtree:true,
-        attributes:true,
-
-        attributeFilter:[
-          "style",
-          "class"
-        ]
-      }
-    );
-
-  }
-
-  window.addEventListener(
-    "load",
-    restoreWebViewPosition,
-    {
-      once:true
+  window.googleTranslateElementInit = function () {
+    if (
+      !window.google ||
+      !window.google.translate ||
+      !window.google.translate.TranslateElement
+    ) {
+      return;
     }
+
+    new window.google.translate.TranslateElement({
+      pageLanguage: DEFAULT_LANGUAGE,
+      includedLanguages: INCLUDED_LANGUAGES,
+      autoDisplay: false
+    }, "google_translate_element");
+
+    if (selectedLanguage !== DEFAULT_LANGUAGE) {
+      waitForGoogleTranslate(selectedLanguage);
+    } else {
+      removeGooglePopouts();
+    }
+  };
+
+  const URL_LANGUAGE = parameters.get("lang");
+  const storedLanguage = readCookie(LANGUAGE_COOKIE);
+  const googTransLanguage = readGoogTransCookie();
+
+  const initialLanguage = normaliseLanguage(
+    URL_LANGUAGE || storedLanguage || googTransLanguage || DEFAULT_LANGUAGE
   );
+
+  selectedLanguage = initialLanguage;
+  applyDirectionForLang(initialLanguage);
+  updateLanguageMenuUI(initialLanguage);
+
+  if (initialLanguage !== DEFAULT_LANGUAGE) {
+    saveLanguageCookies(initialLanguage);
+    waitForGoogleTranslate(initialLanguage);
+  }
 
 })();
 </script>
